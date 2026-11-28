@@ -1,19 +1,19 @@
 view,scope,group,days,share_pct,avg_change_c,avg_change_pct,avg_size_c,up_pct,down_pct,flat_pct,next_avg_change_c,next_up_pct,next_down_pct,next_flat_pct,next_avg_size_c,heading_in_c,crowd_expected_c,came_c,crowd_miss_c,crowd_miss_noise_c,crowd_miss_size_c,yes_per100,yes_per100_noise,yes_per100_n,no_per100,no_per100_noise,no_per100_n,fav_per100,fav_per100_noise,fav_per100_n,window_change_c
-1 size of the day's change,diesel,2 big drop,7,1.1,-3.32,-0.57,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,3 medium drop,111,17.8,-1.42,-0.3,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,4 small drop,187,30.1,-0.47,-0.12,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,5 flat,88,14.1,-0.0,-0.0,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,6 small rise,95,15.3,0.5,0.12,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,7 medium rise,75,12.1,1.37,0.32,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,8 big rise,41,6.6,3.26,0.66,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,diesel,9 huge rise,18,2.9,8.22,1.74,,,,,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Mon,88,14.1,-0.62,,1.05,16.0,80.0,5.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Tue,89,14.3,1.14,,1.38,81.0,10.0,9.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Wed,86,13.8,0.8,,1.32,64.0,24.0,12.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Thu,88,14.1,0.39,,1.32,36.0,47.0,17.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Fri,91,14.6,0.12,,1.05,26.0,58.0,15.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Sat,87,14.0,0.07,,1.04,28.0,60.0,13.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,diesel,Sun,93,15.0,-0.05,,0.81,22.0,73.0,5.0,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,2 big drop,8,0.6,-3.15,-0.56,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,3 medium drop,248,19.8,-1.29,-0.29,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,4 small drop,382,30.6,-0.5,-0.12,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,5 flat,203,16.2,-0.02,-0.0,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,6 small rise,190,15.2,0.48,0.12,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,7 medium rise,137,11.0,1.31,0.31,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,8 big rise,62,5.0,3.13,0.66,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,diesel,9 huge rise,20,1.6,7.99,1.69,,,,,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Mon,176,14.1,-0.76,,1.03,13.0,83.0,4.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Tue,176,14.1,0.79,,1.08,70.0,19.0,10.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Wed,180,14.4,0.57,,1.0,60.0,26.0,14.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Thu,181,14.5,0.13,,0.98,34.0,54.0,12.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Fri,180,14.4,-0.01,,0.9,26.0,63.0,11.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Sat,176,14.1,-0.03,,0.91,25.0,62.0,13.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,diesel,Sun,181,14.5,-0.22,,0.7,18.0,77.0,4.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,diesel (Kalshi-settled days only),Mon,17,14.5,-0.6,,1.13,29.0,59.0,12.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,diesel (Kalshi-settled days only),Tue,17,14.5,0.53,,1.39,59.0,35.0,6.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,diesel (Kalshi-settled days only),Wed,17,14.5,0.45,,2.31,41.0,59.0,0.0,,,,,,,,,,,,,,,,,,,,,
@@ -21,32 +21,32 @@ view,scope,group,days,share_pct,avg_change_c,avg_change_pct,avg_size_c,up_pct,do
 2 weekday of the new number,diesel (Kalshi-settled days only),Fri,17,14.5,0.47,,2.64,41.0,59.0,0.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,diesel (Kalshi-settled days only),Sat,16,13.7,0.52,,2.38,50.0,50.0,0.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,diesel (Kalshi-settled days only),Sun,16,13.7,0.02,,1.31,38.0,62.0,0.0,,,,,,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,2 big drop,7,1.3,-3.32,,,,,,-2.68,0.0,100.0,0.0,2.68,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,3 medium drop,100,18.2,-1.38,,,,,,-0.75,29.0,63.0,8.0,1.17,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,4 small drop,167,30.5,-0.48,,,,,,-0.35,17.0,76.0,7.0,0.74,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,5 flat,81,14.8,-0.0,,,,,,-0.14,14.0,67.0,20.0,0.5,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,6 small rise,75,13.7,0.5,,,,,,0.3,55.0,29.0,16.0,0.51,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,7 medium rise,67,12.2,1.37,,,,,,0.91,81.0,6.0,13.0,0.95,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,8 big rise,36,6.6,3.35,,,,,,3.16,100.0,0.0,0.0,3.16,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",diesel,9 huge rise,15,2.7,8.37,,,,,,6.61,100.0,0.0,0.0,6.61,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,1 days down,101,18.4,-0.54,,,,,,-0.32,19.0,73.0,8.0,0.75,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,1 days up,72,13.1,1.37,,,,,,1.17,68.0,19.0,12.0,1.29,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,2 days down,67,12.2,-0.72,,,,,,-0.28,22.0,64.0,13.0,0.78,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,2 days up,42,7.7,1.88,,,,,,1.61,57.0,26.0,17.0,1.78,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,3 days down,34,6.2,-0.76,,,,,,-0.49,21.0,76.0,3.0,0.74,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,3 days up,22,4.0,2.64,,,,,,1.76,77.0,14.0,9.0,1.85,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,4 days down,24,4.4,-0.75,,,,,,-0.69,17.0,79.0,4.0,0.84,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,4 days up,14,2.6,2.72,,,,,,1.78,100.0,0.0,0.0,1.78,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,5 days down,17,3.1,-0.96,,,,,,0.15,59.0,29.0,12.0,0.74,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,5 days up,14,2.6,1.78,,,,,,1.51,79.0,21.0,0.0,1.64,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,6+ days down,40,7.3,-1.98,,,,,,-1.82,10.0,90.0,0.0,1.99,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,6+ days up,40,7.3,1.95,,,,,,1.46,82.0,10.0,8.0,1.56,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",diesel,no run,61,11.1,-0.01,,,,,,-0.12,13.0,64.0,23.0,0.49,,,,,,,,,,,,,,,,
-5 Friday to Monday,diesel,Fri number to Mon number (3 days),79,,-0.58,,2.71,23.0,75.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,diesel,"Mon number to Thu number (3 days, for scale)",71,,2.65,,4.11,69.0,28.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,diesel: weekend move by what Friday did,Friday fell,41,56.2,-2.36,,2.36,0.0,95.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,diesel: weekend move by what Friday did,Friday flat,11,15.1,-1.0,,1.2,9.0,91.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,diesel: weekend move by what Friday did,Friday rose,21,28.8,3.63,,4.15,76.0,24.0,,,,,,,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,2 big drop,8,0.7,-3.15,,,,,,-2.23,12.0,88.0,0.0,2.46,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,3 medium drop,236,19.9,-1.27,,,,,,-0.57,28.0,65.0,8.0,1.01,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,4 small drop,366,30.8,-0.5,,,,,,-0.51,12.0,84.0,4.0,0.75,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,5 flat,198,16.7,-0.02,,,,,,-0.19,14.0,67.0,19.0,0.44,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,6 small rise,174,14.7,0.48,,,,,,0.31,55.0,29.0,16.0,0.5,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,7 medium rise,129,10.9,1.32,,,,,,0.97,83.0,5.0,12.0,1.0,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,8 big rise,59,5.0,3.16,,,,,,2.75,100.0,0.0,0.0,2.75,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",diesel,9 huge rise,17,1.4,8.08,,,,,,6.35,100.0,0.0,0.0,6.35,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,1 days down,176,14.8,-0.45,,,,,,-0.42,14.0,81.0,5.0,0.74,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,1 days up,142,12.0,0.98,,,,,,0.72,67.0,20.0,13.0,0.85,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,2 days down,135,11.4,-0.7,,,,,,-0.28,22.0,70.0,7.0,0.75,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,2 days up,88,7.4,1.17,,,,,,0.92,55.0,32.0,14.0,1.12,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,3 days down,86,7.2,-0.71,,,,,,-0.58,13.0,80.0,7.0,0.74,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,3 days up,44,3.7,2.0,,,,,,1.6,75.0,11.0,14.0,1.68,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,4 days down,68,5.7,-0.8,,,,,,-0.68,19.0,75.0,6.0,0.91,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,4 days up,31,2.6,2.28,,,,,,1.72,77.0,10.0,13.0,1.74,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,5 days down,50,4.2,-1.05,,,,,,-0.1,42.0,40.0,18.0,0.77,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,5 days up,23,1.9,1.77,,,,,,1.2,83.0,13.0,4.0,1.29,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,6+ days down,144,12.1,-1.22,,,,,,-1.02,10.0,87.0,3.0,1.14,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,6+ days up,82,6.9,1.72,,,,,,1.37,82.0,12.0,6.0,1.46,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",diesel,no run,118,9.9,-0.01,,,,,,-0.15,14.0,64.0,22.0,0.43,,,,,,,,,,,,,,,,
+5 Friday to Monday,diesel,Fri number to Mon number (3 days),169,,-1.06,,2.46,18.0,80.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,diesel,"Mon number to Thu number (3 days, for scale)",165,,1.53,,2.81,61.0,36.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,diesel: weekend move by what Friday did,Friday fell,103,63.6,-2.37,,2.37,1.0,97.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,diesel: weekend move by what Friday did,Friday flat,15,9.3,-1.13,,1.27,7.0,93.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,diesel: weekend move by what Friday did,Friday rose,44,27.2,2.23,,3.04,61.0,36.0,,,,,,,,,,,,,,,,,,,,,,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",diesel daily,2 big drop,6,6.9,,,,,,,,,,,,-3.42,-3.01,-2.91,0.1,0.26,0.28,-44.8,16.8,6.0,-27.7,24.8,6.0,5.2,19.5,6.0,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",diesel daily,3 medium drop,29,33.3,,,,,,,,,,,,-1.96,-1.84,-1.95,-0.12,0.16,0.33,-40.1,14.9,27.0,-26.3,18.5,28.0,10.6,7.9,28.0,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",diesel daily,4 small drop,19,21.8,,,,,,,,,,,,-0.75,-0.6,-0.5,0.1,0.5,0.71,-45.7,38.8,17.0,-36.9,25.2,16.0,10.5,7.9,17.0,
@@ -76,54 +76,54 @@ view,scope,group,days,share_pct,avg_change_c,avg_change_pct,avg_size_c,up_pct,do
 "6b crowd at 10 PM, by the change heading in",diesel daily,7 medium rise,12,11.8,,,,,,,,,,,,1.94,1.47,1.54,0.07,0.23,0.33,-41.6,23.2,9.0,-48.8,23.9,11.0,13.7,12.5,11.0,
 "6b crowd at 10 PM, by the change heading in",diesel daily,8 big rise,10,9.8,,,,,,,,,,,,4.27,4.57,4.61,0.04,0.69,0.91,-45.5,46.9,8.0,-41.4,31.6,10.0,0.8,14.4,10.0,
 "6b crowd at 10 PM, by the change heading in",diesel daily,9 huge rise,2,2.0,,,,,,,,,,,,9.03,6.54,5.94,-0.6,1.01,0.6,-42.8,114.4,2.0,12.2,224.4,2.0,-20.1,69.0,2.0,
-1 size of the day's change,gas,2 big drop,43,5.7,-2.65,-0.67,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,3 medium drop,176,23.3,-1.15,-0.32,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,4 small drop,189,25.0,-0.42,-0.12,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,5 flat,107,14.2,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,6 small rise,100,13.2,0.4,0.12,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,7 medium rise,72,9.5,1.16,0.33,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,8 big rise,47,6.2,2.44,0.68,,,,,,,,,,,,,,,,,,,,,,,,,
-1 size of the day's change,gas,9 huge rise,22,2.9,5.77,1.55,,,,,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Mon,115,15.2,0.01,,0.36,30.0,40.0,30.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Tue,120,15.9,0.09,,1.17,39.0,50.0,11.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Wed,103,13.6,0.55,,1.44,55.0,37.0,8.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Thu,103,13.6,0.37,,1.34,50.0,40.0,10.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Fri,108,14.3,-0.22,,1.12,31.0,63.0,6.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Sat,102,13.5,-0.7,,1.09,14.0,81.0,5.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas,Sun,105,13.9,-0.39,,0.64,13.0,80.0,7.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Mon,51,18.0,-0.14,,0.44,27.0,53.0,20.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Tue,39,13.8,-0.48,,1.56,28.0,67.0,5.0,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,2 big drop,50,3.8,-2.52,-0.65,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,3 medium drop,280,21.0,-1.11,-0.31,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,4 small drop,349,26.2,-0.41,-0.12,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,5 flat,201,15.1,-0.01,-0.0,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,6 small rise,199,14.9,0.4,0.12,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,7 medium rise,142,10.7,1.15,0.33,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,8 big rise,85,6.4,2.37,0.68,,,,,,,,,,,,,,,,,,,,,,,,,
+1 size of the day's change,gas,9 huge rise,26,2.0,5.51,1.49,,,,,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Mon,196,14.7,0.03,,0.32,34.0,35.0,31.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Tue,196,14.7,0.05,,1.06,37.0,54.0,9.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Wed,186,14.0,0.55,,1.3,55.0,36.0,9.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Thu,188,14.1,0.37,,1.13,54.0,37.0,9.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Fri,191,14.3,-0.11,,0.97,36.0,58.0,7.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Sat,186,14.0,-0.53,,0.92,17.0,74.0,9.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas,Sun,189,14.2,-0.32,,0.53,14.0,74.0,12.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Mon,49,17.3,-0.12,,0.45,35.0,49.0,16.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Tue,41,14.4,-0.52,,1.55,27.0,68.0,5.0,,,,,,,,,,,,,,,,,,,,,
 2 weekday of the new number,gas (Kalshi-settled days only),Wed,40,14.1,0.28,,2.07,40.0,55.0,5.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Thu,40,14.1,0.38,,2.2,50.0,50.0,0.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Fri,40,14.1,-0.25,,1.91,38.0,62.0,0.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Sat,37,13.1,-0.95,,1.62,22.0,78.0,0.0,,,,,,,,,,,,,,,,,,,,,
-2 weekday of the new number,gas (Kalshi-settled days only),Sun,36,12.7,-0.6,,0.86,19.0,75.0,6.0,,,,,,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,2 big drop,42,6.0,-2.66,,,,,,-2.3,0.0,100.0,0.0,2.3,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,3 medium drop,160,22.9,-1.16,,,,,,-0.9,5.0,92.0,3.0,0.98,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,4 small drop,183,26.2,-0.42,,,,,,-0.31,21.0,58.0,21.0,0.49,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,5 flat,97,13.9,0.0,,,,,,0.07,39.0,48.0,12.0,0.72,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,6 small rise,90,12.9,0.41,,,,,,0.36,49.0,34.0,17.0,0.7,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,7 medium rise,61,8.7,1.17,,,,,,0.97,79.0,15.0,7.0,1.12,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,8 big rise,44,6.3,2.46,,,,,,1.85,95.0,5.0,0.0,1.89,,,,,,,,,,,,,,,,
-"3 what came the next day, by today's band",gas,9 huge rise,21,3.0,5.79,,,,,,4.02,100.0,0.0,0.0,4.02,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,1 days down,108,15.5,-0.61,,,,,,-0.5,16.0,74.0,10.0,0.66,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,1 days up,83,11.9,0.95,,,,,,1.03,69.0,20.0,11.0,1.24,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,2 days down,77,11.0,-0.77,,,,,,-0.49,14.0,77.0,9.0,0.6,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,2 days up,50,7.2,1.73,,,,,,1.1,74.0,20.0,6.0,1.28,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,3 days down,57,8.2,-0.71,,,,,,-0.46,16.0,58.0,26.0,0.57,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,3 days up,32,4.6,1.5,,,,,,0.6,56.0,28.0,16.0,0.91,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,4 days down,26,3.7,-0.78,,,,,,-0.66,8.0,81.0,12.0,0.92,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,4 days up,17,2.4,1.36,,,,,,0.37,65.0,35.0,0.0,0.78,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,5 days down,20,2.9,-0.98,,,,,,-0.92,10.0,85.0,5.0,1.01,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,5 days up,11,1.6,0.89,,,,,,1.23,64.0,27.0,9.0,1.39,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,6+ days down,107,15.3,-1.59,,,,,,-1.38,8.0,86.0,6.0,1.46,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,6+ days up,34,4.9,2.75,,,,,,2.33,85.0,9.0,6.0,2.49,,,,,,,,,,,,,,,,
-"4 what came next, by length of the run so far",gas,no run,76,10.9,0.0,,,,,,0.12,39.0,46.0,14.0,0.69,,,,,,,,,,,,,,,,
-5 Friday to Monday,gas,Fri number to Mon number (3 days),104,,-1.12,,1.92,18.0,81.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,gas,"Mon number to Thu number (3 days, for scale)",102,,1.16,,3.77,51.0,41.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,gas: weekend move by what Friday did,Friday fell,61,61.0,-2.13,,2.17,2.0,97.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,gas: weekend move by what Friday did,Friday flat,7,7.0,-0.9,,0.96,14.0,86.0,,,,,,,,,,,,,,,,,,,,,,
-5 Friday to Monday,gas: weekend move by what Friday did,Friday rose,32,32.0,0.81,,1.71,53.0,47.0,,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Thu,41,14.4,0.39,,2.16,51.0,49.0,0.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Fri,41,14.4,-0.26,,1.88,37.0,63.0,0.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Sat,37,13.0,-0.95,,1.62,22.0,78.0,0.0,,,,,,,,,,,,,,,,,,,,,
+2 weekday of the new number,gas (Kalshi-settled days only),Sun,35,12.3,-0.61,,0.87,20.0,74.0,6.0,,,,,,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,2 big drop,50,3.9,-2.52,,,,,,-2.15,0.0,100.0,0.0,2.15,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,3 medium drop,270,20.9,-1.11,,,,,,-0.83,4.0,91.0,5.0,0.9,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,4 small drop,345,26.7,-0.41,,,,,,-0.33,18.0,64.0,19.0,0.5,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,5 flat,197,15.2,-0.01,,,,,,0.0,36.0,46.0,18.0,0.58,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,6 small rise,192,14.8,0.4,,,,,,0.4,53.0,30.0,17.0,0.68,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,7 medium rise,132,10.2,1.16,,,,,,1.03,83.0,9.0,8.0,1.11,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,8 big rise,82,6.3,2.37,,,,,,1.75,98.0,2.0,0.0,1.77,,,,,,,,,,,,,,,,
+"3 what came the next day, by today's band",gas,9 huge rise,25,1.9,5.52,,,,,,3.77,96.0,0.0,4.0,3.77,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,1 days down,169,13.1,-0.53,,,,,,-0.44,16.0,73.0,11.0,0.64,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,1 days up,143,11.1,0.68,,,,,,0.8,68.0,24.0,8.0,1.03,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,2 days down,121,9.4,-0.73,,,,,,-0.43,14.0,73.0,13.0,0.53,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,2 days up,92,7.1,1.36,,,,,,1.07,72.0,13.0,15.0,1.18,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,3 days down,88,6.8,-0.65,,,,,,-0.43,14.0,60.0,26.0,0.52,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,3 days up,61,4.7,1.58,,,,,,0.74,64.0,26.0,10.0,1.01,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,4 days down,49,3.8,-0.76,,,,,,-0.75,6.0,90.0,4.0,0.89,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,4 days up,38,2.9,1.38,,,,,,0.49,68.0,21.0,11.0,0.72,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,5 days down,39,3.0,-0.9,,,,,,-0.7,10.0,85.0,5.0,0.78,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,5 days up,23,1.8,0.68,,,,,,0.83,70.0,26.0,4.0,0.99,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,6+ days down,218,16.9,-1.19,,,,,,-1.03,7.0,85.0,7.0,1.11,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,6+ days up,92,7.1,1.93,,,,,,1.7,85.0,5.0,10.0,1.77,,,,,,,,,,,,,,,,
+"4 what came next, by length of the run so far",gas,no run,160,12.4,-0.01,,,,,,0.03,37.0,42.0,21.0,0.55,,,,,,,,,,,,,,,,
+5 Friday to Monday,gas,Fri number to Mon number (3 days),189,,-0.86,,1.65,22.0,75.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,gas,"Mon number to Thu number (3 days, for scale)",188,,1.02,,3.25,52.0,43.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,gas: weekend move by what Friday did,Friday fell,104,56.2,-1.92,,1.96,2.0,97.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,gas: weekend move by what Friday did,Friday flat,13,7.0,-0.9,,0.93,8.0,85.0,,,,,,,,,,,,,,,,,,,,,,
+5 Friday to Monday,gas: weekend move by what Friday did,Friday rose,68,36.8,0.77,,1.32,54.0,40.0,,,,,,,,,,,,,,,,,,,,,,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",gas daily,2 big drop,28,15.6,,,,,,,,,,,,-2.87,-2.5,-2.49,0.01,0.14,0.27,-24.6,37.6,27.0,-20.1,24.6,27.0,-3.4,13.2,27.0,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",gas daily,3 medium drop,46,25.6,,,,,,,,,,,,-1.46,-1.13,-1.21,-0.08,0.17,0.4,-45.3,17.3,44.0,-16.8,22.8,42.0,2.7,9.6,44.0,
 "6 crowd at 10 AM, by the change heading in (known before the bet)",gas daily,4 small drop,36,20.0,,,,,,,,,,,,-0.52,-0.51,-0.51,-0.0,0.22,0.46,-13.0,38.3,35.0,-8.1,46.6,34.0,1.2,9.2,35.0,
@@ -172,26 +172,26 @@ view,scope,group,days,share_pct,avg_change_c,avg_change_pct,avg_size_c,up_pct,do
 9b weekly / monthly: by the trend heading in (known at the open),diesel weekly,falling into it,8,50.0,,,,,,,,,,,,,-6.38,,2.0,10.99,9.1,,,0.0,,,0.0,,,0.0,-2.65
 9b weekly / monthly: by the trend heading in (known at the open),diesel weekly,rising into it,8,50.0,,,,,,,,,,,,,7.52,,2.98,14.82,12.02,,,0.0,,,0.0,,,0.0,7.8
 9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,1 huge drop,3,8.8,,,,,,,,,,,,,-4.45,,-28.3,29.0,28.3,,,0.0,,,0.0,,,0.0,-30.19
-9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,2 big drop,6,17.6,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-11.93
-9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,3 medium drop,8,23.5,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-4.89
+9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,2 big drop,6,17.6,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-12.07
+9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,3 medium drop,8,23.5,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-4.94
 9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,4 small drop,1,2.9,,,,,,,,,,,,,-2.95,,1.55,,1.55,,,0.0,,,0.0,,,0.0,-1.4
 9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,5 flat,1,2.9,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,0.0
-9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,6 small rise,3,8.8,,,,,,,,,,,,,8.5,,-4.9,,4.9,,,0.0,,,0.0,,,0.0,3.03
-9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,7 medium rise,3,8.8,,,,,,,,,,,,,-2.08,,5.58,,5.58,,,0.0,,,0.0,,,0.0,3.57
+9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,6 small rise,2,5.9,,,,,,,,,,,,,8.5,,-4.9,,4.9,,,0.0,,,0.0,,,0.0,3.0
+9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,7 medium rise,4,11.8,,,,,,,,,,,,,-2.08,,5.58,,5.58,,,0.0,,,0.0,,,0.0,3.95
 9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,8 big rise,2,5.9,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,11.7
-9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,9 huge rise,7,20.6,,,,,,,,,,,,,1.07,,29.56,20.23,29.56,,,0.0,,,0.0,,,0.0,36.55
-9b weekly / monthly: by the trend heading in (known at the open),gas monthly,falling into it,17,50.0,,,,,,,,,,,,,-1.77,,1.62,28.26,24.26,,,0.0,,,0.0,,,0.0,-2.21
-9b weekly / monthly: by the trend heading in (known at the open),gas monthly,flat into it,10,29.4,,,,,,,,,,,,,-2.95,,1.55,,1.55,,,0.0,,,0.0,,,0.0,1.12
-9b weekly / monthly: by the trend heading in (known at the open),gas monthly,rising into it,7,20.6,,,,,,,,,,,,,8.5,,-4.9,,4.9,,,0.0,,,0.0,,,0.0,17.54
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,1 huge drop,1,0.7,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-23.2
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,2 big drop,7,5.1,,,,,,,,,,,,,-10.14,,-6.55,2.71,6.55,,,0.0,,,0.0,,,0.0,-16.12
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,3 medium drop,32,23.2,,,,,,,,,,,,,-4.6,,-3.57,4.98,5.55,,,0.0,,,0.0,,,0.0,-6.15
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,4 small drop,32,23.2,,,,,,,,,,,,,-2.6,,0.76,,0.76,,,0.0,,,0.0,,,0.0,-2.01
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,5 flat,24,17.4,,,,,,,,,,,,,4.06,,-4.52,4.8,6.13,,,0.0,,,0.0,,,0.0,-0.06
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,6 small rise,18,13.0,,,,,,,,,,,,,10.07,,-7.92,14.45,7.92,,,0.0,,,0.0,,,0.0,2.0
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,7 medium rise,15,10.9,,,,,,,,,,,,,-0.22,,7.03,5.62,7.03,,,0.0,,,0.0,,,0.0,5.26
-9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,8 big rise,7,5.1,,,,,,,,,,,,,12.99,,0.48,9.72,4.86,,,0.0,,,0.0,,,0.0,12.37
+9 weekly / monthly: change from the open to the settle (hindsight),gas monthly,9 huge rise,7,20.6,,,,,,,,,,,,,1.07,,29.56,20.23,29.56,,,0.0,,,0.0,,,0.0,36.38
+9b weekly / monthly: by the trend heading in (known at the open),gas monthly,falling into it,18,52.9,,,,,,,,,,,,,-1.77,,1.62,28.26,24.26,,,0.0,,,0.0,,,0.0,-2.35
+9b weekly / monthly: by the trend heading in (known at the open),gas monthly,flat into it,6,17.6,,,,,,,,,,,,,-2.95,,1.55,,1.55,,,0.0,,,0.0,,,0.0,-2.93
+9b weekly / monthly: by the trend heading in (known at the open),gas monthly,rising into it,10,29.4,,,,,,,,,,,,,8.5,,-4.9,,4.9,,,0.0,,,0.0,,,0.0,15.59
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,1 huge drop,1,0.7,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,-19.2
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,2 big drop,7,5.0,,,,,,,,,,,,,-10.14,,-6.55,2.71,6.55,,,0.0,,,0.0,,,0.0,-16.12
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,3 medium drop,33,23.6,,,,,,,,,,,,,-4.6,,-3.57,4.98,5.55,,,0.0,,,0.0,,,0.0,-6.11
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,4 small drop,33,23.6,,,,,,,,,,,,,-2.6,,0.76,,0.76,,,0.0,,,0.0,,,0.0,-1.96
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,5 flat,24,17.1,,,,,,,,,,,,,4.06,,-4.52,4.8,6.13,,,0.0,,,0.0,,,0.0,-0.06
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,6 small rise,18,12.9,,,,,,,,,,,,,10.07,,-7.92,14.45,7.92,,,0.0,,,0.0,,,0.0,2.0
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,7 medium rise,15,10.7,,,,,,,,,,,,,-0.22,,7.03,5.62,7.03,,,0.0,,,0.0,,,0.0,5.26
+9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,8 big rise,7,5.0,,,,,,,,,,,,,12.99,,0.48,9.72,4.86,,,0.0,,,0.0,,,0.0,12.37
 9 weekly / monthly: change from the open to the settle (hindsight),gas weekly,9 huge rise,2,1.4,,,,,,,,,,,,,,,,,,,,0.0,,,0.0,,,0.0,41.35
-9b weekly / monthly: by the trend heading in (known at the open),gas weekly,falling into it,84,60.0,,,,,,,,,,,,,-3.48,,-1.0,3.49,5.39,,,0.0,,,0.0,,,0.0,-2.9
-9b weekly / monthly: by the trend heading in (known at the open),gas weekly,flat into it,22,15.7,,,,,,,,,,,,,-3.5,,-3.35,8.43,6.65,,,0.0,,,0.0,,,0.0,-1.89
-9b weekly / monthly: by the trend heading in (known at the open),gas weekly,rising into it,34,24.3,,,,,,,,,,,,,8.0,,-5.53,5.3,7.28,,,0.0,,,0.0,,,0.0,4.91
+9b weekly / monthly: by the trend heading in (known at the open),gas weekly,falling into it,91,65.0,,,,,,,,,,,,,-3.48,,-1.0,3.49,5.39,,,0.0,,,0.0,,,0.0,-2.98
+9b weekly / monthly: by the trend heading in (known at the open),gas weekly,flat into it,18,12.9,,,,,,,,,,,,,-3.5,,-3.35,8.43,6.65,,,0.0,,,0.0,,,0.0,-0.36
+9b weekly / monthly: by the trend heading in (known at the open),gas weekly,rising into it,31,22.1,,,,,,,,,,,,,8.0,,-5.53,5.3,7.28,,,0.0,,,0.0,,,0.0,5.25

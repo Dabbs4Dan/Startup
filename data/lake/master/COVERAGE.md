@@ -1,17 +1,17 @@
 # Backtest master: coverage and vetting
 
-Built by `tools/backtest_master.py` on 2026-11-28 09:32 UTC. Rules: see the docstring of that file.
+Built by `tools/backtest_master.py` on 2026-11-28 17:49 UTC. Rules: see the docstring of that file.
 
 ## Market canvas (Kalshi ladders)
 
 | series      | fuel   | horizon   |   events |   markets |   snapshots | first_settle   | last_settle   |   historical_tier_markets | note              |
 |:------------|:-------|:----------|---------:|----------:|------------:|:---------------|:--------------|--------------------------:|:------------------|
-| KXDIESELD   | diesel | daily     |      117 |      2611 |         816 | 2026-08-03     | 2026-11-27    |                      1173 |                   |
-| KXDIESELW   | diesel | weekly    |       16 |       436 |         577 | 2026-08-09     | 2026-11-23    |                       196 |                   |
+| KXDIESELD   | diesel | daily     |      118 |      2632 |         823 | 2026-08-03     | 2026-11-28    |                      1194 |                   |
+| KXDIESELW   | diesel | weekly    |       16 |       436 |         577 | 2026-08-09     | 2026-11-23    |                       227 |                   |
 | KXDIESELMON | diesel | monthly   |        3 |        77 |         455 | 2026-08-31     | 2026-10-31    |                        21 |                   |
 | KXDIESELM   | diesel | monthly   |        0 |           |             |                |               |                           | no usable markets |
-| KXAAAGASD   | gas    | daily     |      271 |      4432 |        1790 | 2023-09-18     | 2026-11-27    |                      3238 |                   |
-| KXAAAGASW   | gas    | weekly    |      140 |      1111 |        4469 | 2023-10-09     | 2026-11-23    |                       853 |                   |
+| KXAAAGASD   | gas    | daily     |      272 |      4449 |        1797 | 2023-09-18     | 2026-11-28    |                      3255 |                   |
+| KXAAAGASW   | gas    | weekly    |      140 |      1111 |        4469 | 2023-10-09     | 2026-11-23    |                       878 |                   |
 | KXAAAGASM   | gas    | monthly   |       34 |       485 |        4683 | 2023-12-31     | 2026-10-31    |                       417 |                   |
 
 ## Contract cards: is each market the same thing? (rebuilt from raw files every run)
@@ -20,20 +20,20 @@ Settlement: every series settles on AAA's national average for ONE date (rule te
 
 | fuel   | slice   | series      |   year |   events |   days_open |   lines_per_event |   strike_step_c |   closes_hours_after_settle_midnight_et | settles_on        |   contracts_per_event |   settle_decimals | fee_type                  |   checkable_vs_daily_aaa |   same_number |   different |   max_gap_c |
 |:-------|:--------|:------------|-------:|---------:|------------:|------------------:|----------------:|----------------------------------------:|:------------------|----------------------:|------------------:|:--------------------------|-------------------------:|--------------:|------------:|------------:|
-| diesel | daily   | KXDIESELD   |   2026 |      117 |         0.7 |                21 |             0.5 |                                     2   | every day         |                 50438 |                 4 | quadratic                 |                      117 |           117 |           0 |         0   |
+| diesel | daily   | KXDIESELD   |   2026 |      118 |         0.7 |                21 |             0.5 |                                     2   | every day         |                 50915 |                 4 | quadratic                 |                      118 |           118 |           0 |         0   |
 | diesel | weekly  | KXDIESELW   |   2026 |       16 |         6.7 |                21 |             2   |                                     2   | Mon               |                137835 |                 4 | quadratic                 |                       16 |            16 |           0 |         0   |
 | diesel | monthly | KXDIESELMON |   2026 |        3 |        32.7 |                21 |            10   |                                     2   | last day of month |                273791 |                 4 | quadratic                 |                        3 |             3 |           0 |         0   |
 | gas    | daily   | KXAAAGASD   |   2023 |       23 |         1   |                 1 |                 |                                     9.9 | every day         |                    38 |                 3 | quadratic                 |                       23 |            23 |           0 |         0   |
 | gas    | daily   | KXAAAGASD   |   2024 |        2 |         0.8 |                 1 |                 |                                     4.9 | every day         |                     0 |                 3 | quadratic                 |                        2 |             2 |           0 |         0   |
-| gas    | daily   | KXAAAGASD   |   2026 |      247 |         0.7 |                17 |             0.5 |                                    -0   | every day         |                182977 |                 4 | quadratic                 |                      247 |           247 |           0 |         0   |
-| gas    | weekly  | KXAAAGASW   |   2023 |       11 |         6   |                 1 |             5   |                                     9.9 | Mon               |                   201 |                 3 | quadratic                 |                        0 |             0 |           0 |             |
-| gas    | weekly  | KXAAAGASW   |   2024 |       36 |         6.6 |                 1 |                 |                                    -0   | Mon               |                  3165 |                 3 | quadratic                 |                       25 |            25 |           0 |         0   |
-| gas    | weekly  | KXAAAGASW   |   2025 |       48 |         6.6 |                 1 |             3   |                                    -0   | Mon               |                 20485 |                 3 | quadratic                 |                       31 |            31 |           0 |         0   |
-| gas    | weekly  | KXAAAGASW   |   2026 |       45 |         6.6 |                24 |             2   |                                    -0   | Mon               |               1006028 |                 4 | quadratic                 |                       44 |            43 |           1 |         0.4 |
-| gas    | monthly | KXAAAGASM   |   2023 |        1 |        30   |                 1 |                 |                                     9.9 | last day of month |                  4730 |                 3 | quadratic_with_maker_fees |                        0 |             0 |           0 |             |
-| gas    | monthly | KXAAAGASM   |   2024 |       12 |        30.3 |                 6 |             5   |                                    -0   | last day of month |                 34439 |                 3 | quadratic_with_maker_fees |                        6 |             6 |           0 |         0   |
+| gas    | daily   | KXAAAGASD   |   2026 |      248 |         0.7 |                17 |             0.5 |                                    -0   | every day         |                183767 |                 4 | quadratic                 |                      248 |           248 |           0 |         0   |
+| gas    | weekly  | KXAAAGASW   |   2023 |       11 |         6   |                 1 |             5   |                                     9.9 | Mon               |                   201 |                 3 | quadratic                 |                       11 |            11 |           0 |         0   |
+| gas    | weekly  | KXAAAGASW   |   2024 |       36 |         6.6 |                 1 |                 |                                    -0   | Mon               |                  3165 |                 3 | quadratic                 |                       36 |            36 |           0 |         0   |
+| gas    | weekly  | KXAAAGASW   |   2025 |       48 |         6.6 |                 1 |             3   |                                    -0   | Mon               |                 20485 |                 3 | quadratic                 |                       35 |            35 |           0 |         0   |
+| gas    | weekly  | KXAAAGASW   |   2026 |       45 |         6.6 |                24 |             2   |                                    -0   | Mon               |               1006028 |                 4 | quadratic                 |                       45 |            44 |           1 |         0.4 |
+| gas    | monthly | KXAAAGASM   |   2023 |        1 |        30   |                 1 |                 |                                     9.9 | last day of month |                  4730 |                 3 | quadratic_with_maker_fees |                        1 |             1 |           0 |         0   |
+| gas    | monthly | KXAAAGASM   |   2024 |       12 |        30.3 |                 6 |             5   |                                    -0   | last day of month |                 34439 |                 3 | quadratic_with_maker_fees |                       12 |            12 |           0 |         0   |
 | gas    | monthly | KXAAAGASM   |   2025 |       11 |        30.6 |                10 |             5   |                                    -0   | last day of month |               2671086 |                 3 | quadratic_with_maker_fees |                       10 |            10 |           0 |         0   |
-| gas    | monthly | KXAAAGASM   |   2026 |       10 |        30.6 |                35 |             8.7 |                                    -0   | last day of month |               1723078 |                 4 | quadratic_with_maker_fees |                        9 |             9 |           0 |         0   |
+| gas    | monthly | KXAAAGASM   |   2026 |       10 |        30.6 |                35 |             8.7 |                                    -0   | last day of month |               1723078 |                 4 | quadratic_with_maker_fees |                       10 |            10 |           0 |         0   |
 
 ## How the crowd prices by days to settlement (10 AM snapshots; description, not a test)
 
@@ -44,11 +44,11 @@ Settlement: every series settles on AAA's national average for ONE date (rule te
 | diesel | 4-7        |       19 |     73 |            6.48 |                    5.15 |            7    |           3.87 |
 | diesel | 8-14       |        3 |     21 |           20.79 |                    7.39 |            2.38 |          17    |
 | diesel | 15+        |        3 |     46 |           39.02 |                   15.43 |           19.68 |          10.69 |
-| gas    | 1          |      341 |    341 |            0.66 |                    1.01 |            0.7  |           0.33 |
-| gas    | 2-3        |      165 |    309 |            1.68 |                    1.78 |            1.13 |           0.79 |
-| gas    | 4-7        |      162 |    481 |            3.97 |                    3.36 |            2.3  |           2.32 |
-| gas    | 8-14       |       32 |    206 |            6.17 |                    3.05 |            4.5  |           3.99 |
-| gas    | 15+        |       34 |    440 |            9.96 |                    4.55 |            6.75 |           5.78 |
+| gas    | 1          |      341 |    341 |            0.66 |                    1.01 |            0.6  |           0.33 |
+| gas    | 2-3        |      165 |    309 |            1.68 |                    1.75 |            1.1  |           0.79 |
+| gas    | 4-7        |      162 |    481 |            3.97 |                    3.32 |            2.2  |           2.32 |
+| gas    | 8-14       |       32 |    206 |            6.17 |                    3.16 |            4.1  |           3.99 |
+| gas    | 15+        |       34 |    440 |            9.96 |                    4.55 |            6.6  |           5.78 |
 
 ## Master table by fuel and time slice
 
@@ -57,28 +57,28 @@ Settlement: every series settles on AAA's national average for ONE date (rule te
 | diesel | daily     |      117 |         816 | 2026-08-03     | 2026-11-27    | 80%          | 56%            | 100%            | 100%              |
 | diesel | monthly   |        3 |         455 | 2026-08-31     | 2026-10-31    | 69%          | 60%            | 100%            | 100%              |
 | diesel | weekly    |       16 |         577 | 2026-08-09     | 2026-11-23    | 84%          | 73%            | 100%            | 100%              |
-| gas    | daily     |      271 |        1790 | 2023-09-18     | 2026-11-27    | 87%          | 70%            | 99%             | 100%              |
-| gas    | monthly   |       34 |        4683 | 2023-12-31     | 2026-10-31    | 79%          | 68%            | 95%             | 100%              |
-| gas    | weekly    |      140 |        4469 | 2023-10-09     | 2026-11-23    | 31%          | 25%            | 98%             | 100%              |
+| gas    | daily     |      271 |        1790 | 2023-09-18     | 2026-11-27    | 87%          | 70%            | 100%            | 100%              |
+| gas    | monthly   |       34 |        4683 | 2023-12-31     | 2026-10-31    | 79%          | 68%            | 100%            | 100%              |
+| gas    | weekly    |      140 |        4469 | 2023-10-09     | 2026-11-23    | 31%          | 25%            | 100%            | 100%              |
 
 ## AAA national history (reconciled)
 
 |   year |   ('days', 'diesel') |   ('days', 'gas') |
 |-------:|---------------------:|------------------:|
 |   2022 |                    1 |                 0 |
-|   2023 |                    0 |                35 |
-|   2024 |                  175 |               194 |
-|   2025 |                  275 |               294 |
-|   2026 |                  261 |               324 |
+|   2023 |                  359 |               359 |
+|   2024 |                  361 |               361 |
+|   2025 |                  311 |               327 |
+|   2026 |                  291 |               328 |
 
-Source used per day: {"wayback_current": 627, "kalshi_settlement": 389, "wayback_week_ago": 303, "wayback_yesterday": 186, "kalshi_weekly_settlement": 42, "kalshi_monthly_settlement": 10, "db:aaa_site": 1, "live_recorder": 1}
+Source used per day: {"wayback_current": 1655, "wayback_week_ago": 432, "kalshi_settlement": 391, "wayback_yesterday": 202, "kalshi_weekly_settlement": 15, "kalshi_monthly_settlement": 2, "db:aaa_site": 1}
 
 ## Inputs (engine canvas)
 
 | input                            | kind    |   rows | first      | last       |   usable_after_days |
 |:---------------------------------|:--------|-------:|:-----------|:-----------|--------------------:|
-| aaa_diesel                       | daily   |    712 | 2022-11-28 | 2026-11-28 |                   0 |
-| aaa_gas                          | daily   |    847 | 2023-09-18 | 2026-11-27 |                   0 |
+| aaa_diesel                       | daily   |   1323 | 2022-11-28 | 2026-11-28 |                   0 |
+| aaa_gas                          | daily   |   1375 | 2023-01-06 | 2026-11-28 |                   0 |
 | brent_spot                       | daily   |   9137 | 1987-05-20 | 2026-11-24 |                   1 |
 | fut_brent                        | daily   |   9346 | 1987-05-20 | 2026-11-27 |                   1 |
 | fut_ho                           | daily   |  11163 | 1980-01-02 | 2026-11-27 |                   1 |
@@ -188,4 +188,4 @@ Source used per day: {"wayback_current": 627, "kalshi_settlement": 389, "wayback
 - **diesel daily vs old panel (115 shared days):** settle values differ on 0 days; 10 AM crowd center: median gap 0.00c, 0 days over 0.5c
 - **gas daily vs old panel (187 shared days):** settle values differ on 0 days; 10 AM crowd center: median gap 0.00c, 0 days over 0.5c
 - **Kalshi settle value vs reconciled AAA:** 581 of 581 events have an AAA print for that date; 1 disagree by more than 0.05c
-- **AAA sources that disagree (>0.2c) on the same day:** 1 fuel-days out of 1559
+- **AAA sources that disagree (>0.2c) on the same day:** 6 fuel-days out of 2698
