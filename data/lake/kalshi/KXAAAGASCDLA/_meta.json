@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDLA",
- "pulled_utc": "2026-11-28 09:25",
+ "pulled_utc": "2026-11-28 17:42",
  "found": true,
  "title": "Louisiana gas price",
  "frequency": "daily",
@@ -14,18 +14,18 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[70]"
+  "markets": "list[75]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 70,
+ "markets_live": 75,
  "markets_historical": 0,
- "markets_total": 70,
- "events": 14,
+ "markets_total": 75,
+ "events": 15,
  "first_close": "2026-11-14T08:27:36Z",
- "last_close": "2026-11-27T08:32:51Z",
- "candle_rows_added": 0,
+ "last_close": "2026-11-28T08:43:01Z",
+ "candle_rows_added": 62,
  "markets_no_candles": 0
 }
