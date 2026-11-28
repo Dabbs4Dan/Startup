@@ -3,7 +3,9 @@
 
 Love's: https://www.loves.com/api/fetch_stores = every store in one JSON (found by tools/probe_sources.py).
 TA:     https://www.ta-petro.com/api/locations/coordinates/?  (seen in their JS; tried, fail-soft)
-Pilot:  no public price endpoint found yet (Contentstack CMS only).
+Pilot:  the public fuel-price table at pilotcompany.com/fuel-prices (936 stores). ONE request an hour reads the page's own
+        data file (/fuel-prices/__data.json, not under any path robots.txt disallows). Added 2026-11-28 (Dan). We keep
+        U.S. stores and the fuels AAA reports (diesel, regular unleaded). Not used by the L3 scorecard (Love's + TA only).
 
 Output (one file per ET day, append-only, raw):
   data/live/truckstops/YYYY-MM-DD.csv  ts_utc, chain, store, state, city, lat, lon, product, price, price_ts
@@ -96,6 +98,51 @@ def loves():
     return rows, len(seen)
 
 
+PILOT_URL = "https://www.pilotcompany.com/fuel-prices/__data.json?x-sveltekit-invalidated=01"
+PILOT_UA = {"User-Agent": "Mozilla/5.0 (kalshi-twins-research; one request an hour)", "Accept": "application/json"}
+PILOT_KEEP = ("diesel", "unleaded")          # "Diesel #2", "Auto Diesel", "Unleaded"; not DEF, Plus, Super, propane
+
+
+def _unflatten(a, i=0, depth=0):
+    """The page's data file packs every value in one flat list; dicts and lists hold positions in that list."""
+    if isinstance(i, int) and i < 0 or depth > 12:
+        return None
+    v = a[i]
+    if isinstance(v, dict):
+        return {k: _unflatten(a, x, depth + 1) for k, x in v.items()}
+    if isinstance(v, list):
+        if v and isinstance(v[0], str):
+            return _unflatten(a, v[1], depth + 1) if len(v) > 1 else None
+        return [_unflatten(a, x, depth + 1) for x in v]
+    return v
+
+
+def pilot():
+    """Pilot / Flying J / One9: every store's posted prices from the public fuel-price table, one request."""
+    with urllib.request.urlopen(urllib.request.Request(PILOT_URL, headers=PILOT_UA), timeout=90) as r:
+        d = json.loads(r.read().decode("utf-8", "replace"))
+    node = next(n for n in d["nodes"] if n.get("type") == "data" and isinstance(n.get("data"), list)
+                and isinstance(n["data"][0], dict) and "fuelPrices" in n["data"][0])
+    stores = _unflatten(node["data"], 0)["fuelPrices"]
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "_schema_pilot.json").write_text(json.dumps({"stores_in_table": len(stores), "store_keys": sorted({k for s in stores[:50] for k in s}),
+                                                        "sample": stores[:2]}, indent=1, default=str)[:6000])
+    rows, n = [], 0
+    for s in stores:
+        if not isinstance(s, dict) or s.get("country") != "United States":
+            continue
+        brand = "/".join(str(b.get("description")) for b in (s.get("lineOfBusinesses") or []) if isinstance(b, dict)) or None
+        got = False
+        for f in s.get("fuelPrices") or []:
+            name, price = (f or {}).get("description"), (f or {}).get("price")
+            if not name or not isinstance(price, (int, float)) or price <= 0 or not any(k in name.lower() for k in PILOT_KEEP):
+                continue
+            rows.append(["pilot", s.get("locationId"), s.get("state"), s.get("city"), None, None, f"{name}|{brand or ''}", price, None])
+            got = True
+        n += got
+    return rows, n
+
+
 TA_GRID = []   # filled from Love's store cells (US truck-corridor coverage), 100-mile search radius per point
 
 
@@ -137,7 +184,7 @@ def snapshot():
     day = utc.astimezone(ZoneInfo("America/New_York")).date().isoformat()
     ts = utc.strftime("%Y-%m-%dT%H:%M:%SZ")
     out, report = [], {}
-    for name, fn in (("loves", loves), ("ta", ta)):
+    for name, fn in (("loves", loves), ("ta", ta), ("pilot", pilot)):
         try:
             res = fn()
             rows, n = res if isinstance(res, tuple) else (res, None)
@@ -163,7 +210,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--loop-minutes", type=int, default=0)
     ap.add_argument("--every", type=int, default=60)
+    ap.add_argument("--pilot-test", action="store_true", help="read Pilot once, print counts, write nothing but the schema sample")
     a = ap.parse_args()
+    if a.pilot_test:
+        rows, n = pilot()
+        print(json.dumps({"stores": n, "rows": len(rows), "products": sorted({r[6] for r in rows})[:12], "sample": rows[:4]}, default=str))
+        (ROOT / "research" / "engine_room" / "probe_pilotrows.json").write_text(json.dumps({"stores": n, "rows": len(rows), "products": sorted({r[6] for r in rows}), "sample": rows[:6]}, indent=1, default=str))
+        return
     end = time.time() + a.loop_minutes * 60
     while True:
         snapshot()
