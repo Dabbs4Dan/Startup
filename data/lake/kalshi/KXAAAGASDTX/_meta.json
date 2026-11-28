@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDTX",
- "pulled_utc": "2026-11-28 09:30",
+ "pulled_utc": "2026-11-28 17:47",
  "found": true,
  "title": "TX gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[965]"
+  "markets": "list[948]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 3.9700",
   "_tier": "historical"
  },
- "markets_live": 965,
+ "markets_live": 948,
  "markets_historical": 692,
  "markets_total": 1511,
  "events": 83,
