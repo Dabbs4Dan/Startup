@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDWV",
- "pulled_utc": "2026-11-28 17:43",
+ "pulled_utc": "2026-11-28 17:59",
  "found": true,
  "title": "West Virginia gas price",
  "frequency": "daily",
@@ -26,6 +26,6 @@
  "events": 14,
  "first_close": "2026-11-15T08:22:59Z",
  "last_close": "2026-11-28T08:32:53Z",
- "candle_rows_added": 61,
+ "candle_rows_added": 0,
  "markets_no_candles": 0
 }
