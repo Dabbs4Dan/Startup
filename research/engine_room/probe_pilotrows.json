@@ -1,0 +1,82 @@
+{
+ "stores": 823,
+ "rows": 2194,
+ "products": [
+  "Auto Diesel|None",
+  "Auto Diesel|Pilot",
+  "Diesel #1|Pilot",
+  "Diesel #2|None",
+  "Diesel #2|Pilot",
+  "Dyed Diesel #2|Pilot",
+  "Unleaded|None",
+  "Unleaded|Pilot"
+ ],
+ "sample": [
+  [
+   "pilot",
+   "907",
+   "MT",
+   "Miles City",
+   null,
+   null,
+   "Unleaded|Pilot",
+   3.259,
+   null
+  ],
+  [
+   "pilot",
+   "907",
+   "MT",
+   "Miles City",
+   null,
+   null,
+   "Diesel #2|Pilot",
+   5.299,
+   null
+  ],
+  [
+   "pilot",
+   "908",
+   "MT",
+   "Butte",
+   null,
+   null,
+   "Unleaded|Pilot",
+   3.289,
+   null
+  ],
+  [
+   "pilot",
+   "908",
+   "MT",
+   "Butte",
+   null,
+   null,
+   "Diesel #2|Pilot",
+   5.349,
+   null
+  ],
+  [
+   "pilot",
+   "909",
+   "MT",
+   "Shelby",
+   null,
+   null,
+   "Unleaded|Pilot",
+   3.299,
+   null
+  ],
+  [
+   "pilot",
+   "909",
+   "MT",
+   "Shelby",
+   null,
+   null,
+   "Diesel #2|Pilot",
+   5.399,
+   null
+  ]
+ ]
+}
