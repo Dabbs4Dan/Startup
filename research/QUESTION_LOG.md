@@ -8,7 +8,7 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. **Count now: 8,820.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. **Count now: 8,830.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Data correction (2026-11-28, 12:56 PM ET):** the builder was mixing three futures sources at random on days they overlapped (25-56% of days since Jul 2024 did not match the clean Yahoo daily file, and past values could change between rebuilds). Fixed in `tools/backtest_master.py` with a check that fails the build if it happens again. Master is now **m20261128-cb6e05f7**. Entries that used daily futures carry a re-run line: Q008, Q012, Q013, P09, P20, P21. Q010 also got a re-run because AAA history now reaches back to Jan 2023.
@@ -16,6 +16,16 @@ event at each time slot). The event is the sample. Cost = ask + taker fee. Noise
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q016 · 2026-11-28 02:45 PM ET · Truckstop repricing hours: when during the day do truckstop prices change?
+- **Asked by Dan:** "Hunt" (find what the crowd reads between late morning and 6 PM). This part uses data we already record.
+- **Data:** our hourly truckstop recorder, Nov 25 3:30 PM to Nov 28 2 PM ET (about 3 days): Love's 576 stores, TA 111 stores. A change is counted in the hour our snapshot first shows it, so the real change is up to an hour earlier.
+- **Diesel changes come in two daily waves.** Love's diesel: 10 AM to noon ET (5-9% of stores each hour) and 4 to 5 PM ET (9% and 5%); every other hour 0.0-0.5%. 79-81% of all Love's diesel changes were first seen between 11 AM and 6 PM. TA diesel: almost all at noon ET (13% of stores); 87% between 11 AM and 6 PM.
+- **How much moves:** about a third of Love's stores change diesel in a day (181 and 208 of 576 on the two full days), 7.6c on average, 94% of the changes down (a falling week). TA: 13 to 24 of 111 stores, 15c on average.
+- **Gas at Love's changes around the clock,** most around 6-8 AM and 10 PM-midnight ET (7-14% of stores an hour); 32% of changes between 11 AM and 6 PM.
+- **How it lines up:** the diesel crowd's miss is flat until about 1 PM and then shrinks through 6 PM (Q015), and unexplained crowd moves bunch around noon and 6 PM (P05). Both sit right after the two diesel waves.
+- **Sample and what is open:** about 3 days, one falling week, two chains (about 690 of the 9,000+ truckstops in the OPIS diesel survey). Whether the waves keep their hours on rising days is open; the recorder adds a day every day.
+- **Data:** `python3 tools/truckstop_hours.py` → `research/engine_room/truckstop_reprice_hours.csv`. Source hunt write-up: `research/2026-11-28_same-day-price-sources.md`.
 
 ### Q015 · 2026-11-28 02:39 PM ET · Morning check: is the national crowd slow in its first hours after a drop?
 - **Asked by Dan:** "Ok check morning" (Q014 saw the state crowd lag in the morning after a drop).

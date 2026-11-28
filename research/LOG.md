@@ -4,6 +4,16 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (2:45 PM) · Chat 7 · Hunt: free same-day station prices; truckstop repricing hours (Q016)
+
+- **Asked (Dan):** "Hunt": free sources of the same-day prices the crowd may be reading between late morning and 6 PM.
+- **Did:** web search + page reads (OPIS retail method, AAA, Pilot, WEX, TruckMaster, Google Places, apps); write-up `research/2026-11-28_same-day-price-sources.md`. Counted repricing hours in our own truckstop files (`tools/truckstop_hours.py`). Nothing new is being recorded.
+- **Learned (web):** OPIS diesel = 9,000+ truckstops from fuel cards and direct chain feeds, file at 7:30 AM; gas = up to 150,000 stations from fleet cards, retailer feeds and app reports. The day window and cutoff are not in the method page. Pilot publishes a table of 936 stores (diesel + unleaded) with a download link. WEX Connect shows card-payment prices live (app only). Google Places prices are a paid field with storage limits.
+- **Learned (our data, about 3 days):** Love's diesel changes at 10 AM-noon and 4-5 PM ET, TA at noon; 79-87% of diesel changes are first seen 11 AM-6 PM. Gas at Love's reprices around the clock. The diesel waves sit right before the hours the diesel crowd sharpens (Q015) and the noon / 6 PM crowd moves (P05).
+- **Verified / assumed:** verified = OPIS sources and reach (its page), Pilot's public table (page read), repricing hours (our files). Assumed = AAA diesel is that OPIS truckstop survey; Pilot's table refreshes during the day.
+- **Open flags:** Pilot's site terms are not read (a search only found an unrelated pilot.com). The Love's / TA terms check has been listed as pending since Chat 4 (CB10) while the recorder runs.
+- **Next (proposed, needs Dan):** read Pilot's and Love's / TA's site terms; if they allow it, add Pilot to the hourly recorder. Then score "truckstop move by noon" and "by 5 PM" against the crowd as days accumulate.
+
 ### 2026-11-28 (2:39 PM) · Chat 7 · RESULT: morning check (Q015)
 
 - **The deciding number:** after a drop the national crowd's morning miss is inside noise (gas 9 AM 0.03c too high, noise 0.13, 97 days; 10 AM 0.09c, noise 0.11; diesel 9 AM 0.07c too low, noise 0.23). The state-market morning lag (Q014) does not show nationally.
