@@ -1,6 +1,6 @@
 # Backtest master: coverage and vetting
 
-Built by `tools/backtest_master.py` on 2026-11-28 17:53 UTC. Rules: see the docstring of that file.
+Built by `tools/backtest_master.py` on 2026-11-28 18:05 UTC. Rules: see the docstring of that file.
 
 ## Market canvas (Kalshi ladders)
 
@@ -71,7 +71,7 @@ Settlement: every series settles on AAA's national average for ONE date (rule te
 |   2025 |                  311 |               327 |
 |   2026 |                  291 |               328 |
 
-Source used per day: {"wayback_current": 1655, "wayback_week_ago": 432, "kalshi_settlement": 391, "wayback_yesterday": 202, "kalshi_weekly_settlement": 15, "kalshi_monthly_settlement": 2, "db:aaa_site": 1}
+Source used per day: {"wayback_current": 1655, "wayback_week_ago": 434, "kalshi_settlement": 391, "wayback_yesterday": 200, "kalshi_weekly_settlement": 15, "kalshi_monthly_settlement": 2, "db:aaa_site": 1}
 
 ## Inputs (engine canvas)
 
