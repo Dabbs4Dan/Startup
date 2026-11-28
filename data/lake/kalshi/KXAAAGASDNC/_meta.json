@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDNC",
- "pulled_utc": "2026-11-28 09:28",
+ "pulled_utc": "2026-11-28 17:45",
  "found": true,
  "title": "North Carolina gas price",
  "frequency": "daily",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.1900",
   "_tier": "historical"
  },
- "markets_live": 1045,
+ "markets_live": 1028,
  "markets_historical": 519,
  "markets_total": 1418,
  "events": 74,
