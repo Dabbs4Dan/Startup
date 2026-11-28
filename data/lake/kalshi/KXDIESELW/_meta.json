@@ -1,6 +1,6 @@
 {
  "series": "KXDIESELW",
- "pulled_utc": "2026-11-28 09:24",
+ "pulled_utc": "2026-11-28 17:40",
  "found": true,
  "title": "diesel price week",
  "frequency": "weekly",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[240]"
+  "markets": "list[209]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -71,7 +71,7 @@
   "yes_sub_title": "Above $6.72",
   "_tier": "historical"
  },
- "markets_live": 240,
+ "markets_live": 209,
  "markets_historical": 248,
  "markets_total": 436,
  "events": 16,
