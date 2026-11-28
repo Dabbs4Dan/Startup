@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDGA",
- "pulled_utc": "2026-11-28 09:26",
+ "pulled_utc": "2026-11-28 17:43",
  "found": true,
  "title": "Georgia gas price",
  "frequency": "daily",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.2400",
   "_tier": "historical"
  },
- "markets_live": 1038,
+ "markets_live": 1021,
  "markets_historical": 491,
  "markets_total": 1373,
  "events": 73,
