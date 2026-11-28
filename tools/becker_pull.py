@@ -42,7 +42,7 @@ class ResumableHTTP(io.RawIOBase):
     """Reads a big file over HTTP; if the connection drops, reconnects with a Range header and carries on."""
 
     def __init__(self, url, tries=50):
-        self.url, self.pos, self.tries, self.resp = url, 0, tries, None
+        self.url, self.pos, self.tries, self.resp, self.total, self.next_log = url, 0, tries, None, None, 1
 
     def _open(self):
         import urllib.request
@@ -50,6 +50,12 @@ class ResumableHTTP(io.RawIOBase):
         self.resp = urllib.request.urlopen(req, timeout=120)
         if self.pos and self.resp.status != 206:
             raise RuntimeError("server ignored Range: cannot resume")
+        cr = self.resp.headers.get("Content-Range")  # bytes a-b/total
+        if cr and "/" in cr and cr.rsplit("/", 1)[1].isdigit():
+            self.total = int(cr.rsplit("/", 1)[1])
+        elif self.total is None and self.resp.headers.get("Content-Length"):
+            self.total = self.pos + int(self.resp.headers["Content-Length"])
+        print(f"connected at {self.pos/2**30:.2f} GiB of {(self.total or 0)/2**30:.2f} GiB", flush=True)
 
     def readable(self):
         return True
@@ -60,9 +66,14 @@ class ResumableHTTP(io.RawIOBase):
                 if self.resp is None:
                     self._open()
                 n = self.resp.readinto(b)
-                if n == 0 and self.pos == 0:
-                    return 0
+                if n == 0:
+                    if self.total is not None and self.pos >= self.total:
+                        return 0  # real end of file
+                    raise ConnectionError("server closed the connection early")
                 self.pos += n
+                if self.pos >= self.next_log * 2**30:
+                    print(f"downloaded {self.pos/2**30:.1f} GiB", flush=True)
+                    self.next_log += 1
                 return n
             except Exception as e:
                 print(f"connection dropped at {self.pos/2**30:.2f} GiB ({e}); retry {attempt+1}", flush=True)
