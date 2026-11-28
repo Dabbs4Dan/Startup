@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDMD",
- "pulled_utc": "2026-11-28 09:28",
+ "pulled_utc": "2026-11-28 17:45",
  "found": true,
  "title": "Maryland gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[998]"
+  "markets": "list[981]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.4100",
   "_tier": "historical"
  },
- "markets_live": 998,
+ "markets_live": 981,
  "markets_historical": 224,
  "markets_total": 1066,
  "events": 58,
