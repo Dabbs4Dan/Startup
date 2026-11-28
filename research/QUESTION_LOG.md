@@ -8,13 +8,25 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. **Count now: 8,380.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. **Count now: 8,410.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Additive only (Dan, 2026-11-28):** an entry is a dated observation with its sample size. It never closes a door.
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q014 · 2026-11-28 12:50 PM ET · State gas markets: does "weekend numbers after a rise" show there too?
+- **Asked by Dan:** "States" (test the Q012 gas weekend group on the 2,629 state days).
+- **What was built:** `tools/state_check.py`, from the raw files of Kalshi's 50 state gas ladders (Aug 24 to Nov 14 2026). For every state and day: the state's own AAA numbers, the move heading in, the crowd's center built with the same rule as the national markets, and YES / NO on the one line nearest the center. Fifty states share each calendar day, so the day is the sample.
+- **How much is usable:** at 10 AM only 52% of state-days have a readable center (1,330 of 2,561); at 10 PM 83%. State mornings are thin.
+- **The deciding number (written before running): weekend numbers after a rise, 10 AM.** 67 state-days on 22 calendar days. The state's last move was +1.6c, the crowd expected +0.5c more, +0.4c came. The crowd was 0.13c too high (noise 0.28). Same direction as the national group (0.52c too high) at about a quarter of the size, and inside its noise. First half 0.14c, second half 0.10c. So the national group stays a 19-day observation: the states neither repeat it clearly nor go against it.
+- **The AAA side does repeat, on 50 separate price series:** a rise mostly stalls going into a weekend number. About 23% of the last rise came again on Saturday-to-Monday numbers, against about 69% on Tuesday-to-Friday numbers. The state crowd already expects that stall (it priced 30%).
+- **Something different showed more clearly:** at 10 AM the state crowd lags after a drop. Weekend numbers after a drop: 468 state-days on 32 calendar days, crowd expected -0.7c, -1.05c came, so 0.36c too high (noise 0.17), below the crowd on 81% of days, in both halves (0.46c and 0.25c). By 10 PM it is gone (0.02c, noise 0.08). Reads as slow morning quotes in thin markets. Buying NO there at 10 AM: -7.8 per $100 (noise 25.4); the wide price gaps take it.
+- **An echo of the evening pattern (P17):** at 10 PM after a rise on Tuesday-to-Friday numbers, YES on the center line paid -55.2 per $100 (noise 12.4; 129 state-days, 39 calendar days) with the crowd 0.13c too high (noise 0.18). NO there: -6.4 (noise 15.8).
+- **Cost in state markets:** at 10 PM both sides of the center line lose in most groups (YES -25 to -55, NO -6 to -30). The price gaps are wide.
+- **Sample and what is open:** look-back, about 30 groups, one falling autumn (so few rises: 67 morning state-days). 9 of the 19 national days sit inside this window and the national number is a blend of the states, so this is a related look, not a fresh one. Assumed, not checked: state numbers post on the national schedule (about 3:30 AM).
+- **Data:** `python3 tools/state_check.py` → `research/engine_room/state_weekend_check.csv` (`lab.state_weekend_check`), `state_weekend_check_summary.csv`. Sheet tab "AAA moves", part I.
 
 ### Q013 · 2026-11-28 12:46 PM ET · Combine test with futures added: does wholesale help history's guess?
 - **Asked by Dan:** "Ok futures" (the next step after Q012).

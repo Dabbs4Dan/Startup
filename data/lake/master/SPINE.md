@@ -1,6 +1,6 @@
 # The spine: how every research table connects
 
-Built by `tools/spine.py` on 2026-11-28 17:49 UTC. Re-run after any table is rebuilt. Read this before adding a table.
+Built by `tools/spine.py` on 2026-11-28 17:50 UTC. Re-run after any table is rebuilt. Read this before adding a table.
 
 **Master version: `m20261128-7ccc171c`** (built 2026-11-28 17:49 UTC; `data/lake/master/VERSION.json`). Every result names the version it read.
 
@@ -29,6 +29,7 @@ Built by `tools/spine.py` on 2026-11-28 17:49 UTC. Re-run after any table is reb
 | **aaa_moves** | L2 roll-up (the answer itself) | E1 | fuel x date | 2696 |  | 2022-11-28 | 2026-11-27 | 0 | `tools/aaa_moves.py` | `research/engine_room/aaa_moves.csv` |
 | **open_gap_ratio** | L3 ratio (first hand-built) | both | event x snapshot_date | 2109 | 493 | 2023-09-18 | 2026-11-27 | 0 | `tools/open_gap_ratio.py` | `research/engine_room/open_gap_ratio.csv` |
 | **combine_test** | L3 scan (history vs crowd) | E1 | fuel x date | 267 |  | 2026-04-15 | 2026-11-27 | 0 | `tools/combine_test.py` | `research/engine_room/combine_test.csv` |
+| **state_weekend_check** | side table (state gas ladders, not in the master) | E1 | state x date x slot | 5122 |  | 2026-08-25 | 2026-11-14 | 0 | `tools/state_check.py` | `research/engine_room/state_weekend_check.csv` |
 | **slice_scan** | L3 scan | E1 | market x fav_side x bet x slice | 1330 |  |  |  | 0 | `tools/slice_scan.py` | `research/engine_room/slice_scan.csv` |
 | **mm_model_scorecard** | L4 market-maker copy | both | fuel x slice | 6 |  |  |  | 0 | `tools/mm_model.py` | `research/engine_room/mm_model_scorecard.csv` |
 | **mm_anchor_scorecard** | L4 market-maker copy | both | fuel x slice | 6 |  |  |  | 0 | `tools/mm_anchor.py` | `research/engine_room/mm_anchor_scorecard.csv` |

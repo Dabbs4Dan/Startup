@@ -4,6 +4,21 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (12:50 PM) · Chat 7 · RESULT: state gas ladders, second look (Q014)
+
+- **The deciding number:** weekend numbers after a rise, 10 AM, day as the sample: 67 state-days on 22 days, crowd 0.13c too high (noise 0.28); halves 0.14c / 0.10c. Same direction as the national group (0.52c), a quarter of the size, inside noise. Not clearly repeated; not contradicted.
+- **Saw:** (1) AAA side repeats on 50 series: 23% of a rise carries into Sat-Mon numbers vs 69% into Tue-Fri; the state crowd prices 30%. (2) 10 AM state crowd lags after a drop on weekend numbers: 0.36c too high (noise 0.17; 468 state-days, 32 days, 81% of days, both halves), gone by 10 PM (0.02c); NO at the center -7.8 per $100 (noise 25.4). (3) 10 PM after a midweek rise: YES at the center -55.2 (noise 12.4), crowd 0.13c too high (noise 0.18): an echo of P17. (4) Coverage: a usable center on 52% of state-days at 10 AM, 83% at 10 PM. Both sides of the center line lose in most 10 PM groups (wide gaps).
+- **Verified:** fee type quadratic x1 for the state series (metadata); same open and close as national. **Assumed:** state numbers post about 3:30 AM like the national one.
+- **Next (proposed):** the morning lag suggests looking at how fast the NATIONAL crowd moves between the open and 10 AM after a drop (the 5-minute recorder data can show it); or keep adding inputs to the forecast (futures rises vs drops, bet-day futures).
+
+### 2026-11-28 (12:49 PM) · Chat 7 · PLAN: the gas weekend-after-a-rise group on the state markets (Dan: "states")
+
+- **Question:** Q012 saw that on national gas weekend numbers (Sat-Mon) right after a rise, the 10 AM crowd expected more rise than came (19 days, 0.52c too high, YES -73 per $100). Does the same show on Kalshi's 50 state gas ladders (Aug 24 - Nov 14 2026, 2,629 events)?
+- **How:** `tools/state_check.py`, raw state files only (they are not in the master). Per state and day: the state's own AAA numbers from the settle values, the move heading in, the crowd center at 10 AM built with the master's exact rule (last hourly quote per line within 6 hours, lines with a bid-ask of 10c or less, where the ladder crosses 50%), and YES / NO on the one line nearest the center with ask + fee.
+- **The number that decides it (set before running):** Sat-Mon numbers after a rise (state's own move above +0.3c), at 10 AM: the crowd's miss (came minus crowd expected). Fifty states share each calendar day, so **the day is the sample**: average across states per day, then noise across days. Reads as "shows here too" if the miss is negative beyond its noise. Reported next to it, same table: Tue-Fri after a rise, Sat-Mon after a drop, the 10 PM slot, YES / NO at the center line, first half vs second half of days, and how many state-days have a usable center at all.
+- **Verified:** rule text (AAA average regular gas for the state, strictly greater), half-cent lines, open 8 AM / close 11:59 PM ET, fee type quadratic x1 (series metadata). **Assumed:** state numbers post on the national schedule (about 3:30 AM), so yesterday's state number is known at the 10 AM bet.
+- **Not independent of Q012:** 9 of the 19 national days fall inside this window, and the national number is a blend of the states.
+
 ### 2026-11-28 (12:46 PM) · Chat 7 · RESULT: combine test with futures (Q013)
 
 - **Number 1 (typical miss):** diesel average miss 0.75c (history) → 0.67c (history + futures), crowd 0.63c. Gas 0.81c → 0.81c, crowd 0.58c.
