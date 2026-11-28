@@ -4,6 +4,15 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (12:56 PM) · Chat 7 · Builder bug 4 found and fixed: futures inputs mixed sources at random
+
+- **How it was found:** the master version changed (0345b9a1 → 7ccc171c) on a rebuild that only added 2 vault events. Chased the same day: past `fut_ho` and `fut_brent` values had changed on about 1,200 dates.
+- **Cause:** `inputs_daily()` joined three futures sources (EIA, the project DBs, Yahoo daily) and used `sort_index()`, which does not keep the order of equal dates, so `keep="last"` took a random source per day. Since Jul 2024: 36% of HO days, 25% of RBOB, 56% of Brent, 46% of WTI did not match the Yahoo daily file (typical difference 3-4c per gallon; Brent mixed with EIA spot). It has been there since the master was first built (Chat 6).
+- **Fix:** stable sort + an assert that Yahoo wins on every day it has (the build fails otherwise). 0 mismatches after. Master **m20261128-cb6e05f7**. Vault holds 2 events (settle 11/28): the first real day went into the lockbox as designed.
+- **Also changed in this rebuild:** AAA history now reaches back to Jan 2023 (2,582 day-to-day changes, was 1,378): the Internet Archive rows the warehouse job had been dropping since 11/25 landed after this morning's fix.
+- **Re-run and logged (re-run lines in QUESTION_LOG):** Q008, Q010, Q012, Q013, P09, P20, P21. Moves were small: pass-through the same (diesel 0.06 / 0.21 / 0.43 / 0.64); gas "+ futures" at the open 0.58c → 0.66c (that gain is gone); market-maker copy gas daily 16.3 → 14.5 points, diesel daily 16.5 → 17.2; Q013 diesel on-our-side 67% → 62%, center-line bet -5.5 → -16.0 (noise 27.3), gas -0.9 → -10.5 (noise 21.2).
+- **Not re-run:** deep scan (reads the old diesel DB with its own futures column); slices' futures ratios were rebuilt by `slice_scan.py` but its scan results were not re-read.
+
 ### 2026-11-28 (12:50 PM) · Chat 7 · RESULT: state gas ladders, second look (Q014)
 
 - **The deciding number:** weekend numbers after a rise, 10 AM, day as the sample: 67 state-days on 22 days, crowd 0.13c too high (noise 0.28); halves 0.14c / 0.10c. Same direction as the national group (0.52c), a quarter of the size, inside noise. Not clearly repeated; not contradicted.

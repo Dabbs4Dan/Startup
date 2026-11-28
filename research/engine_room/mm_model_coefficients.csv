@@ -1,24 +1,24 @@
 fuel,slice,layer,term,value
-diesel,daily,A center,constant,0.034
-diesel,daily,A center,aaa_chg_1d_c,0.7926
-diesel,daily,A center,aaa_chg_5d_c,0.0147
-diesel,daily,A center,fut_main_chg_1d_c,0.0369
-diesel,daily,A center,fut_main_chg_5d_c,0.0012
-diesel,daily,A center,retail_gap_c,-0.004
-diesel,daily,B width S4 (all rows),constant,0.7441
-diesel,daily,B width S4 (all rows),log(days left),0.3494
-diesel,daily,B width S4 (all rows),jumpiness 5d,-0.0454
-diesel,daily,B width S4 (all rows),crowd's own recent miss (last 5 ladders),0.693
-diesel,daily,B width,constant,0.6151
-diesel,daily,B width,log(days left),0.2922
-diesel,daily,B width,jumpiness 5d,0.0204
-diesel,daily,B width,crowd's own recent miss (last 5 ladders),0.2767
-diesel,weekly,A center,constant,-0.9839
-diesel,weekly,A center,yesterday's AAA move x momentum length,0.7384
-diesel,weekly,A center,retail gap x reach,0.1681
-diesel,weekly,A center,futures 5d move x reach,0.7134
-diesel,weekly,A center,futures 20d move x reach,0.6319
-diesel,weekly,A center,drift per day,0.092
+diesel,daily,A center,constant,0.0193
+diesel,daily,A center,aaa_chg_1d_c,0.7966
+diesel,daily,A center,aaa_chg_5d_c,0.013
+diesel,daily,A center,fut_main_chg_1d_c,0.0361
+diesel,daily,A center,fut_main_chg_5d_c,0.0015
+diesel,daily,A center,retail_gap_c,-0.0027
+diesel,daily,B width S4 (all rows),constant,0.733
+diesel,daily,B width S4 (all rows),log(days left),0.3468
+diesel,daily,B width S4 (all rows),jumpiness 5d,-0.0429
+diesel,daily,B width S4 (all rows),crowd's own recent miss (last 5 ladders),0.6875
+diesel,daily,B width,constant,0.6156
+diesel,daily,B width,log(days left),0.29
+diesel,daily,B width,jumpiness 5d,0.019
+diesel,daily,B width,crowd's own recent miss (last 5 ladders),0.2783
+diesel,weekly,A center,constant,-0.6526
+diesel,weekly,A center,yesterday's AAA move x momentum length,0.4932
+diesel,weekly,A center,retail gap x reach,0.1773
+diesel,weekly,A center,futures 5d move x reach,0.7081
+diesel,weekly,A center,futures 20d move x reach,0.5192
+diesel,weekly,A center,drift per day,0.0453
 diesel,weekly,B width S4 (all rows),constant,0.462
 diesel,weekly,B width S4 (all rows),log(days left),0.554
 diesel,weekly,B width S4 (all rows),jumpiness 5d,0.1228
@@ -27,12 +27,12 @@ diesel,weekly,B width,constant,1.1089
 diesel,weekly,B width,log(days left),0.5688
 diesel,weekly,B width,jumpiness 5d,0.3184
 diesel,weekly,B width,crowd's own recent miss (last 5 ladders),0.1961
-gas,daily,A center,constant,0.0988
-gas,daily,A center,aaa_chg_1d_c,0.7024
-gas,daily,A center,aaa_chg_5d_c,0.005
-gas,daily,A center,fut_main_chg_1d_c,0.0329
-gas,daily,A center,fut_main_chg_5d_c,0.0037
-gas,daily,A center,retail_gap_c,-0.0186
+gas,daily,A center,constant,0.0945
+gas,daily,A center,aaa_chg_1d_c,0.6869
+gas,daily,A center,aaa_chg_5d_c,0.0072
+gas,daily,A center,fut_main_chg_1d_c,0.0301
+gas,daily,A center,fut_main_chg_5d_c,0.0045
+gas,daily,A center,retail_gap_c,-0.0185
 gas,daily,B width S4 (all rows),constant,0.7711
 gas,daily,B width S4 (all rows),log(days left),0.3871
 gas,daily,B width S4 (all rows),jumpiness 5d,-0.0824
@@ -50,43 +50,43 @@ gas,daily,B width,mark noon,-4.4797
 gas,daily,B width,mark 3pm,-3.9415
 gas,daily,B width,mark 6pm,-3.2072
 gas,daily,B width,mark 10pm,-1.5012
-gas,monthly,A center,constant,-0.1686
-gas,monthly,A center,yesterday's AAA move x momentum length,0.1487
-gas,monthly,A center,retail gap x reach,-0.0439
-gas,monthly,A center,futures 5d move x reach,0.1172
-gas,monthly,A center,futures 20d move x reach,0.042
-gas,monthly,A center,drift per day,-0.0768
-gas,monthly,B width S4 (all rows),constant,0.7098
-gas,monthly,B width S4 (all rows),log(days left),0.6368
-gas,monthly,B width S4 (all rows),jumpiness 5d,0.5696
-gas,monthly,B width S4 (all rows),crowd's own recent miss (last 5 ladders),-0.2984
-gas,monthly,B width,constant,0.9043
-gas,monthly,B width,log(days left),0.348
-gas,weekly,A center,constant,0.2219
-gas,weekly,A center,aaa_chg_1d_c,0.2316
-gas,weekly,A center,aaa_chg_5d_c,-0.0138
-gas,weekly,A center,fut_main_chg_1d_c,0.1542
-gas,weekly,A center,fut_main_chg_5d_c,-0.0015
-gas,weekly,A center,retail_gap_c,-0.006
-gas,weekly,A center,aaa_chg_1d_c x days,0.0367
-gas,weekly,A center,aaa_chg_5d_c x days,0.0868
-gas,weekly,A center,fut_main_chg_1d_c x days,-0.0347
-gas,weekly,A center,fut_main_chg_5d_c x days,0.029
-gas,weekly,A center,retail_gap_c x days,-0.0119
-gas,weekly,B width S4 (all rows),constant,0.2342
-gas,weekly,B width S4 (all rows),log(days left),0.8275
-gas,weekly,B width S4 (all rows),jumpiness 5d,0.166
-gas,weekly,B width S4 (all rows),crowd's own recent miss (last 5 ladders),0.286
-gas,weekly,B width,constant,1.0737
-gas,weekly,B width,log(days left),0.6303
-gas,weekly,B width,jumpiness 5d,0.1942
-gas,weekly,B width,jumpiness 20d,0.0288
-gas,weekly,B width,size of expected move,0.25
-gas,weekly,B width,size of yesterday's move,-0.0491
-gas,weekly,B width,size of last ladder's miss,0.1931
-gas,weekly,B width,mark open,-0.4783
-gas,weekly,B width,mark 10am,-0.8455
-gas,weekly,B width,mark noon,-0.8704
-gas,weekly,B width,mark 3pm,-0.9222
-gas,weekly,B width,mark 6pm,-0.9022
-gas,weekly,B width,mark 10pm,-0.9235
+gas,monthly,A center,constant,-0.2824
+gas,monthly,A center,yesterday's AAA move x momentum length,0.1501
+gas,monthly,A center,retail gap x reach,-0.1128
+gas,monthly,A center,futures 5d move x reach,0.0678
+gas,monthly,A center,futures 20d move x reach,0.0584
+gas,monthly,A center,drift per day,-0.0426
+gas,monthly,B width S4 (all rows),constant,0.7419
+gas,monthly,B width S4 (all rows),log(days left),0.6065
+gas,monthly,B width S4 (all rows),jumpiness 5d,0.5705
+gas,monthly,B width S4 (all rows),crowd's own recent miss (last 5 ladders),-0.3539
+gas,monthly,B width,constant,0.9173
+gas,monthly,B width,log(days left),0.3509
+gas,weekly,A center,constant,0.2352
+gas,weekly,A center,aaa_chg_1d_c,0.1957
+gas,weekly,A center,aaa_chg_5d_c,-0.0099
+gas,weekly,A center,fut_main_chg_1d_c,0.1094
+gas,weekly,A center,fut_main_chg_5d_c,0.0053
+gas,weekly,A center,retail_gap_c,-0.0006
+gas,weekly,A center,aaa_chg_1d_c x days,0.0387
+gas,weekly,A center,aaa_chg_5d_c x days,0.087
+gas,weekly,A center,fut_main_chg_1d_c x days,-0.0271
+gas,weekly,A center,fut_main_chg_5d_c x days,0.0272
+gas,weekly,A center,retail_gap_c x days,-0.0142
+gas,weekly,B width S4 (all rows),constant,0.2536
+gas,weekly,B width S4 (all rows),log(days left),0.8251
+gas,weekly,B width S4 (all rows),jumpiness 5d,0.1622
+gas,weekly,B width S4 (all rows),crowd's own recent miss (last 5 ladders),0.2976
+gas,weekly,B width,constant,1.0345
+gas,weekly,B width,log(days left),0.6069
+gas,weekly,B width,jumpiness 5d,0.2203
+gas,weekly,B width,jumpiness 20d,-0.0014
+gas,weekly,B width,size of expected move,0.2815
+gas,weekly,B width,size of yesterday's move,-0.0949
+gas,weekly,B width,size of last ladder's miss,0.1969
+gas,weekly,B width,mark open,-0.4534
+gas,weekly,B width,mark 10am,-0.785
+gas,weekly,B width,mark noon,-0.815
+gas,weekly,B width,mark 3pm,-0.8662
+gas,weekly,B width,mark 6pm,-0.8593
+gas,weekly,B width,mark 10pm,-0.8753

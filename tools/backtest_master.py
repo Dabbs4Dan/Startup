@@ -145,9 +145,15 @@ def inputs_daily(aaa):
     for name, eia in (("ho", "eia_ho_futures_m1.csv"), ("rbob", "eia_rbob_futures_m1.csv"), ("brent", "eia_brent_spot.csv"), ("wti", "eia_wti_spot.csv"), ("natgas", None)):
         y, e = read_hist(f"fut_{name}_1d.csv"), read_hist(eia) if eia else None
         got = [x for x in (e, dbf.get(name), y) if x is not None]
-        s = pd.concat(got).sort_index() if got else None
+        # 2026-11-28 fix (builder bug 4): the sort must be STABLE. The default sort does not keep the order of equal dates,
+        # so "keep last" picked a random source per day (EIA spot, a frozen part-day value from the project DB, or Yahoo):
+        # 25-56% of days since Jul 2024 did not match Yahoo, and past values changed from one rebuild to the next.
+        s = pd.concat(got).sort_index(kind="stable") if got else None
         if s is not None:
             s = s[~s.index.duplicated(keep="last")]
+            if y is not None:                                    # Yahoo daily is the best source: it must win on every day it has
+                bad = int((~np.isclose(s.reindex(y.index).values, y.values, atol=1e-9)).sum())
+                assert bad == 0, f"fut_{name}: {bad} days do not match the Yahoo daily file"
         add(f"fut_{name}", s, 1, "daily")
     for f in sorted(glob.glob(str(LAKE / "history" / "eia_*.csv"))):
         name = pathlib.Path(f).stem[4:]
