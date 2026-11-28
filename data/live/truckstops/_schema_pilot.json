@@ -1,0 +1,96 @@
+{
+ "stores_in_table": 936,
+ "store_keys": [
+  "bioBlend",
+  "city",
+  "country",
+  "currency",
+  "fuelPrices",
+  "interstate",
+  "lineOfBusinesses",
+  "locationId",
+  "state"
+ ],
+ "sample": [
+  {
+   "locationId": "907",
+   "city": "Miles City",
+   "state": "MT",
+   "country": "United States",
+   "interstate": "I-94, Exit 138",
+   "currency": "USD",
+   "lineOfBusinesses": [
+    {
+     "description": "Pilot"
+    }
+   ],
+   "fuelPrices": [
+    {
+     "description": "Super",
+     "price": 3.659
+    },
+    {
+     "description": "Unleaded",
+     "price": 3.259
+    },
+    {
+     "description": "Diesel #2",
+     "price": 5.299
+    },
+    {
+     "description": "Plus",
+     "price": 3.459
+    },
+    {
+     "description": "DEF",
+     "price": 3.049
+    }
+   ],
+   "bioBlend": [
+    {
+     "intendedBlend": "B0"
+    }
+   ]
+  },
+  {
+   "locationId": "908",
+   "city": "Butte",
+   "state": "MT",
+   "country": "United States",
+   "interstate": "I-90, Exit 122",
+   "currency": "USD",
+   "lineOfBusinesses": [
+    {
+     "description": "Pilot"
+    }
+   ],
+   "fuelPrices": [
+    {
+     "description": "Super",
+     "price": 3.889
+    },
+    {
+     "description": "Unleaded",
+     "price": 3.289
+    },
+    {
+     "description": "Diesel #2",
+     "price": 5.349
+    },
+    {
+     "description": "Plus",
+     "price": 3.589
+    },
+    {
+     "description": "DEF",
+     "price": 4.689
+    }
+   ],
+   "bioBlend": [
+    {
+     "intendedBlend": "B0"
+    }
+   ]
+  }
+ ]
+}
