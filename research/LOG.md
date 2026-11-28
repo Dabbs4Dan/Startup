@@ -4,6 +4,21 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (12:39 PM) · Chat 7 · RESULT: combine test (Q012); feed health false alarm fixed
+
+- **Result (the number set in the plan):** gap of 0.5c or more between AAA history and the 10 AM crowd. Diesel 52 days: real number on history's side 66% (noise 15), by 0.36c (noise 0.25); first half 79%, second half 52%; bets on that side -37.3 per $100 (noise 15.8). Gas 77 days: 50%; bets -3.9 (noise 40.5). Crowd closer overall (diesel 0.35c vs 0.51c; gas 0.37c vs 0.56c).
+- **Saw:** the crowd already prices the carry and the weekly rhythm. One group stands out: gas Sat-Mon numbers after a rise (19 days): crowd 0.52c too high (noise 0.30, both halves), below the crowd 79% of days, YES -73 per $100 (noise 16). Found among 12 groups per fuel and echoes Q010.
+- **Also fixed:** `warehouse.yml` computed feed health from a checkout that was hours old, so live feeds read STALE at 16:22 UTC while the files were current to 12:01 PM ET (checked file by file). The job now refreshes `data/live` just for the check and never commits it.
+- **Vault:** still 0 events held back; at the 09:24 UTC rebuild the markets settling 11/28 were not in Kalshi's settled list yet. First real test comes with the next daily rebuild.
+- **Next (proposed):** add the 2-3 day futures delay to "history says" and score it the same way; look at the gas weekend-after-a-rise group on the 2,629 state days as a second look.
+
+### 2026-11-28 (12:38 PM) · Chat 7 · PLAN: combine test (size of the move heading in x weekday x the crowd's carry)
+
+- **Question (Dan: "another test to combine"):** when AAA's own history (how big the last move was, which way, and which weekday comes next) says one thing and the 10 AM crowd says another, who is closer, and did the busy lines pay on history's side?
+- **How:** `tools/combine_test.py`. "History says" = a small walk-forward fit on AAA days only: next change = weekday effect + carry of the last rise + carry of the last drop, refit every day on earlier days only (200+ days of history before the first forecast). "Crowd says" = crowd expected change at 10 AM (the open gap ratio is this number divided by the last move). Gap = history minus crowd. Two daily markets (the only ones with one clean number per day).
+- **The number that decides it (set before running):** on days where the gap is 0.5c or more, the share of days the real number landed on history's side of the crowd's guess (50% = coin flip), and the per-$100 result of buying that side on the 3 busy lines at 10 AM with ask + fee, with noise. Gap bands fixed: under 0.25c, 0.25-0.5c, 0.5-1c, 1c and up.
+- **Days held out:** the vault (after 2026-11-27). Every forecast uses only earlier days. First half vs second half shown.
+
 ### 2026-11-28 (4:23 AM) · Chat 7 · RESULT: AAA change table + open gap ratio (Q010, Q011)
 
 - **Did:** `tools/aaa_moves.py` (1,558 fuel-days, 1,378 changes, fixed percent bands; windows table for weekly / monthly; 196 summary rows) and `tools/open_gap_ratio.py` (Dan's first hand-built ratio; 2,109 market-days, 1,006 with a ratio; 64 summary rows). Both in the warehouse (`lab.aaa_moves`, `lab.open_gap_ratio`), the spine, and the daily rebuild. Sheet tab "AAA moves". Trial count 8,020 → 8,280.

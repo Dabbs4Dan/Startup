@@ -1,11 +1,11 @@
 feed,last row (UTC),expected every (min),minutes since,status
-"Kalshi strikes, 5-min (live recorder)",2026-11-28 04:55,15,687.0,STALE
-"Kalshi order book, 15-min (live recorder)",2026-11-28 04:45,30,697.0,STALE
-"AAA national, 15-min (live recorder)",2026-11-28 11:21,30,302.0,STALE
-"Futures quotes, 5-min (live recorder)",2026-11-28 11:26,15,297.0,STALE
-"Love's truckstops, hourly (Chat 4)",2026-11-28 11:59,90,263.0,STALE
-"TA truckstops, hourly (Chat 4)",2026-11-28 11:59,90,263.0,STALE
-Kalshi trades + 1-min candles (daily job),2026-10-27 03:58,2160,46824.0,STALE
-Kalshi hourly candles + settlements (daily job),,2160,,NO DATA
-AAA state prices (daily job),2026-11-27 12:00,2160,1703.0,OK
-EIA spot prices (warehouse job),2026-11-24 20:00,5760,5543.0,OK
+"Kalshi strikes, 5-min (live recorder)",2026-11-28 17:01,15,39.0,OK
+"Kalshi order book, 15-min (live recorder)",2026-11-28 16:56,30,44.0,OK
+"AAA national, 15-min (live recorder)",2026-11-28 16:56,30,44.0,OK
+"Futures quotes, 5-min (live recorder)",2026-11-28 17:01,15,39.0,OK
+"Love's truckstops, hourly (Chat 4)",2026-11-28 17:08,90,32.0,OK
+"TA truckstops, hourly (Chat 4)",2026-11-28 17:08,90,32.0,OK
+Kalshi trades + 1-min candles (daily job),2026-11-28 15:33,2160,127.0,OK
+Kalshi hourly candles + settlements (daily job),2026-11-28 16:00,2160,101.0,OK
+AAA state prices (daily job),2026-11-28 12:00,2160,341.0,OK
+EIA spot prices (warehouse job),2026-11-24 20:00,5760,5621.0,OK

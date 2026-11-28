@@ -8,13 +8,23 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. **Count now: 8,280.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. **Count now: 8,320.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Additive only (Dan, 2026-11-28):** an entry is a dated observation with its sample size. It never closes a door.
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q012 · 2026-11-28 12:39 PM ET · Combine test: the last move's size, the weekday and the crowd's carry, in one number
+- **Asked by Dan:** "another test to combine and really carefully explain to me what's happening."
+- **How it works:** every morning two guesses for tomorrow's AAA change are put side by side. **History says** comes from AAA days only, never Kalshi: how much of the last rise or drop usually comes again (latest fit: 85% after a diesel rise, 92% after a diesel drop; gas 72% and 90%) plus what that weekday usually adds (diesel Tuesday +1.6c, Monday -0.6c; gas Wednesday +0.6c, Saturday -0.4c). It is refit each day on earlier days only. **Crowd says** is the crowd's expected change at 10 AM (the open gap ratio is this number divided by the last move). **Gap** = history minus crowd. 87 diesel and 180 gas days have both.
+- **The deciding number (written before running): days where the gap is 0.5c or more.** Diesel, 52 days: the real number landed on history's side of the crowd's guess 66% of the time (a coin flip is 50%, noise 15), by 0.36c on average (noise 0.25). First half of days 79%, second half 52%. Buying history's side on the 3 busy lines: -37.3 per $100 (noise 15.8). Gas, 77 days: 50% (noise 12), 0.11c (noise 0.24); first half 61%, second half 36%; bets -3.9 per $100 (noise 40.5).
+- **Who was closer on all days:** the crowd. Typical miss in diesel: crowd 0.35c, history 0.51c. Gas: crowd 0.37c, history 0.56c. History was the closer one on 39% and 36% of days. Moving the crowd's guess a quarter of the way toward history: diesel 0.42c, gas 0.36c.
+- **What the data shows:** the crowd already prices the carry and the weekly rhythm. In diesel, history leaned the right way two days in three, but by a third of a cent: less than one half-cent line and less than the cost of the bet.
+- **Where the three together point at something:** gas weekend numbers (Saturday to Monday) after a rise, 19 days. Last move +1.5c, the crowd expected +0.7c more, +0.2c came. The crowd was 0.52c too high (noise 0.30; first half 0.55c, second half 0.49c) and the real number came in below the crowd on 79% of those days. YES on the busy lines there: -73 per $100 (noise 16). NO: +67 (noise 94, carried by one very large winner). Next to it, gas midweek numbers after a rise (30 days): crowd +2.3c, +2.25c came. Diesel weekend numbers after a drop (22 days): crowd 0.16c too high (noise 0.19).
+- **Sample and what is open:** look-back, about 40 groups. The weekend group was seen after looking at 12 groups per fuel and it echoes Q010, so it is one observation, not two. "History says" has no futures (the 2-3 day delay, P09) and no truckstops in it yet; each can be added and scored the same way.
+- **Data:** `python3 tools/combine_test.py` → `research/engine_room/combine_test.csv` (`lab.combine_test`), `combine_test_summary.csv`. Sheet tab "AAA moves", parts F and G. Master m20261128-0345b9a1.
 
 ### Q011 · 2026-11-28 04:22 AM ET · Open gap ratio: our first hand-built ratio, one per market
 - **Asked by Dan:** "our first hand assembled ratio ... the ratio of change from previous day close to new day market open ... 6 ratios across the 3 most liquid markets for the whole dataset."

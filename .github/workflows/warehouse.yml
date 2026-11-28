@@ -50,7 +50,11 @@ jobs:
         run: python3 tools/history_pull.py wayback --since "${{ github.event.inputs.since || '2019' }}" --max-minutes "${{ github.event.inputs.minutes || '240' }}"
       - name: Warehouse catalog
         continue-on-error: true
+        run: # 2026-11-28: this job runs for hours, so its copy of data/live is old by now and feed health said STALE for live feeds that were fine.
+        run: # Look at the newest live files for the check, then put the folder back so nothing in data/live is ever committed from here.
+        run: git fetch -q origin kalshi-twins && git checkout -q origin/kalshi-twins -- data/live || true
         run: python3 tools/warehouse.py catalog
+        run: git reset -q HEAD -- data/live || true; git checkout -q -- data/live || true; git clean -fdq data/live || true
       - name: Commit
         if: always()
         run: |
