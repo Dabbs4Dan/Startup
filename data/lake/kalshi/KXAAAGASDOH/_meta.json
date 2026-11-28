@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDOH",
- "pulled_utc": "2026-11-28 09:29",
+ "pulled_utc": "2026-11-28 17:46",
  "found": true,
  "title": "Ohio gas price",
  "frequency": "daily",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.3750",
   "_tier": "historical"
  },
- "markets_live": 1287,
+ "markets_live": 1270,
  "markets_historical": 659,
  "markets_total": 1790,
  "events": 70,
