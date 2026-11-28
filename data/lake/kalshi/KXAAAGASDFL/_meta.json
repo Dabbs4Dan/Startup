@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDFL",
- "pulled_utc": "2026-11-28 09:26",
+ "pulled_utc": "2026-11-28 17:43",
  "found": true,
  "title": "Florida gas price",
  "frequency": "daily",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.4100",
   "_tier": "historical"
  },
- "markets_live": 1178,
+ "markets_live": 1161,
  "markets_historical": 775,
  "markets_total": 1747,
  "events": 77,
