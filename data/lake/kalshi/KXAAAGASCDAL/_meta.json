@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDAL",
- "pulled_utc": "2026-11-28 17:41",
+ "pulled_utc": "2026-11-28 17:57",
  "found": true,
  "title": "Alabama gas price",
  "frequency": "daily",
@@ -26,6 +26,6 @@
  "events": 15,
  "first_close": "2026-11-14T08:27:31Z",
  "last_close": "2026-11-28T08:42:56Z",
- "candle_rows_added": 54,
+ "candle_rows_added": 0,
  "markets_no_candles": 0
 }
