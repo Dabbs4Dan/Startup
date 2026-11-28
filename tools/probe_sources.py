@@ -183,7 +183,70 @@ def pilot_chunks():
     return {"chunks_read": len(seen), "hits": list(uniq.values())[:60]}
 
 
+def pages_probe():
+    """2026-11-28: read site terms + robots for the truckstop chains, and look inside Pilot's public fuel-price table
+    (pilotcompany.com/fuel-prices: 936 stores, "Download Fuel Prices" link) so a recorder can be written."""
+    import html as H
+    res = {"robots": {}, "terms": {}, "pilot": {}}
+    KEY = re.compile(r"robot|scrap|automat|crawl|spider|data.min|harvest|commercial|personal use|non-commercial|bot\b", re.I)
+
+    def text_of(page):
+        t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", page or "")
+        return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+
+    sites = {"pilot": "https://www.pilotcompany.com", "loves": "https://www.loves.com", "ta": "https://www.ta-petro.com"}
+    for name, base in sites.items():
+        st, body, _ = get(base + "/robots.txt")
+        res["robots"][name] = {"status": st, "text": (body or "")[:5000]}
+        st, home, _ = get(base + "/")
+        links = sorted({urllib.parse.urljoin(base + "/", h) for h in re.findall(r'href="([^"]+)"', home or "")
+                        if re.search(r"terms|legal|conditions|website-use", h, re.I)})
+        res["terms"][name] = {"home_status": st, "links": links[:12], "pages": {}}
+        for u in links[:5]:
+            st2, page, _ = get(u)
+            t = text_of(page)
+            sents = [x.strip() for x in re.split(r"(?<=[.;:])\s+", t) if KEY.search(x)]
+            res["terms"][name]["pages"][u] = {"status": st2, "len": len(t), "title": (re.findall(r"<title>(.*?)</title>", page or "", re.S) or [""])[0][:120],
+                                              "key_sentences": [x[:600] for x in sents[:40]], "start": t[:1500]}
+            time.sleep(0.5)
+    url = "https://www.pilotcompany.com/fuel-prices"
+    st, page, hdr = get(url)
+    P = res["pilot"]
+    P["status"], P["len"], P["content_type"] = st, len(page or ""), hdr.get("Content-Type")
+    P["download_links"] = [m[:400] for m in re.findall(r'<a[^>]*>(?:(?!</a>).){0,200}Download Fuel Prices(?:(?!</a>).){0,50}</a>', page or "", re.S | re.I)][:4]
+    P["hrefs_with_file"] = sorted({h for h in re.findall(r'href="([^"]+)"', page or "") if re.search(r"\.(csv|xlsx?|json|pdf)(\?|$)|download|fuel", h, re.I)})[:40]
+    P["count_travel_center"] = len(re.findall(r"Travel Center|Flying J|One9", page or ""))
+    P["count_store_numbers"] = len(set(re.findall(r"#(\d{2,5})\b", page or "")))
+    i = (page or "").find("#907")
+    P["around_907"] = (page or "")[max(0, i - 1500): i + 2500] if i >= 0 else None
+    j = (page or "").find("<table")
+    P["table_start"] = (page or "")[j: j + 3000] if j >= 0 else None
+    inl = sorted(re.findall(r"<script[^>]*>(.*?)</script>", page or "", re.S), key=len, reverse=True)
+    P["inline_scripts"] = [{"len": len(x), "start": x[:2500], "has_prices": len(re.findall(r"\d\.\d{3}", x))} for x in inl[:3]]
+    P["tries"] = {}
+    for u in (url + "/__data.json", url + "/__data.json?x-sveltekit-invalidated=01", "https://www.pilotcompany.com/api/fuel-prices",
+              "https://www.pilotcompany.com/fuel-prices?page=2", "https://www.pilotcompany.com/fuel-prices.csv"):
+        st2, body, h2 = get(u)
+        P["tries"][u] = {"status": st2, "type": h2.get("Content-Type"), "len": len(body or ""), "start": (body or "")[:1500],
+                         "store_numbers": len(set(re.findall(r"#(\d{2,5})\b", body or ""))), "prices": len(re.findall(r"\d\.\d{3}", body or ""))}
+        time.sleep(0.5)
+    for h in P["hrefs_with_file"]:
+        if re.search(r"download|\.(csv|xlsx?)", h, re.I):
+            u = urllib.parse.urljoin(url, h)
+            st2, body, h2 = get(u)
+            P["tries"][u] = {"status": st2, "type": h2.get("Content-Type"), "disposition": h2.get("Content-Disposition"), "len": len(body or ""), "start": (body or "")[:2000]}
+    return res
+
+
 def main():
+    if "--pages" in sys.argv:
+        t0 = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%MZ")
+        res = pages_probe()
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / f"probe_pages_{t0}.json").write_text(json.dumps(res, indent=1))
+        print(json.dumps({k: (v if k != "terms" else {n: x["links"] for n, x in v.items()}) for k, v in res.items() if k != "pilot"}, indent=1)[:3000])
+        print("pilot", res["pilot"]["status"], res["pilot"]["len"], res["pilot"]["download_links"], res["pilot"]["count_store_numbers"])
+        return
     if "--pilot" in sys.argv:
         t0 = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%MZ")
         res = pilot_chunks()
