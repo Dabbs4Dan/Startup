@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDCA",
- "pulled_utc": "2026-11-28 09:26",
+ "pulled_utc": "2026-11-28 17:43",
  "found": true,
  "title": "California gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[887]"
+  "markets": "list[870]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 6.3950",
   "_tier": "historical"
  },
- "markets_live": 887,
+ "markets_live": 870,
  "markets_historical": 648,
  "markets_total": 1379,
  "events": 77,
