@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDKY",
- "pulled_utc": "2026-11-28 17:42",
+ "pulled_utc": "2026-11-28 17:58",
  "found": true,
  "title": "Kentucky gas price",
  "frequency": "daily",
@@ -26,6 +26,6 @@
  "events": 15,
  "first_close": "2026-11-14T08:17:46Z",
  "last_close": "2026-11-28T08:43:00Z",
- "candle_rows_added": 70,
+ "candle_rows_added": 0,
  "markets_no_candles": 0
 }
