@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDPA",
- "pulled_utc": "2026-11-28 09:29",
+ "pulled_utc": "2026-11-28 17:47",
  "found": true,
  "title": "Pennsylvania gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[945]"
+  "markets": "list[928]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.5800",
   "_tier": "historical"
  },
- "markets_live": 945,
+ "markets_live": 928,
  "markets_historical": 509,
  "markets_total": 1318,
  "events": 74,
