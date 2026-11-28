@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDMN",
- "pulled_utc": "2026-11-28 09:28",
+ "pulled_utc": "2026-11-28 17:45",
  "found": true,
  "title": "Minnesota gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[928]"
+  "markets": "list[911]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.3800",
   "_tier": "historical"
  },
- "markets_live": 928,
+ "markets_live": 911,
  "markets_historical": 234,
  "markets_total": 1026,
  "events": 58,
