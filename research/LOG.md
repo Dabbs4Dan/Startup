@@ -4,6 +4,23 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### YYYY-MM-DD (time) · Chat N · short title
+- **Did:** …
+- **Learned:** …
+- **Decided:** …
+- **Next:** …
+```
+
+### 2026-11-28 (3:05 PM) · Chat 7 · Truckstop site terms read; Pilot added to the hourly recorder (Dan)
+
+- **Asked (Dan):** read the terms, then just add it: public prices, personal use, nothing commercial.
+- **Did:** two one-off reads on GitHub (`probe_pages_20261128T1950Z.json`, `probe_pilotsample_20261128T1952Z.json`), then `pilot()` in `tools/truckstops.py`: ONE request an hour to the data file behind Pilot's public fuel-price table. Test read (`probe_pilotrows.json`): 823 U.S. stores, 2,194 price rows (Diesel #2, Diesel #1, Auto Diesel, Dyed Diesel, Unleaded). Rows are saved as chain `pilot` in `data/live/truckstops/`; product field = `fuel|brand`. No lat/lon and no price time in this table. The L3 scorecard still reads Love's + TA only.
+- **What the terms say (read, not judged):** Love's Terms of Use: viewing is licensed for non-commercial information; no copying, mining or scraping without written consent. TA: personal use only; no robot, spider or other automatic device to access the site, monitoring and copying named. Pilot: the terms page builds its text in the browser, so the body was not captured and is still unread; its robots file allows the site and blocks only /admin/, /api/, /_app/, /test/ (the price page and its data file are outside those). Robots files at Love's and TA do not block the price pages.
+- **Decided (Dan):** record anyway. Public posted prices, his own research, nothing sold or built for others.
+- **Verified / assumed:** verified = the terms text above (Love's, TA), Pilot's robots file, Pilot's table shape and one full read. Assumed = Pilot's table changes during the day (first check after a few days of rows); the 823 stores are mostly truck lanes (the table has no lane flag).
+- **Open flags:** (1) this repo is public, so the recorded price files are visible to anyone, which is a step past "personal use"; private repos lose the free job minutes the recorders run on. Dan's call. (2) Pilot adds about 3 MB a day to the truckstop files (10 MB a day already). (3) LOG fix: the template block at the top had swallowed today's entries (they showed as code on GitHub); the template is back in its own block.
+- **Next (proposed):** after 3-5 days of Pilot rows, count its repricing hours next to Love's / TA (Q016) and add Pilot to the L3 truckstop score if it moves first or adds reach.
+
 ### 2026-11-28 (2:45 PM) · Chat 7 · Hunt: free same-day station prices; truckstop repricing hours (Q016)
 
 - **Asked (Dan):** "Hunt": free sources of the same-day prices the crowd may be reading between late morning and 6 PM.
@@ -129,12 +146,6 @@ Template:
 - **Decided (Dan):** P02, P10, P16, P21 are out of the question log. They stay in `master.csv` (M10, M15, M35, M54).
 - **Next (proposed):** build the futures-delay input (2-3 day lag) into the AAA forecast; check the weekly range measure (gas weekly 21% looks like a measuring problem, not a finding).
 
-### YYYY-MM-DD (time) · Chat N · short title
-- **Did:** …
-- **Learned:** …
-- **Decided:** …
-- **Next:** …
-```
 
 ### 2026-11-28 (2:40 AM) · Chat 7 · PLAN (written before the run): the full bet grid + luck check
 - **Question (Dan):** test every price level for buying YES and buying NO, at every time slot, on each of the 3 busiest lines, in all 6 markets. First: do we have enough data for it?

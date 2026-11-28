@@ -17,8 +17,8 @@ Not in the method page: the exact time window that goes into one day's number, t
 
 | # | Source | What it is | Free? | Same day? | Terms read? | Status |
 |---|---|---|---|---|---|---|
-| 1 | Love's, TA posted prices | each chain's own store prices | yes | yes, hourly | listed as pending since Chat 4 (CB10) | **recording** (576 + 111 stores) |
-| 2 | Pilot / Flying J posted prices | public table on pilotcompany.com/fuel-prices: 936 stores, diesel + unleaded + more, with a "Download Fuel Prices" link | yes | yes (the chain notes a possible lag) | **not read yet** (a search only turned up an unrelated company called pilot.com) | best next add: would take us from about 690 to about 1,600 stores |
+| 1 | Love's, TA posted prices | each chain's own store prices | yes | yes, hourly | **read 11/28.** Love's: non-commercial viewing; no copying, mining or scraping without written consent. TA: personal use only; no robots or automatic devices. Recording continues on Dan's call (public prices, own research) | **recording** (576 + 111 stores) |
+| 2 | Pilot / Flying J posted prices | public table on pilotcompany.com/fuel-prices; one data file holds every store | yes | yes (the chain notes a possible lag) | robots file read: allows the price page. Terms page builds its text in the browser: **body still unread** | **recording since 11/28 PM** (823 U.S. stores, diesel + unleaded, one request an hour) |
 | 3 | Other chains that post prices | TruckMaster's free Fuel Finder says it tracks 7,000+ truck stops daily, all from chains that publish prices on their own sites | yes | daily | per chain | the list of those chains is the shopping list (the page with the list did not load) |
 | 4 | WEX Connect app | prices update as card payments happen; AAA's survey is done with WEX | free app | yes, live | not read | closest view of the raw material for gas; app only, no public table found |
 | 5 | Fuelbook, ProMiles Fuel Finder, Trucker Path | free trucker apps, 5,000 to 18,000 stops, refreshed several times a day | free apps | yes | not read | apps, no public tables found |
@@ -40,4 +40,4 @@ where unexplained crowd moves bunch (P05: noon and 6 PM). About 3 days of data, 
 
 - **Verified today:** OPIS's sources and reach (its method page); Pilot's public table and download link (page read); our repricing hours (our files).
 - **Assumed:** that AAA's diesel number is the OPIS truckstop survey described above (AAA's page names OPIS and WEX but not the diesel detail); that Pilot's table refreshes during the day.
-- **Open:** Pilot's site terms; the Love's and TA terms check that has been pending since Chat 4; the day window inside one AAA number (G2).
+- **Open:** Pilot's terms body (unread); whether Pilot's table changes during the day (check after a few days of rows); the repo is public, so recorded prices are visible to anyone (Dan's call); the day window inside one AAA number (G2).

@@ -26,8 +26,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Probe
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
-        run: python3 tools/truckstops.py --pilot-test
+        run: python3 tools/probe_sources.py --pilot
       - name: Internet Archive probe (what history exists for live pump-price sources)
         if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
