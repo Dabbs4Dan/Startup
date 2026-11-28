@@ -8,13 +8,24 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. **Count now: 8,320.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. **Count now: 8,380.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Additive only (Dan, 2026-11-28):** an entry is a dated observation with its sample size. It never closes a door.
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q013 · 2026-11-28 12:46 PM ET · Combine test with futures added: does wholesale help history's guess?
+- **Asked by Dan:** "Ok futures" (the next step after Q012).
+- **What changed:** history's guess got four more inputs, all known at the 10 AM bet: the change in the fuel's own futures (RBOB for gas, HO for diesel) over the last close, days 2-3, days 4-7 and days 8-14. Same days, same bands, same rules as Q012; refit every day on earlier days only.
+- **What the fit learned:** each 1c move in futures at the last close shows up as about 0.04c (diesel) and 0.05c (gas) in the next AAA number; the days before add 0.02-0.03c, then under 0.02c. With futures in, the carry of the last AAA move drops (diesel 0.85 to 0.75 after a rise and 0.92 to 0.72 after a drop; gas 0.72 to 0.60 and 0.90 to 0.69). Part of what looked like carry is wholesale still arriving.
+- **Deciding number 1, the typical miss:** diesel average miss 0.75c with history alone, 0.67c with futures (closer than plain history on 63% of days); the crowd 0.63c. Gas 0.81c and 0.81c; the crowd 0.58c. Middle-value miss: diesel 0.51c, 0.50c, crowd 0.35c; gas 0.56c, 0.54c, crowd 0.37c.
+- **Deciding number 2, days with a gap of 0.5c or more:** diesel 46 days, the real number on our side of the crowd 67% of the time (noise 15), by 0.43c (noise 0.27); first half of days 83%, second half 50%. Gas 84 days, 57% (noise 11), by 0.11c (noise 0.25); first half 73%, second half 44%. Bets on the 3 busy lines: diesel -35.2 per $100 (noise 19.1), gas -22.0 (noise 31.6).
+- **Second look, added after the first run:** the busy-line bets mostly show the general cost of YES on busy lines, so the same gap was also tried on the one line nearest the crowd's center (about a 50c contract, 4c between bid and ask). Yardstick: always buying YES there paid -33.3 per $100 in diesel (noise 19.9) and -16.6 in gas (noise 16.1); always NO -1.8 and +0.4. Our side, with futures, gap 0.5c or more: diesel -5.5 (noise 26.1; won 61% of 41 days), gas -0.9 (noise 22.9; won 55% of 84). Gap 1c or more: diesel +12.0 (noise 41.1; won 75% of 16), gas +4.7 (noise 35.3; won 57% of 35). First half of days +22.8 and +7.6; second half -32.5 and -7.6.
+- **What the data shows:** futures made the guess a little better in diesel and no better in gas. On the right line the gap is about break-even, inside its noise. In both fuels our guess did well in the first half of the days and was a coin flip in the second half, when prices fell steadily and the crowd's typical miss shrank to 0.2-0.4c.
+- **Sample and what is open:** look-back, about 60 groups; the center-line bet is a second look. Not in the guess yet: truckstops, station prices, the futures move on the bet day itself, and separate speeds for futures rises and drops. The early-against-late split is the thing to watch as new days arrive.
+- **Data:** `python3 tools/combine_test.py` → `research/engine_room/combine_test.csv`, `combine_test_summary.csv`. Sheet tab "AAA moves", part H. Master m20261128-0345b9a1.
 
 ### Q012 · 2026-11-28 12:39 PM ET · Combine test: the last move's size, the weekday and the crowd's carry, in one number
 - **Asked by Dan:** "another test to combine and really carefully explain to me what's happening."

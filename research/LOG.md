@@ -4,6 +4,23 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (12:46 PM) · Chat 7 · RESULT: combine test with futures (Q013)
+
+- **Number 1 (typical miss):** diesel average miss 0.75c (history) → 0.67c (history + futures), crowd 0.63c. Gas 0.81c → 0.81c, crowd 0.58c.
+- **Number 2 (gap 0.5c+):** diesel 46 days, our side 67% (noise 15), 0.43c (noise 0.27), halves 83% / 50%; busy-line bets -35.2 (noise 19.1). Gas 84 days, 57% (noise 11), 0.11c (noise 0.25), halves 73% / 44%; bets -22.0 (noise 31.6).
+- **Second look (added after the first run, labelled so in the plan):** on the line nearest the crowd's center, always YES -33.3 (diesel) / -16.6 (gas), always NO -1.8 / +0.4; our side gap 0.5c+ -5.5 (noise 26.1) / -0.9 (noise 22.9); gap 1c+ +12.0 (noise 41.1, 16 days) / +4.7 (noise 35.3). First half +22.8 / +7.6, second half -32.5 / -7.6.
+- **Checked:** a first reading that "the real number usually lands below the crowd's center" did not hold up (51% below / 43% above in diesel, 49% / 43% in gas), so it is not in the log.
+- **Saw:** futures help the diesel guess a little, not gas. On the right instrument the gap is break-even inside noise. Both fuels: good in the first half of days, coin flip in the second (steady fall, crowd miss 0.2-0.4c).
+- **Next (proposed):** truckstops are the next ingredient but have 4 days; meanwhile split the futures inputs into rises and drops and add the bet-day futures move (Q009), or run the gas weekend-after-a-rise group on the 2,629 state days.
+
+### 2026-11-28 (12:44 PM) · Chat 7 · PLAN: combine test with futures added (Dan: "ok futures")
+
+- **Question:** does giving "history says" the wholesale futures moves of the last two weeks (the 2-3 day delay, P09) make it closer than the crowd, or make the gap pay?
+- **How:** same tool, same days, same bands, second model. Added inputs, all known at the 10 AM bet: change of the fuel's own futures (RBOB for gas, HO for diesel) over the last close, days 2-3, days 4-7, days 8-14, from `inputs_daily.csv` (already lagged one day). Extreme values clipped at the 1st / 99th percentile of the earlier days (contract roll jumps). Refit daily on earlier days only.
+- **The numbers that decide it (set before running):** (1) typical miss of history + futures vs history alone vs the crowd; (2) same as Q012: on days with a gap of 0.5c or more, share landing on our side of the crowd and the bet per $100 with noise; first half vs second half.
+- **Days held out:** the vault. Walk-forward.
+- **Added after the first run, so it counts as a second look, not the planned number:** the busy-line bets mostly showed the general cost of YES on busy lines. A gap in the center is better tested on the one line nearest the crowd's center (a roughly 50c contract): buy YES there when our guess is higher, NO when lower, ask + fee, gap 0.5c+ and 1c+.
+
 ### 2026-11-28 (12:39 PM) · Chat 7 · RESULT: combine test (Q012); feed health false alarm fixed
 
 - **Result (the number set in the plan):** gap of 0.5c or more between AAA history and the 10 AM crowd. Diesel 52 days: real number on history's side 66% (noise 15), by 0.36c (noise 0.25); first half 79%, second half 52%; bets on that side -37.3 per $100 (noise 15.8). Gas 77 days: 50%; bets -3.9 (noise 40.5). Crowd closer overall (diesel 0.35c vs 0.51c; gas 0.37c vs 0.56c).
