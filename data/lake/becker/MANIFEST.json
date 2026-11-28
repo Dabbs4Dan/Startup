@@ -1,0 +1,189 @@
+{
+  "source": "https://s3.jbecker.dev/data.tar.zst (github.com/Jon-Becker/prediction-market-analysis, MIT)",
+  "pulled_utc": "2026-11-28T19:48:02Z",
+  "filter": "^(KX)?(AAAGAS|GAS|DIESEL)",
+  "seconds": 583,
+  "fuel_markets": 976,
+  "fuel_trades": 184803,
+  "kalshi_series_total": 5562,
+  "files_written_bytes": {
+    "fuel_markets.csv.gz": 29329,
+    "fuel_trades.csv.gz": 6343394
+  },
+  "trades_by_series": {
+    "AAAGASD": {
+      "trades": 38,
+      "contracts": 1284,
+      "first": "2023-09-15",
+      "last": "2023-10-10"
+    },
+    "AAAGASM": {
+      "trades": 2181,
+      "contracts": 300352,
+      "first": "2023-10-26",
+      "last": "2024-10-31"
+    },
+    "AAAGASMAX": {
+      "trades": 111,
+      "contracts": 13750,
+      "first": "2023-10-06",
+      "last": "2024-12-28"
+    },
+    "AAAGASMAXCA": {
+      "trades": 97,
+      "contracts": 4576,
+      "first": "2023-09-19",
+      "last": "2024-12-24"
+    },
+    "AAAGASMAXTX": {
+      "trades": 5,
+      "contracts": 542,
+      "first": "2024-03-24",
+      "last": "2024-08-19"
+    },
+    "AAAGASMIN": {
+      "trades": 77,
+      "contracts": 9157,
+      "first": "2023-09-19",
+      "last": "2024-12-28"
+    },
+    "AAAGASMINCA": {
+      "trades": 161,
+      "contracts": 13454,
+      "first": "2023-09-18",
+      "last": "2024-12-30"
+    },
+    "AAAGASMINTX": {
+      "trades": 148,
+      "contracts": 26440,
+      "first": "2023-09-18",
+      "last": "2024-12-30"
+    },
+    "AAAGASW": {
+      "trades": 1072,
+      "contracts": 81398,
+      "first": "2023-10-04",
+      "last": "2024-10-20"
+    },
+    "DIESEL": {
+      "trades": 624,
+      "contracts": 32626,
+      "first": "2022-10-20",
+      "last": "2022-12-12"
+    },
+    "GAS": {
+      "trades": 21270,
+      "contracts": 1076037,
+      "first": "2021-07-30",
+      "last": "2023-09-18"
+    },
+    "GASD": {
+      "trades": 477,
+      "contracts": 19788,
+      "first": "2022-01-14",
+      "last": "2022-04-28"
+    },
+    "GASM": {
+      "trades": 1432,
+      "contracts": 91052,
+      "first": "2022-06-15",
+      "last": "2022-07-11"
+    },
+    "GASMAX": {
+      "trades": 502,
+      "contracts": 36747,
+      "first": "2023-02-01",
+      "last": "2023-12-10"
+    },
+    "GASMIN": {
+      "trades": 246,
+      "contracts": 15676,
+      "first": "2023-02-02",
+      "last": "2023-12-18"
+    },
+    "GASTAX": {
+      "trades": 362,
+      "contracts": 29620,
+      "first": "2022-03-25",
+      "last": "2022-12-29"
+    },
+    "KXAAAGASM": {
+      "trades": 132887,
+      "contracts": 36724278,
+      "first": "2024-10-30",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMAXCA": {
+      "trades": 832,
+      "contracts": 45176,
+      "first": "2024-11-06",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMAXFL": {
+      "trades": 96,
+      "contracts": 16915,
+      "first": "2025-11-09",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMAXNY": {
+      "trades": 113,
+      "contracts": 13747,
+      "first": "2025-11-07",
+      "last": "2025-11-24"
+    },
+    "KXAAAGASMAXTX": {
+      "trades": 573,
+      "contracts": 39737,
+      "first": "2024-11-06",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMINCA": {
+      "trades": 573,
+      "contracts": 55761,
+      "first": "2024-11-11",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMINFL": {
+      "trades": 61,
+      "contracts": 1706,
+      "first": "2025-11-06",
+      "last": "2025-11-25"
+    },
+    "KXAAAGASMINNY": {
+      "trades": 85,
+      "contracts": 26066,
+      "first": "2025-11-06",
+      "last": "2025-11-24"
+    },
+    "KXAAAGASMINTX": {
+      "trades": 472,
+      "contracts": 31034,
+      "first": "2024-11-07",
+      "last": "2025-11-24"
+    },
+    "KXAAAGASW": {
+      "trades": 20277,
+      "contracts": 2124942,
+      "first": "2024-10-25",
+      "last": "2025-11-24"
+    },
+    "KXGASBAN": {
+      "trades": 26,
+      "contracts": 2486,
+      "first": "2025-03-22",
+      "last": "2025-10-08"
+    },
+    "KXGASOSR": {
+      "trades": 5,
+      "contracts": 813,
+      "first": "2025-10-30",
+      "last": "2025-11-18"
+    }
+  },
+  "files_seen": 78739,
+  "kalshi_market_files": 769,
+  "kalshi_trade_files": 7214,
+  "kalshi_trade_rows_scanned": 72134741,
+  "kalshi_market_rows_scanned": 7682445,
+  "bytes_kalshi": 4161162988
+}
