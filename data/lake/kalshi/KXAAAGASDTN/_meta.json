@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASDTN",
- "pulled_utc": "2026-11-28 09:30",
+ "pulled_utc": "2026-11-28 17:47",
  "found": true,
  "title": "Tennessee gas price",
  "frequency": "daily",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[955]"
+  "markets": "list[938]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.0850",
   "_tier": "historical"
  },
- "markets_live": 955,
+ "markets_live": 938,
  "markets_historical": 363,
  "markets_total": 1172,
  "events": 66,
