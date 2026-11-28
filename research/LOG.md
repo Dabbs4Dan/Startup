@@ -4,6 +4,19 @@ Moved out of CLAUDE.md on 2026-11-25 so new sessions load fast. **Add new entrie
 
 Template:
 ```
+### 2026-11-28 (2:39 PM) · Chat 7 · RESULT: morning check (Q015)
+
+- **The deciding number:** after a drop the national crowd's morning miss is inside noise (gas 9 AM 0.03c too high, noise 0.13, 97 days; 10 AM 0.09c, noise 0.11; diesel 9 AM 0.07c too low, noise 0.23). The state-market morning lag (Q014) does not show nationally.
+- **Saw:** (1) the crowd sharpens through the day: gas average miss 0.60c at 10 AM → 0.28c at 6 PM → 0.25c at 10 PM (207 same days); diesel 0.63c → 0.39c → 0.34c (85 days); about nine tenths done by 6 PM. (2) Gas after a rise: too high all day, 0.25c at 11 PM (noise 0.10); center line 11 PM NO +40.5 per $100 (noise 32.1, 69 nights, halves +55.7 / +25.8), YES -58.4 (noise 19.0): the P17 / Q005 nights with a cleaner bet. (3) Diesel after a rise: 0.86c too low at 9 AM (noise 0.42, 14 days).
+- **Data note:** the 5-minute recorder holds one full non-vault day (11/26), so the hourly history was used. The tool reads raw national files and applies the vault cutoff itself.
+- **Next (proposed):** find what the crowd learns between late morning and 6 PM: line up the hourly truckstop snapshots and the crowd's hourly moves as days accumulate (first read ~Dec 6); look for a free intraday station-price source.
+
+### 2026-11-28 (2:37 PM) · Chat 7 · PLAN: is the national crowd slow in the morning after a drop? (Dan: "check morning")
+
+- **Question:** Q014 saw the state crowd too high at 10 AM after a drop (expects less drop than comes) and caught up by 10 PM. Does the national crowd (gas daily, diesel daily) show the same in its first hours?
+- **Data, checked first:** the 5-minute recordings hold only 2 usable days (the files of 11/25 and 11/26; 11/27 and 11/28 are vault days), so they cannot answer this. The hourly Kalshi history covers every day and is used instead: `tools/morning_check.py`, raw national files, the master's center rule at every hour from 9 AM to 11 PM ET on the bet day. Raw files bypass the builder, so the vault cutoff (settle after 2026-11-27) is applied in the tool.
+- **The number that decides it (set before running):** after a drop heading in (last AAA move below -0.3c), the crowd's miss (came minus crowd expected) at 9 AM and at 10 AM, the day as the sample, with noise, next to 10 PM. Reads as "slow morning" if the morning miss is negative beyond its noise and closer to zero by evening. Reported alongside: weekend numbers vs Tue-Fri numbers, after a rise, the typical size of the miss hour by hour, how many days have a readable center each hour, YES / NO on the center line.
+
 ### 2026-11-28 (12:56 PM) · Chat 7 · Builder bug 4 found and fixed: futures inputs mixed sources at random
 
 - **How it was found:** the master version changed (0345b9a1 → 7ccc171c) on a rebuild that only added 2 vault events. Chased the same day: past `fut_ho` and `fut_brent` values had changed on about 1,200 dates.
