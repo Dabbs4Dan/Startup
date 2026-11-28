@@ -1,6 +1,6 @@
 {
  "series": "KXDIESELD",
- "pulled_utc": "2026-11-28 09:24",
+ "pulled_utc": "2026-11-28 17:41",
  "found": true,
  "title": "Daily Diesel Price",
  "frequency": "daily",
@@ -13,7 +13,7 @@
   "trades_created_ts": "2026-09-29T00:00:00Z"
  },
  "first_page_live": {
-  "cursor": "CgsI4Jmo1gYQ6N-HYxIYS1hESUVTRUxELTI2T0NUMTEtVDYuMjcw",
+  "cursor": "CgwI4Lyt1gYQmPDP-QISGEtYRElFU0VMRC0yNk9DVDEyLVQ2LjI2NQ",
   "markets": "list[1000]"
  },
  "first_page_historical": {
@@ -73,10 +73,10 @@
  },
  "markets_live": 1438,
  "markets_historical": 1341,
- "markets_total": 2611,
- "events": 117,
+ "markets_total": 2632,
+ "events": 118,
  "first_close": "2026-08-03T05:59:00Z",
- "last_close": "2026-11-27T04:59:00Z",
- "candle_rows_added": 0,
+ "last_close": "2026-11-28T04:59:00Z",
+ "candle_rows_added": 314,
  "markets_no_candles": 0
 }
