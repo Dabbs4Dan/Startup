@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASWNJ",
- "pulled_utc": "2026-11-28 09:24",
+ "pulled_utc": "2026-11-28 17:41",
  "found": true,
  "title": "New Jersey gas price this week",
  "frequency": "weekly",
@@ -14,7 +14,7 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[210]"
+  "markets": "list[189]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.7000",
   "_tier": "historical"
  },
- "markets_live": 210,
+ "markets_live": 189,
  "markets_historical": 116,
  "markets_total": 284,
  "events": 13,
