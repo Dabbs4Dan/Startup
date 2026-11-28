@@ -238,7 +238,51 @@ def pages_probe():
     return res
 
 
+def unflatten(a, i=0, depth=0):
+    """SvelteKit's __data.json packs values in one flat list; dicts and lists hold positions in that list."""
+    if isinstance(i, int) and i < 0:
+        return None
+    v = a[i]
+    if depth > 12:
+        return None
+    if isinstance(v, dict):
+        return {k: unflatten(a, x, depth + 1) for k, x in v.items()}
+    if isinstance(v, list):
+        if v and isinstance(v[0], str):
+            return v[1:] and unflatten(a, v[1], depth + 1)       # typed value such as ["Date", idx]
+        return [unflatten(a, x, depth + 1) for x in v]
+    return v
+
+
+def pilot_sample():
+    st, body, _ = get("https://www.pilotcompany.com/fuel-prices/__data.json?x-sveltekit-invalidated=01", timeout=60)
+    out = {"status": st, "len": len(body or "")}
+    try:
+        d = json.loads(body)
+        out["node_types"] = [n.get("type") for n in d.get("nodes", [])]
+        node = next(n for n in d["nodes"] if n.get("type") == "data" and isinstance(n.get("data"), list) and isinstance(n["data"][0], dict) and "fuelPrices" in n["data"][0])
+        a = node["data"]
+        full = unflatten(a, 0)
+        fp = full["fuelPrices"]
+        out["top_keys"] = list(full.keys())
+        out["stores"] = len(fp) if isinstance(fp, list) else None
+        out["first_three"] = fp[:3] if isinstance(fp, list) else fp
+        out["store_keys"] = sorted({k for s in fp[:50] for k in (s.keys() if isinstance(s, dict) else [])}) if isinstance(fp, list) else None
+        out["uses"] = node.get("uses")
+    except Exception as e:  # noqa
+        out["error"] = str(e)[:300]
+        out["start"] = (body or "")[:1500]
+    return out
+
+
 def main():
+    if "--pilotsample" in sys.argv:
+        t0 = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%MZ")
+        res = pilot_sample()
+        OUT.mkdir(parents=True, exist_ok=True)
+        (OUT / f"probe_pilotsample_{t0}.json").write_text(json.dumps(res, indent=1, default=str))
+        print(json.dumps(res, indent=1, default=str)[:4000])
+        return
     if "--pages" in sys.argv:
         t0 = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%MZ")
         res = pages_probe()
