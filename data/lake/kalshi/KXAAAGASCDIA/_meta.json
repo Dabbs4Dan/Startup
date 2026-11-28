@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDIA",
- "pulled_utc": "2026-11-28 17:42",
+ "pulled_utc": "2026-11-28 17:58",
  "found": true,
  "title": "Iowa gas price",
  "frequency": "daily",
@@ -26,6 +26,6 @@
  "events": 15,
  "first_close": "2026-11-14T08:38:24Z",
  "last_close": "2026-11-28T08:43:00Z",
- "candle_rows_added": 52,
+ "candle_rows_added": 0,
  "markets_no_candles": 0
 }
