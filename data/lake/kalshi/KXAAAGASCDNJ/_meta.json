@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDNJ",
- "pulled_utc": "2026-11-28 09:25",
+ "pulled_utc": "2026-11-28 17:42",
  "found": true,
  "title": "New Jersey gas price",
  "frequency": "daily",
@@ -14,18 +14,18 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[85]"
+  "markets": "list[90]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 85,
+ "markets_live": 90,
  "markets_historical": 0,
- "markets_total": 85,
- "events": 17,
+ "markets_total": 90,
+ "events": 18,
  "first_close": "2026-11-11T08:20:00Z",
- "last_close": "2026-11-27T08:32:46Z",
- "candle_rows_added": 0,
+ "last_close": "2026-11-28T08:42:55Z",
+ "candle_rows_added": 64,
  "markets_no_candles": 0
 }
