@@ -30,8 +30,7 @@ jobs:
       - name: Stream archive and keep the fuel slice
         run: |
           pip install pyarrow zstandard
-          set -o pipefail
-          curl -sSL --retry 3 --fail https://s3.jbecker.dev/data.tar.zst | python3 tools/becker_pull.py
+          python3 tools/becker_pull.py
           ls -la data/lake/becker/
       - name: Commit
         run: |

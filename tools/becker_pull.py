@@ -18,8 +18,8 @@ Writes data/lake/becker/:
   kalshi_series_summary.csv  ALL Kalshi series: markets, volume, first/last close -> the all-Kalshi baseline
   MANIFEST.json           what ran, bytes read, row counts, date ranges per series
 
-Run:  curl -sL https://s3.jbecker.dev/data.tar.zst | python3 tools/becker_pull.py
-      (or: python3 tools/becker_pull.py path/to/data.tar.zst)
+Run:  python3 tools/becker_pull.py            (downloads, resumes on dropped connections)
+      python3 tools/becker_pull.py path/to/data.tar.zst
 """
 import io, json, os, re, sys, tarfile, tempfile, time
 from collections import defaultdict
@@ -35,6 +35,42 @@ FUEL_RE = re.compile(FUEL)
 MAX_BYTES = 90 * 1024 * 1024
 
 
+URL = "https://s3.jbecker.dev/data.tar.zst"
+
+
+class ResumableHTTP(io.RawIOBase):
+    """Reads a big file over HTTP; if the connection drops, reconnects with a Range header and carries on."""
+
+    def __init__(self, url, tries=50):
+        self.url, self.pos, self.tries, self.resp = url, 0, tries, None
+
+    def _open(self):
+        import urllib.request
+        req = urllib.request.Request(self.url, headers={"Range": f"bytes={self.pos}-", "User-Agent": "kalshi-twins"})
+        self.resp = urllib.request.urlopen(req, timeout=120)
+        if self.pos and self.resp.status != 206:
+            raise RuntimeError("server ignored Range: cannot resume")
+
+    def readable(self):
+        return True
+
+    def readinto(self, b):
+        for attempt in range(self.tries):
+            try:
+                if self.resp is None:
+                    self._open()
+                n = self.resp.readinto(b)
+                if n == 0 and self.pos == 0:
+                    return 0
+                self.pos += n
+                return n
+            except Exception as e:
+                print(f"connection dropped at {self.pos/2**30:.2f} GiB ({e}); retry {attempt+1}", flush=True)
+                self.resp = None
+                time.sleep(min(60, 5 * (attempt + 1)))
+        raise RuntimeError("too many dropped connections")
+
+
 def series_of(arr):
     return pc.list_element(pc.split_pattern(arr, "-", max_splits=1), 0)
 
@@ -42,7 +78,10 @@ def series_of(arr):
 def main():
     os.makedirs(OUT, exist_ok=True)
     t0 = time.time()
-    src = open(sys.argv[1], "rb") if len(sys.argv) > 1 else sys.stdin.buffer
+    if len(sys.argv) > 1 and sys.argv[1] != "--url":
+        src = open(sys.argv[1], "rb")
+    else:
+        src = io.BufferedReader(ResumableHTTP(URL), buffer_size=1 << 22)
     reader = zstandard.ZstdDecompressor(max_window_size=2**31).stream_reader(src, read_size=1 << 20)
     tar = tarfile.open(fileobj=reader, mode="r|")
 
@@ -99,6 +138,8 @@ def main():
         stats[f"kalshi_{'market' if kind == 'markets' else 'trade'}_files"] += 1
         if stats["kalshi_trade_files"] % 50 == 1 or kind == "markets":
             print(f"{time.time()-t0:7.0f}s {name} | trades kept {sum(t.num_rows for t in trades):,}", flush=True)
+        if stats["files_seen"] % 500 == 0:
+            print(f"{time.time()-t0:7.0f}s files seen {stats['files_seen']:,} (now at {name})", flush=True)
 
     if not markets and not trades:
         sys.exit("No Kalshi fuel rows found: archive layout changed? Nothing written.")
