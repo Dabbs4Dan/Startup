@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDUT",
- "pulled_utc": "2026-11-28 17:58",
+ "pulled_utc": "2026-11-29 18:55",
  "found": true,
  "title": "Utah gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-09-29T00:00:00Z",
-  "market_settled_ts": "2026-09-29T00:00:00Z",
-  "orders_updated_ts": "2026-11-14T00:00:00Z",
-  "trades_created_ts": "2026-09-29T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-09-30T00:00:00Z",
+  "market_settled_ts": "2026-09-30T00:00:00Z",
+  "orders_updated_ts": "2026-11-15T00:00:00Z",
+  "trades_created_ts": "2026-09-30T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[70]"
+  "markets": "list[75]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 70,
+ "markets_live": 75,
  "markets_historical": 0,
- "markets_total": 70,
- "events": 14,
+ "markets_total": 75,
+ "events": 15,
  "first_close": "2026-11-15T08:22:58Z",
- "last_close": "2026-11-28T08:32:51Z",
- "candle_rows_added": 0,
+ "last_close": "2026-11-29T08:43:06Z",
+ "candle_rows_added": 67,
  "markets_no_candles": 0
 }
