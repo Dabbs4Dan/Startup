@@ -8,7 +8,7 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. Q017 added about 25. Q018 added about 8. Q019 added 5. **Count now: 8,868.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. Q017 added about 25. Q018 added about 8. Q019 added 5. Q020 added 9. **Count now: 8,877.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Data correction (2026-11-28, 12:56 PM ET):** the builder was mixing three futures sources at random on days they overlapped (25-56% of days since Jul 2024 did not match the clean Yahoo daily file, and past values could change between rebuilds). Fixed in `tools/backtest_master.py` with a check that fails the build if it happens again. Master is now **m20261128-cb6e05f7**. Entries that used daily futures carry a re-run line: Q008, Q012, Q013, P09, P20, P21. Q010 also got a re-run because AAA history now reaches back to Jan 2023.
@@ -16,6 +16,13 @@ event at each time slot). The event is the sample. Cost = ask + taker fee. Noise
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q020 · 2026-11-29 03:35 PM ET · Which simple bets look playable on a given evening? (diesel daily favorite by price band; gas daily NO-favorite at 10 PM)
+- **Asked by Dan:** "how can we find a trade tomorrow that is guided by our system across the 6 types of markets ... seems like we haven't landed at the most basic thing yet"
+- **Answer:** two simple bets stand out in the look-back. (1) Diesel daily, 6-10 PM, buy the favorite on a busy line when it costs 75-90c. (2) Gas daily, 10 PM, buy the NO side when NO is the favorite. Everything else is skip or too thin.
+- **Numbers (win % vs % needed incl. fee, edge, noise, events):** diesel daily favorite 75-90c at 6 PM 93.0 vs 84.3 (+8.6, noise 6.5, 64 events); at 10 PM 93.0 vs 85.6 (+7.4, noise 6.4, 57). Other bands: 50-75c +9.5 / +10.9 but noise 12-13 (inside); 90-96c +1.1 at 6 PM (inside), +6.5 at 10 PM; 96-100c +2.5 / +0.5. Gas daily NO-favorite at 10 PM 90.2 vs 84.5 (+5.7, noise 3.6, 207 events).
+- **Catch:** look-back after about 8,900 cuts, so some "winners" are luck. Neither has been checked on vault days (after 2026-11-27). A 1-in-10 loss costs the whole stake, so small size until the forward record agrees.
+- **Data + master version:** `tools/ask.py` on `data/lake/master/slices.csv.gz`, master m20261129-ece56965.
 
 ### Q019 · 2026-11-29 03:25 PM ET · Diesel daily: do bettors who trade early in the day make more than those who trade in the evening?
 - **Asked by Dan:** "does that mean earliest traders make more than evening? Which may contradict an earlier finding"
