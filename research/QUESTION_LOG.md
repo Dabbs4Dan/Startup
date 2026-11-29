@@ -8,7 +8,7 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. Q017 added about 25. Q018 added about 8. **Count now: 8,863.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. Q017 added about 25. Q018 added about 8. Q019 added 5. **Count now: 8,868.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Data correction (2026-11-28, 12:56 PM ET):** the builder was mixing three futures sources at random on days they overlapped (25-56% of days since Jul 2024 did not match the clean Yahoo daily file, and past values could change between rebuilds). Fixed in `tools/backtest_master.py` with a check that fails the build if it happens again. Master is now **m20261128-cb6e05f7**. Entries that used daily futures carry a re-run line: Q008, Q012, Q013, P09, P20, P21. Q010 also got a re-run because AAA history now reaches back to Jan 2023.
@@ -16,6 +16,13 @@ event at each time slot). The event is the sample. Cost = ask + taker fee. Noise
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q019 · 2026-11-29 03:25 PM ET · Diesel daily: do bettors who trade early in the day make more than those who trade in the evening?
+- **Asked by Dan:** "does that mean earliest traders make more than evening? Which may contradict an earlier finding"
+- **Answer:** no. Takers (people who hit the posted quotes) made money in every time slot, a little more in the evening, but every slot is inside its noise band. The crowd being less sure early in the day does not mean the early price is wrong: the early price is also wider.
+- **Numbers (diesel daily tape, 61 days, Sep 28 - Nov 27, after taker fee, per $ risked):** before 10 AM +4.8% (noise 7.0, 63% of days up) · 10 AM-1 PM +1.5% (noise 9.5, 47%) · 1-6 PM +1.2% (noise 10.1, 59%) · 6-10 PM +8.5% (noise 8.8, 60%) · 10 PM-close +5.0% (noise 8.7, 53%). 0.6-1.1 million contracts per slot.
+- **Catch:** fits the earlier findings, no contradiction (diesel favorites beat their price overall; the gas lean is late evening). Only 61 days and one falling-heavy stretch. Fee is the plain taker fee without rounding up per order. Only the daily market has a tape; the weekly has none yet.
+- **Data + master version:** `data/kalshi_twins.db` (`kalshi_trades` joined to settled `kalshi_markets`), vault days excluded, computed inline, master m20261129-ece56965.
 
 ### Q018 · 2026-11-29 03:10 PM ET · Diesel weekly: how early in the week is it "already answered"?
 - **Asked by Dan:** (after seeing no sellers on the weekly favorites Sunday afternoon) check "how early in the week these bets get already answered".

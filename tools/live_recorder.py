@@ -11,6 +11,8 @@ Feeds (each fails soft; one broken feed never stops the others):
                                      most-traded live strikes -> slippage + "big order" signals         [CB5]
   3. aaa_national     every 15 min  AAA national diesel (current + yesterday + "price as of" date) + regular gas;
                                      aaa_flips.csv logs the first snapshot where the number changed    [CB4 flip time]
+  5. kalshi_weekly    every 5 min   every open WEEKLY strike (KXDIESELW, KXAAAGASW), same columns as kalshi_markets.
+                                     Own folder so readers of the daily ladders never mix in weekly rows (Chat 8, Q018)
   4. futures          every 5 min   delayed HO (diesel futures), Brent, WTI, RBOB gasoline, natural gas
                                      quotes (TradingView -> Yahoo -> Stooq)                                                 [CB3]
 
@@ -24,6 +26,7 @@ LIVE = ROOT / "data" / "live"
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2"
 SERIES = ["KXDIESELD", "KXAAAGASD"]    # diesel + the gas twin (Inputs Map #79); order books only for BOOK_SERIES
 BOOK_SERIES = {"KXDIESELD"}
+WEEKLY_SERIES = ["KXDIESELW", "KXAAAGASW"]   # weekly ladders -> data/live/kalshi_weekly/ (Chat 8, 2026-11-29)
 BOOK_TOP_N = 6                         # order books for this many live strikes per snapshot
 STOOQ = {"HO": "ho.f", "BRENT": "cb.f", "WTI": "cl.f", "RBOB": "rb.f", "NATGAS": "ng.f"}
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36",
@@ -93,9 +96,9 @@ def num(x):
 
 # ---------- feeds ----------
 
-def kalshi_markets(ts_utc, ts_et, day, state):
+def kalshi_markets(ts_utc, ts_et, day, state, series_list=None, feed="kalshi_markets"):
     rows, live = [], []
-    for series in SERIES:
+    for series in (series_list or SERIES):
         data = fetch(f"{KALSHI}/markets?series_ticker={series}&status=open&limit=200", as_json=True)
         for m in data.get("markets", []):
             yb, ya = num(m.get("yes_bid_dollars")), num(m.get("yes_ask_dollars"))
@@ -108,11 +111,16 @@ def kalshi_markets(ts_utc, ts_et, day, state):
             mid = (yb + ya) / 2 if yb is not None and ya is not None else None
             if series in BOOK_SERIES and mid is not None and 0.03 <= mid <= 0.97:
                 live.append((vol or 0, m.get("ticker"), m.get("event_ticker")))
-    append("kalshi_markets", ["ts_utc", "ts_et", "series", "event", "ticker", "strike", "yes_bid", "yes_ask",
+    append(feed, ["ts_utc", "ts_et", "series", "event", "ticker", "strike", "yes_bid", "yes_ask",
                               "no_bid", "no_ask", "last", "volume", "volume_24h", "open_interest",
                               "yes_bid_size", "yes_ask_size", "close_time"], rows, day)
-    state["live"] = sorted(live, reverse=True)[:BOOK_TOP_N]
-    return f"{len(rows)} strikes, {len(state['live'])} live"
+    if feed == "kalshi_markets":
+        state["live"] = sorted(live, reverse=True)[:BOOK_TOP_N]
+    return f"{len(rows)} strikes, {len(live)} live"
+
+
+def kalshi_weekly(ts_utc, ts_et, day, state):
+    return kalshi_markets(ts_utc, ts_et, day, state, WEEKLY_SERIES, "kalshi_weekly")
 
 
 def kalshi_orderbook(ts_utc, ts_et, day, state):
@@ -232,6 +240,7 @@ FEEDS = [  # (feed, run every Nth snapshot)  — with --every 5: 1 = 5 min, 3 = 
     (kalshi_orderbook, 3),
     (aaa_national, 3),
     (futures, 1),
+    (kalshi_weekly, 1),
 ]
 
 
