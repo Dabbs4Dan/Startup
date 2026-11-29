@@ -8,7 +8,7 @@ after it also holds on new days. Dan's reading copy: Google Sheet "Kalshi – Qu
 event at each time slot). The event is the sample. Cost = ask + taker fee. Noise = 2 standard errors across events.
 
 **Guard rails (kept here, nowhere else):**
-- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. **Count now: 8,830.**
+- **Trial count:** about 3,300 cuts were run before this log (deep scan 1,980 + slice scan 1,328). Each question adds 1; the bet grid (Q004) added its 2,424 readable cells. The 11/28 re-run of the deep scan (about 2,010 cuts on a changed day set) is counted again. Q010 and Q011 added about 260 groups. Q012 added about 40. Q013 added about 60. Q014 added about 30. The re-runs on corrected data are counted again (about 350). Q015 added about 60. Q016 added about 10. Q017 added about 25. Q018 added about 8. **Count now: 8,863.**
 - **Baselines any idea must beat:** (1) the crowd's own price, (2) "no change", (3) "skip the long shots".
 - **Vault:** events that settle after 2026-11-27 have never been looked at. Only they can turn a look-back into a lead.
 - **Data correction (2026-11-28, 12:56 PM ET):** the builder was mixing three futures sources at random on days they overlapped (25-56% of days since Jul 2024 did not match the clean Yahoo daily file, and past values could change between rebuilds). Fixed in `tools/backtest_master.py` with a check that fails the build if it happens again. Master is now **m20261128-cb6e05f7**. Entries that used daily futures carry a re-run line: Q008, Q012, Q013, P09, P20, P21. Q010 also got a re-run because AAA history now reaches back to Jan 2023.
@@ -16,6 +16,21 @@ event at each time slot). The event is the sample. Cost = ask + taker fee. Noise
 - **Read of a result:** "edge beyond noise" = bigger than its noise band; "inside noise" = luck not ruled out; under 30 events = too few.
 
 ---
+
+### Q018 · 2026-11-29 03:10 PM ET · Diesel weekly: how early in the week is it "already answered"?
+- **Asked by Dan:** (after seeing no sellers on the weekly favorites Sunday afternoon) check "how early in the week these bets get already answered".
+- **Answer:** the weekly is wide open early in the week and locks up over the weekend. The unsure zone (lines priced between 5c and 95c) is about 30c wide 7 days out, 20c at 4 days, 14c at 3 days, 10c at 2 days, 6c on Sunday (1 day left). On Sunday about 1 in 3 snapshots has at most one unsure line left.
+- **Numbers:** 16 diesel weekly events (Aug-Nov 2026), about 80 snapshots per days-left bucket. Median unsure lines: 15 (7 days) > 10 (4) > 7 (3) > 5 (2) > 3 (1).
+- **Catch:** only 16 weeks, one fuel. The weekly settles on Monday's AAA number, the same number as Monday's daily market. Sunday 11/29 (5.62 Yes at 98-100c, 5.64 Yes at 0-2c) is a normal Sunday, not an odd one.
+- **Data + master version:** `data/lake/master/ladder_snapshots.csv.gz`, master m20261129-ece56965, computed inline.
+
+### Q017 · 2026-11-29 03:10 PM ET · How close is the diesel crowd's guess of tomorrow's AAA, and do the 2c long shots ever hit?
+- **Asked by Dan:** "How are they so confident? ... what if I took yes above 5.64" and "who is they, the market maker or the bettor?"
+- **Answer:** the diesel daily crowd is close but not perfect, and its cheap long shots almost never hit. The nearest 2c long shot at 10 PM won 0 of 202 times on 113 days.
+- **Numbers (diesel daily, Aug 4 - Nov 27, about 100 days):** crowd miss by hour, average / median: 10 AM 0.63c / 0.35c, 3 PM 0.61c / 0.33c, 6 PM 0.51c / 0.26c, 11 PM 0.39c / 0.22c. Misses over 1c: 19% of days at 3 PM, 10% at 11 PM. Nearest cheap line (cost 3c or less, about 2c on average) won: 10 AM 1.8%, noon 1.6%, 3 PM 1.1%, 6 PM 1.0%, 10 PM 0.0%, close 0.5%. With the fee that is -50% to -100% per bet. Diesel weekly: 2 wins in about 170 tries, both at noon early in the week.
+- **Who sets the price:** the resting orders come in the same round sizes on every line (12,450 / 4,450 / 6,000 contracts on 11/29), the sign of one market-making bot posting a grid. Takers (people who hit those quotes) made +6.1% and makers -7.2% on 63 days of the diesel daily tape (noise 4.9, takers up on 70% of days). So the bot posts the price and informed bettors push it.
+- **Catch:** the last 4 days (misses of 0.04-0.2c) were better than usual. The crowd center is read off a 0.5c ladder, so misses under about 0.25c are near the ruler's limit. A crowd miss is not the same as a long shot hitting; the market puts its cheap lines far enough out.
+- **Data + master version:** `research/engine_room/morning_check.csv` (Q015 table), `data/lake/master/ladder_snapshots.csv.gz`, `market_scorecard.csv`, master m20261129-ece56965, computed inline. AAA diesel is reported to 4 decimals and Kalshi settles to 4 (contract cards).
 
 ### Q016 · 2026-11-28 02:45 PM ET · Truckstop repricing hours: when during the day do truckstop prices change?
 - **Asked by Dan:** "Hunt" (find what the crowd reads between late morning and 6 PM). This part uses data we already record.
