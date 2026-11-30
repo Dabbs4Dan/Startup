@@ -1,7 +1,7 @@
 [
  {
   "query": "(all)",
-  "series_returned": 17198,
+  "series_returned": 17216,
   "http": null
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "query": "?category=Financials",
-  "series_returned": 1599,
+  "series_returned": 1613,
   "http": null
  },
  {
