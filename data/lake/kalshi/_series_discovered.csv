@@ -196,6 +196,7 @@ KXIEAOIL,Will the IEA approve a strategic oil reserves release?,Financials,one_o
 KXINDIAOIL,India Russian oil,Politics,custom,quadratic
 KXIRANCRUDE,Iran crude oil production in [month],Economics,monthly,quadratic
 KXIRANWTICOMBO,Iran nuclear deal × WTI at end of 2027,Politics,one_off,quadratic
+KXIRAQQUOTA,Will OPEC raise Iraq's oil production quota?,Politics,one_off,quadratic
 KXJETFUEL,US Gulf Coast jet fuel price weekly,Economics,weekly,quadratic
 KXLALIGASCORE,Correct Score,Sports,custom,quadratic
 KXLALIGASPREAD,La Liga Spread,Sports,custom,quadratic
