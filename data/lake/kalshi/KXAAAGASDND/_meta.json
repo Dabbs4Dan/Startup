@@ -1,16 +1,16 @@
 {
  "series": "KXAAAGASDND",
- "pulled_utc": "2026-11-30 17:21",
+ "pulled_utc": "2026-12-01 15:42",
  "found": true,
  "title": "North Dakota gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-01T00:00:00Z",
-  "market_settled_ts": "2026-10-01T00:00:00Z",
-  "orders_updated_ts": "2026-11-16T00:00:00Z",
-  "trades_created_ts": "2026-10-01T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-02T00:00:00Z",
+  "market_settled_ts": "2026-10-02T00:00:00Z",
+  "orders_updated_ts": "2026-11-17T00:00:00Z",
+  "trades_created_ts": "2026-10-02T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
