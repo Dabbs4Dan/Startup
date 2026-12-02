@@ -1,62 +1,6 @@
 {
- "grid_points": 151,
- "sites": 121,
- "rows": 341,
- "sample": [
-  [
-   "ta",
-   "/location/ok/ta-express-tonkawa/",
-   "OK",
-   null,
-   null,
-   null,
-   "Unleaded",
-   2.559,
-   null
-  ],
-  [
-   "ta",
-   "/location/ok/ta-express-tonkawa/",
-   "OK",
-   null,
-   null,
-   null,
-   "Auto Diesel",
-   5.299,
-   null
-  ],
-  [
-   "ta",
-   "/location/ok/ta-express-tonkawa/",
-   "OK",
-   null,
-   null,
-   null,
-   "DEF",
-   4.899,
-   null
-  ],
-  [
-   "ta",
-   "/location/co/ta-express-grand-junction/",
-   "CO",
-   null,
-   null,
-   null,
-   "DEF",
-   4.889,
-   null
-  ],
-  [
-   "ta",
-   "/location/az/petro-eloy/",
-   "AZ",
-   null,
-   null,
-   null,
-   "Unleaded",
-   3.199,
-   null
-  ]
- ]
+ "grid_points": 0,
+ "sites": 0,
+ "rows": 0,
+ "sample": []
 }
