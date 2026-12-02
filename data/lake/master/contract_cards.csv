@@ -4,7 +4,7 @@ diesel,weekly,KXDIESELW,2026,17,6.7,21,2.0,2.0,Mon,149354,4,quadratic,17,17,0,0.
 diesel,monthly,KXDIESELMON,2026,4,31.2,21,10.0,2.0,last day of month,334772,4,quadratic,4,4,0,0.0
 gas,daily,KXAAAGASD,2023,23,1.0,1,,9.9,every day,38,3,quadratic,23,23,0,0.0
 gas,daily,KXAAAGASD,2024,2,0.8,1,,4.9,every day,0,3,quadratic,2,2,0,0.0
-gas,daily,KXAAAGASD,2026,251,0.7,17,0.5,-0.0,every day,185351,4,quadratic,251,251,0,0.0
+gas,daily,KXAAAGASD,2026,252,0.7,17,0.5,-0.0,every day,185459,4,quadratic,252,252,0,0.0
 gas,weekly,KXAAAGASW,2023,11,6.0,1,5.0,9.9,Mon,201,3,quadratic,11,11,0,0.0
 gas,weekly,KXAAAGASW,2024,36,6.6,1,,-0.0,Mon,3165,3,quadratic,36,36,0,0.0
 gas,weekly,KXAAAGASW,2025,48,6.6,1,3.0,-0.0,Mon,20485,3,quadratic,35,35,0,0.0
