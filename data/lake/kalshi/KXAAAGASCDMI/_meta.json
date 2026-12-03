@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDMI",
- "pulled_utc": "2026-12-02 14:01",
+ "pulled_utc": "2026-12-03 12:23",
  "found": true,
  "title": "Michigan gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-03T00:00:00Z",
-  "market_settled_ts": "2026-10-03T00:00:00Z",
-  "orders_updated_ts": "2026-11-18T00:00:00Z",
-  "trades_created_ts": "2026-10-03T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-04T00:00:00Z",
+  "market_settled_ts": "2026-10-04T00:00:00Z",
+  "orders_updated_ts": "2026-11-19T00:00:00Z",
+  "trades_created_ts": "2026-10-04T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[95]"
+  "markets": "list[100]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 95,
+ "markets_live": 100,
  "markets_historical": 0,
- "markets_total": 95,
- "events": 19,
+ "markets_total": 100,
+ "events": 20,
  "first_close": "2026-11-14T08:17:48Z",
- "last_close": "2026-12-02T08:22:58Z",
- "candle_rows_added": 41,
+ "last_close": "2026-12-03T10:08:44Z",
+ "candle_rows_added": 38,
  "markets_no_candles": 0
 }
