@@ -152,6 +152,7 @@ KXBRENTWEX,Brent Oil Weekly Exclusive,Commodities,one_off,quadratic
 KXBUNDESLIGASCORE,Correct Score,Sports,custom,quadratic
 KXBUNDESLIGASPREAD,Bundesliga Spread,Sports,custom,quadratic
 KXC4POS,C4 Energy Point of Sale Growth,Financials,one_off,quadratic
+KXCDDLAS,Las Vegas cooling degree days,Climate and Weather,custom,quadratic
 KXCHINAOILINV,China strategic oil inventories,Economics,quarterly,quadratic
 KXCPIGAS,CPI on gas,Economics,monthly,quadratic
 KXCRUDEEXPORTBAN,US Crude Oil Export Ban,Politics,one_off,quadratic
@@ -188,6 +189,7 @@ KXGASOSD,Georgia Democratic secretary of state nominee,Elections,one_off,quadrat
 KXGASOSR,Georiga republican secretary of state nominee,Elections,one_off,quadratic
 KXGASTATELEG,Georgia State Legislature control,Elections,one_off,quadratic
 KXGASTAX,Gasoline tax holiday bill,Politics,annual,quadratic
+KXHDDLAS,Las Vegas heating degree days,Climate and Weather,custom,quadratic
 KXHIGHTLV,Las Vegas Max Daily Temperature,Climate and Weather,daily,quadratic
 KXHOILMON,Heating Oil Monthly,Commodities,monthly,quadratic
 KXHOILW,Heating Oil Weekly,Commodities,weekly,quadratic
