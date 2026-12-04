@@ -1,7 +1,7 @@
 {
  "all_stores": 734,
  "grid_cells": 151,
- "stores_with_prices": 593,
+ "stores_with_prices": 521,
  "body_used": {
   "lat": 0,
   "lng": 0,
@@ -68,7 +68,7 @@
   {
    "productName": "UNL-REGULAR",
    "fuelType": "Unleaded",
-   "cashPrice": 3.379,
+   "cashPrice": 4.069,
    "displayName": "UNLEADED",
    "displayOrder": "1",
    "group": 0,
@@ -77,16 +77,16 @@
   {
    "productName": "AUTO DIESEL",
    "fuelType": "Auto Diesel",
-   "cashPrice": 5.609,
+   "cashPrice": 6.099,
    "displayName": "AUTO DIESEL",
    "displayOrder": "1",
    "group": 0,
    "orderInGroup": 1
   },
   {
-   "productName": "UNL-PLUS B 50/50",
+   "productName": "UNL-PLUS B 66/34",
    "fuelType": "Midgrade",
-   "cashPrice": 3.779,
+   "cashPrice": 4.469,
    "displayName": "MIDGRADE",
    "displayOrder": "2",
    "group": 0,
@@ -95,7 +95,7 @@
   {
    "productName": "UNL-SUPER",
    "fuelType": "Premium",
-   "cashPrice": 4.079,
+   "cashPrice": 4.869,
    "displayName": "PREMIUM",
    "displayOrder": "3",
    "group": 0,
