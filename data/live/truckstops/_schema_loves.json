@@ -1,7 +1,7 @@
 {
  "all_stores": 736,
  "grid_cells": 151,
- "stores_with_prices": 585,
+ "stores_with_prices": 603,
  "body_used": {
   "lat": 0,
   "lng": 0,
@@ -11,8 +11,8 @@
   "HTTP Error 400: Bad Request",
   "HTTP Error 400: Bad Request",
   "HTTP Error 500: Internal Server Error",
-  "HTTP Error 400: Bad Request",
-  "HTTP Error 400: Bad Request"
+  "HTTP Error 500: Internal Server Error",
+  "HTTP Error 500: Internal Server Error"
  ],
  "store_keys": [
   "address",
@@ -66,27 +66,27 @@
  ],
  "fuel_sample": [
   {
-   "productName": "UNL-REGULAR",
-   "fuelType": "Unleaded",
-   "cashPrice": 4.069,
-   "displayName": "UNLEADED",
-   "displayOrder": "1",
-   "group": 0,
-   "orderInGroup": 1
-  },
-  {
    "productName": "AUTO DIESEL",
    "fuelType": "Auto Diesel",
-   "cashPrice": 6.099,
+   "cashPrice": 5.099,
    "displayName": "AUTO DIESEL",
    "displayOrder": "1",
    "group": 0,
    "orderInGroup": 1
   },
   {
-   "productName": "UNL-PLUS B 66/34",
+   "productName": "OXY UNL REG 10%",
+   "fuelType": "Unleaded",
+   "cashPrice": 2.999,
+   "displayName": "UNLEADED",
+   "displayOrder": "1",
+   "group": 0,
+   "orderInGroup": 1
+  },
+  {
+   "productName": "UNL-PLUS B 50/50",
    "fuelType": "Midgrade",
-   "cashPrice": 4.469,
+   "cashPrice": 3.999,
    "displayName": "MIDGRADE",
    "displayOrder": "2",
    "group": 0,
@@ -95,11 +95,20 @@
   {
    "productName": "UNL-SUPER",
    "fuelType": "Premium",
-   "cashPrice": 4.869,
+   "cashPrice": 4.249,
    "displayName": "PREMIUM",
    "displayOrder": "3",
    "group": 0,
    "orderInGroup": 3
+  },
+  {
+   "productName": "CNG Auto",
+   "fuelType": "CNG",
+   "cashPrice": 3.199,
+   "displayName": "FAST FILL CNG (Auto)",
+   "displayOrder": "4",
+   "group": 0,
+   "orderInGroup": 4
   }
  ]
 }
