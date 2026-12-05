@@ -1,22 +1,22 @@
 [
  {
   "query": "(all)",
-  "series_returned": 17408,
+  "series_returned": 17445,
   "http": null
  },
  {
   "query": "?category=Economics",
-  "series_returned": 959,
+  "series_returned": 962,
   "http": null
  },
  {
   "query": "?category=Commodities",
-  "series_returned": 204,
+  "series_returned": 205,
   "http": null
  },
  {
   "query": "?category=Financials",
-  "series_returned": 1637,
+  "series_returned": 1860,
   "http": null
  },
  {
