@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDMT",
- "pulled_utc": "2026-12-05 09:07",
+ "pulled_utc": "2026-12-06 07:29",
  "found": true,
  "title": "Montana gas price",
  "frequency": "daily",
@@ -14,18 +14,18 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[100]"
+  "markets": "list[105]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 100,
+ "markets_live": 105,
  "markets_historical": 0,
- "markets_total": 100,
- "events": 20,
+ "markets_total": 105,
+ "events": 21,
  "first_close": "2026-11-15T08:22:52Z",
- "last_close": "2026-12-04T08:38:35Z",
- "candle_rows_added": 0,
+ "last_close": "2026-12-05T18:52:34Z",
+ "candle_rows_added": 104,
  "markets_no_candles": 0
 }
