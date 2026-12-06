@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDFL",
- "pulled_utc": "2026-12-05 09:07",
+ "pulled_utc": "2026-12-06 07:28",
  "found": true,
  "title": "Florida gas price",
  "frequency": "daily",
@@ -14,18 +14,18 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[120]"
+  "markets": "list[125]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 120,
+ "markets_live": 125,
  "markets_historical": 0,
- "markets_total": 120,
- "events": 24,
+ "markets_total": 125,
+ "events": 25,
  "first_close": "2026-11-11T08:15:04Z",
- "last_close": "2026-12-04T08:58:34Z",
- "candle_rows_added": 0,
+ "last_close": "2026-12-05T18:51:58Z",
+ "candle_rows_added": 105,
  "markets_no_candles": 0
 }
