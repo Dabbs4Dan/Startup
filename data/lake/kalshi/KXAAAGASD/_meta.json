@@ -1,19 +1,19 @@
 {
  "series": "KXAAAGASD",
- "pulled_utc": "2026-12-06 07:27",
+ "pulled_utc": "2026-12-07 05:49",
  "found": true,
  "title": "US gas price up",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-06T00:00:00Z",
-  "market_settled_ts": "2026-10-06T00:00:00Z",
-  "orders_updated_ts": "2026-11-21T00:00:00Z",
-  "trades_created_ts": "2026-10-06T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-07T00:00:00Z",
+  "market_settled_ts": "2026-10-07T00:00:00Z",
+  "orders_updated_ts": "2026-11-22T00:00:00Z",
+  "trades_created_ts": "2026-10-07T00:00:00Z"
  },
  "first_page_live": {
-  "cursor": "CgsI-vai1gYQqO7-FxIYS1hBQUFHQVNELTI2T0NUMTAtNC4zNjUw",
+  "cursor": "CgsIzpmo1gYQ2IfveRIYS1hBQUFHQVNELTI2T0NUMTEtNC4zNjAw",
   "markets": "list[1000]"
  },
  "first_page_historical": {
@@ -70,12 +70,12 @@
   "yes_sub_title": "Above 4.4050",
   "_tier": "historical"
  },
- "markets_live": 1194,
+ "markets_live": 1211,
  "markets_historical": 3510,
- "markets_total": 4568,
- "events": 280,
+ "markets_total": 4585,
+ "events": 281,
  "first_close": "2023-09-18T13:55:00Z",
- "last_close": "2026-12-05T04:59:00Z",
- "candle_rows_added": 206,
+ "last_close": "2026-12-06T04:59:00Z",
+ "candle_rows_added": 116,
  "markets_no_candles": 1
 }
