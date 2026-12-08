@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-12-08T09:47:20Z",
+  "run_utc": "2026-12-08T15:22:57Z",
   "engine_version": "2.0.0rc9",
   "pinned": "2.0.0rc9",
   "version_ok": true,
   "strategy": "S00",
-  "seconds": 0.6,
+  "seconds": 0.5,
   "loaded": {
     "events": 4,
     "instruments": 104,
