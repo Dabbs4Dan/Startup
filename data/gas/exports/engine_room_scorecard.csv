@@ -1,5 +1,5 @@
 algo,layer,name,window,n,median_abs_miss_c,share_within_tol,verdict,pass_rule,note
-L0.1,L0,Ladder rebuild (normal curve),all hourly snapshots,3252,2.259,0.446,❌ not yet,median line miss <= 2.0c over all snapshots,"median line miss per snapshot, cents"
+L0.1,L0,Ladder rebuild (normal curve),all hourly snapshots,3258,2.259,0.446,❌ not yet,median line miss <= 2.0c over all snapshots,"median line miss per snapshot, cents"
 L0.2,L0,Ladder moves log,all hours,451,,0.0,🔎 info,info only: share of moves explained by inputs (target 80%+),451 moves >= 0.3c; 0 explained yet (needs intraday HO / rack / truckstop inputs)
 L2.0,L2,State plain average (baseline),all points,28,4.28,0.0,❌ not yet,baseline only,incl. week / month / year-ago columns (dates approximate)
 L2.0,L2,State plain average (baseline),"exact, 48-50 states",0,,,⬜ no data,baseline only,"a few states missing, weights re-scaled"
