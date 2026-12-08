@@ -1,16 +1,16 @@
 {
  "series": "KXAAAGASDSD",
- "pulled_utc": "2026-12-07 05:56",
+ "pulled_utc": "2026-12-08 04:18",
  "found": true,
  "title": "South Dakota gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-07T00:00:00Z",
-  "market_settled_ts": "2026-10-07T00:00:00Z",
-  "orders_updated_ts": "2026-11-22T00:00:00Z",
-  "trades_created_ts": "2026-10-07T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+  "market_settled_ts": "2026-10-08T00:00:00Z",
+  "orders_updated_ts": "2026-11-23T00:00:00Z",
+  "trades_created_ts": "2026-10-08T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
