@@ -1,20 +1,20 @@
 {
  "series": "KXDIESELMON",
- "pulled_utc": "2026-12-07 05:49",
+ "pulled_utc": "2026-12-08 04:11",
  "found": true,
  "title": "Diesel Prices month",
  "frequency": "monthly",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-07T00:00:00Z",
-  "market_settled_ts": "2026-10-07T00:00:00Z",
-  "orders_updated_ts": "2026-11-22T00:00:00Z",
-  "trades_created_ts": "2026-10-07T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+  "market_settled_ts": "2026-10-08T00:00:00Z",
+  "orders_updated_ts": "2026-11-23T00:00:00Z",
+  "trades_created_ts": "2026-10-08T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[77]"
+  "markets": "list[42]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -71,7 +71,7 @@
   "yes_sub_title": "Above $6.65",
   "_tier": "historical"
  },
- "markets_live": 77,
+ "markets_live": 42,
  "markets_historical": 56,
  "markets_total": 98,
  "events": 4,
