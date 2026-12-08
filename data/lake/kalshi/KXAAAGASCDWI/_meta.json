@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDWI",
- "pulled_utc": "2026-12-07 05:52",
+ "pulled_utc": "2026-12-08 04:14",
  "found": true,
  "title": "Wisconsin gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-07T00:00:00Z",
-  "market_settled_ts": "2026-10-07T00:00:00Z",
-  "orders_updated_ts": "2026-11-22T00:00:00Z",
-  "trades_created_ts": "2026-10-07T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+  "market_settled_ts": "2026-10-08T00:00:00Z",
+  "orders_updated_ts": "2026-11-23T00:00:00Z",
+  "trades_created_ts": "2026-10-08T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[110]"
+  "markets": "list[115]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 110,
+ "markets_live": 115,
  "markets_historical": 0,
- "markets_total": 110,
- "events": 22,
+ "markets_total": 115,
+ "events": 23,
  "first_close": "2026-11-15T08:22:59Z",
- "last_close": "2026-12-06T20:03:47Z",
- "candle_rows_added": 67,
+ "last_close": "2026-12-07T16:46:32Z",
+ "candle_rows_added": 70,
  "markets_no_candles": 0
 }
