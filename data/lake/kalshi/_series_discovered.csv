@@ -18,6 +18,7 @@ GASD,Gas daily,Economics,one_off,quadratic
 GASMAX,EIA Gas highest price yearly,Economics,annual,quadratic
 GASMIN,EIA Gas lowest price yearly,Economics,annual,quadratic
 GASTAX,Gasoline tax holiday bill,Politics,annual,quadratic
+KX45ZTAXCREDIT,45Z clean fuel credit extension,Politics,one_off,quadratic
 KXAAAEVM,US EV charging price,Economics,monthly,quadratic
 KXAAAGASCDAK,Alaska gas price,Economics,daily,quadratic
 KXAAAGASCDAL,Alabama gas price,Economics,daily,quadratic
