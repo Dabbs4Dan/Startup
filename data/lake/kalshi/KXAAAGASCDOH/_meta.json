@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDOH",
- "pulled_utc": "2026-12-10 00:58",
+ "pulled_utc": "2026-12-10 23:21",
  "found": true,
  "title": "Ohio gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-10T00:00:00Z",
-  "market_settled_ts": "2026-10-10T00:00:00Z",
-  "orders_updated_ts": "2026-11-25T00:00:00Z",
-  "trades_created_ts": "2026-10-10T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-11T00:00:00Z",
+  "market_settled_ts": "2026-10-11T00:00:00Z",
+  "orders_updated_ts": "2026-11-26T00:00:00Z",
+  "trades_created_ts": "2026-10-11T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[140]"
+  "markets": "list[145]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 140,
+ "markets_live": 145,
  "markets_historical": 0,
- "markets_total": 140,
- "events": 28,
+ "markets_total": 145,
+ "events": 29,
  "first_close": "2026-11-11T08:20:00Z",
- "last_close": "2026-12-09T09:30:34Z",
- "candle_rows_added": 71,
+ "last_close": "2026-12-10T10:04:16Z",
+ "candle_rows_added": 23,
  "markets_no_candles": 0
 }
