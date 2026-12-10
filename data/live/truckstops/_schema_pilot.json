@@ -1,89 +1,85 @@
 {
- "stores_in_table": 938,
+ "stores_in_table": 884,
  "store_keys": [
   "bioBlend",
   "city",
   "country",
-  "currency",
   "fuelPrices",
   "interstate",
-  "lineOfBusinesses",
   "locationId",
   "state"
  ],
  "sample": [
   {
-   "locationId": "907",
-   "city": "Miles City",
-   "state": "MT",
+   "locationId": "1",
+   "city": "Mill Hall",
+   "state": "PA",
    "country": "United States",
-   "interstate": "I-94, Exit 138",
-   "currency": "USD",
-   "lineOfBusinesses": [
-    {
-     "description": "Pilot"
-    }
-   ],
+   "interstate": "I-80, Exit 173",
    "fuelPrices": [
     {
      "description": "Super",
-     "price": 3.649
-    },
-    {
-     "description": "Unleaded",
-     "price": 3.249
+     "price": 4.719
     },
     {
      "description": "Diesel #2",
-     "price": 4.529
+     "price": 5.799
+    },
+    {
+     "description": "Auto Diesel",
+     "price": 5.799
     },
     {
      "description": "Plus",
-     "price": 3.449
+     "price": 4.189
     },
     {
      "description": "DEF",
-     "price": 3.989
+     "price": 5.099
+    },
+    {
+     "description": "Unleaded",
+     "price": 3.659,
+     "isE15": true
     }
    ],
    "bioBlend": [
     {
-     "intendedBlend": "B0"
+     "intendedBlend": "B2"
     }
    ]
   },
   {
-   "locationId": "908",
-   "city": "Butte",
-   "state": "MT",
+   "locationId": "2",
+   "city": "Austinburg",
+   "state": "OH",
    "country": "United States",
-   "interstate": "I-90, Exit 122",
-   "currency": "USD",
-   "lineOfBusinesses": [
-    {
-     "description": "Pilot"
-    }
-   ],
+   "interstate": "I-90, Exit 223",
    "fuelPrices": [
     {
      "description": "Super",
-     "price": 3.859
-    },
-    {
-     "description": "Unleaded",
-     "price": 3.259
+     "price": 3.989
     },
     {
      "description": "Diesel #2",
-     "price": 4.549
+     "price": 5.099
+    },
+    {
+     "description": "Kerosene",
+     "price": 4.499
     },
     {
      "description": "Plus",
-     "price": 3.559
+     "price": 3.529
     },
     {
      "description": "DEF",
-     "price": 4.689
+     "price": 4.799
+    },
+    {
+     "description": "Unleaded",
+     "price": 2.999,
+     "isE15": true
     }
    ],
    "bioBlend": [
