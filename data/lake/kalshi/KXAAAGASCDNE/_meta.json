@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDNE",
- "pulled_utc": "2026-12-09 02:36",
+ "pulled_utc": "2026-12-10 00:58",
  "found": true,
  "title": "Nebraska gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
-  "market_settled_ts": "2026-10-09T00:00:00Z",
-  "orders_updated_ts": "2026-11-24T00:00:00Z",
-  "trades_created_ts": "2026-10-09T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-10T00:00:00Z",
+  "market_settled_ts": "2026-10-10T00:00:00Z",
+  "orders_updated_ts": "2026-11-25T00:00:00Z",
+  "trades_created_ts": "2026-10-10T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[115]"
+  "markets": "list[120]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 115,
+ "markets_live": 120,
  "markets_historical": 0,
- "markets_total": 115,
- "events": 23,
+ "markets_total": 120,
+ "events": 24,
  "first_close": "2026-11-15T08:32:44Z",
- "last_close": "2026-12-07T16:45:41Z",
- "candle_rows_added": 0,
+ "last_close": "2026-12-09T09:06:04Z",
+ "candle_rows_added": 10,
  "markets_no_candles": 0
 }
