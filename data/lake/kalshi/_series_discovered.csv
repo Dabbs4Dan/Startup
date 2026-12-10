@@ -18,6 +18,7 @@ GASD,Gas daily,Economics,one_off,quadratic
 GASMAX,EIA Gas highest price yearly,Economics,annual,quadratic
 GASMIN,EIA Gas lowest price yearly,Economics,annual,quadratic
 GASTAX,Gasoline tax holiday bill,Politics,annual,quadratic
+KX45ZEXT,45Z clean fuel credit extension,Politics,one_off,quadratic
 KX45ZTAXCREDIT,45Z clean fuel credit extension,Politics,one_off,quadratic
 KXAAAEVM,US EV charging price,Economics,monthly,quadratic
 KXAAAGASCDAK,Alaska gas price,Economics,daily,quadratic
@@ -147,6 +148,10 @@ KXBARRELS,Oil barrels,Economics,custom,quadratic
 KXBARRLES,Oil barrels,Economics,custom,quadratic
 KXBRENT15M,Brent 15-minute,Commodities,fifteen_min,quadratic
 KXBRENTD,Brent Oil Daily,Commodities,daily,quadratic
+KXBRENTHIGHM,Brent crude monthly high,Commodities,monthly,quadratic
+KXBRENTHIGHY,Brent crude annual high,Commodities,annual,quadratic
+KXBRENTLOWM,Brent crude monthly low,Commodities,monthly,quadratic
+KXBRENTLOWY,Brent crude annual low,Commodities,annual,quadratic
 KXBRENTMON,Brent Monthly,Commodities,monthly,quadratic
 KXBRENTW,Brent Oil,Commodities,weekly,quadratic
 KXBRENTWEX,Brent Oil Weekly Exclusive,Commodities,one_off,quadratic
@@ -188,6 +193,7 @@ KXGASMAX,EIA Gas highest price yearly,Economics,annual,quadratic
 KXGASMIN,EIA Gas lowest price yearly,Economics,annual,quadratic
 KXGASOSD,Georgia Democratic secretary of state nominee,Elections,one_off,quadratic
 KXGASOSR,Georiga republican secretary of state nominee,Elections,one_off,quadratic
+KXGASTATEHOME,Georgia home values,Financials,monthly,quadratic
 KXGASTATELEG,Georgia State Legislature control,Elections,one_off,quadratic
 KXGASTAX,Gasoline tax holiday bill,Politics,annual,quadratic
 KXHDDLAS,Las Vegas heating degree days,Climate and Weather,custom,quadratic
@@ -205,6 +211,7 @@ KXLALIGASCORE,Correct Score,Sports,custom,quadratic
 KXLALIGASPREAD,La Liga Spread,Sports,custom,quadratic
 KXLAOILGASEMP,Louisiana oil and gas extraction employment,Economics,annual,quadratic
 KXLOWTLV,Las Vegas Daily Low Temperature,Climate and Weather,daily,quadratic
+KXLVHOME,Las Vegas home values,Financials,monthly,quadratic
 KXMAGASTAX,Massachusetts gas tax suspension,Politics,custom,quadratic
 KXMARCELLUSGAS,Marcellus natural gas production,Economics,annual,quadratic
 KXMEGASPEEDCHARGE,Will the U.S. or Singapore criminally charge Megaspeed?,Politics,one_off,quadratic
@@ -212,6 +219,10 @@ KXMEXCUBOIL,Mexico resumes oil exports to Cuba before date,Economics,one_off,qua
 KXMONSTERPOS,Monster Energy Drinks Point of Sale Growth,Financials,one_off,quadratic
 KXNATGAS15M,Natural Gas 15-minute,Commodities,fifteen_min,quadratic
 KXNATGASD,Natural Gas Daily,Commodities,daily,quadratic
+KXNATGASHIGHM,Natural gas monthly high,Commodities,monthly,quadratic
+KXNATGASHIGHY,Natural gas annual high,Commodities,annual,quadratic
+KXNATGASLOWM,Natural gas monthly low,Commodities,monthly,quadratic
+KXNATGASLOWY,Natural gas annual low,Commodities,annual,quadratic
 KXNATGASMON,Natural Gas Monthly,Commodities,monthly,quadratic
 KXNATGASW,Natural Gas Weekly,Commodities,weekly,quadratic
 KXNBALASVEGAS,Las Vegas NBA team,Sports,custom,quadratic
@@ -266,6 +277,7 @@ KXVENEZCRUDE,Venezuela crude oil production in [month],Economics,monthly,quadrat
 KXVENEZOILCOS,Oil companies starting Venezuelan production,Politics,one_off,quadratic
 KXWAYMOCITYLV,Waymo Las Vegas,Science and Technology,custom,quadratic
 KXWEEKHTLAS,Weekly high temperature Las Vegas,Climate and Weather,weekly,quadratic
+KXWHENPYTHWTI,When will WTI oil rise above a price?,Commodities,one_off,quadratic
 KXWHENWTI,When will WTI hit price,Commodities,one_off,quadratic
 KXWTI,WTI oil on day,Commodities,daily,quadratic
 KXWTI15M,WTI 15-minute,Commodities,fifteen_min,quadratic
@@ -273,6 +285,10 @@ KXWTIDIRY,WTIDIRY,Commodities,annual,quadratic
 KXWTIE,WTI oil election day,Commodities,custom,quadratic
 KXWTIEU,WTI oil up after election,Commodities,custom,quadratic
 KXWTIH,WTI Hourly,Commodities,hourly,quadratic
+KXWTIHIGHM,WTI crude monthly high,Commodities,monthly,quadratic
+KXWTIHIGHY,WTI crude annual high,Commodities,annual,quadratic
+KXWTILOWM,WTI crude monthly low,Commodities,monthly,quadratic
+KXWTILOWY,WTI crude annual low,Commodities,annual,quadratic
 KXWTIMAX,WTI oil high,Commodities,annual,quadratic
 KXWTIMAXM,WTI oil monthly high,Commodities,one_off,quadratic
 KXWTIMIN,WTI oil low,Commodities,annual,quadratic

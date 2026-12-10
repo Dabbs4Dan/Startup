@@ -1,22 +1,22 @@
 [
  {
   "query": "(all)",
-  "series_returned": 17570,
+  "series_returned": 17772,
   "http": null
  },
  {
   "query": "?category=Economics",
-  "series_returned": 964,
+  "series_returned": 1024,
   "http": null
  },
  {
   "query": "?category=Commodities",
-  "series_returned": 205,
+  "series_returned": 239,
   "http": null
  },
  {
   "query": "?category=Financials",
-  "series_returned": 1865,
+  "series_returned": 1926,
   "http": null
  },
  {
@@ -26,7 +26,7 @@
  },
  {
   "query": "?category=Climate%20and%20Weather",
-  "series_returned": 610,
+  "series_returned": 619,
   "http": null
  }
 ]
