@@ -146,6 +146,7 @@ KXARBROILER,Arkansas broiler production,Economics,annual,quadratic
 KXAVGTKLAS,Average Weekly Temp in Las Vegas ,Climate and Weather,weekly,quadratic
 KXBARRELS,Oil barrels,Economics,custom,quadratic
 KXBARRLES,Oil barrels,Economics,custom,quadratic
+KXBE10QK,Bloom Energy 10-Q/10-K filing date,Companies,quarterly,quadratic
 KXBRENT15M,Brent 15-minute,Commodities,fifteen_min,quadratic
 KXBRENTD,Brent Oil Daily,Commodities,daily,quadratic
 KXBRENTHIGHM,Brent crude monthly high,Commodities,monthly,quadratic
