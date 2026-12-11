@@ -1,16 +1,16 @@
 {
  "series": "KXHOILW",
- "pulled_utc": "2026-12-10 23:19",
+ "pulled_utc": "2026-12-11 21:42",
  "found": true,
  "title": "Heating Oil Weekly",
  "frequency": "weekly",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-11T00:00:00Z",
-  "market_settled_ts": "2026-10-11T00:00:00Z",
-  "orders_updated_ts": "2026-11-26T00:00:00Z",
-  "trades_created_ts": "2026-10-11T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-12T00:00:00Z",
+  "market_settled_ts": "2026-10-12T00:00:00Z",
+  "orders_updated_ts": "2026-11-27T00:00:00Z",
+  "trades_created_ts": "2026-10-12T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
