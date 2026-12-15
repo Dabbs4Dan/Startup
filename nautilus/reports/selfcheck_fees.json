@@ -1,12 +1,12 @@
 {
-  "event": "KXDIESELD-26DEC13",
+  "event": "KXDIESELD-26DEC14",
   "fee_mode": "kalshi_quadratic",
   "fills": [
     {
-      "px": 0.77,
+      "px": 0.83,
       "qty": 10.0,
-      "fee": 0.13,
-      "expected": 0.13
+      "fee": 0.1,
+      "expected": 0.1
     }
   ],
   "pass": true
