@@ -155,6 +155,7 @@ KXBRENTHIT,Which Brent oil price will be hit first?,Commodities,custom,quadratic
 KXBRENTLOWM,Brent crude monthly low,Commodities,monthly,quadratic
 KXBRENTLOWY,Brent crude annual low,Commodities,annual,quadratic
 KXBRENTMON,Brent Monthly,Commodities,monthly,quadratic
+KXBRENTTHRESHOLD,Brent daily thresholds,Commodities,daily,quadratic
 KXBRENTW,Brent Oil,Commodities,weekly,quadratic
 KXBRENTWEX,Brent Oil Weekly Exclusive,Commodities,one_off,quadratic
 KXBUNDESLIGASCORE,Correct Score,Sports,custom,quadratic
@@ -281,6 +282,7 @@ KXWAYMOCITYLV,Waymo Las Vegas,Science and Technology,custom,quadratic
 KXWEEKHTLAS,Weekly high temperature Las Vegas,Climate and Weather,weekly,quadratic
 KXWHENPYTHWTI,When will WTI oil rise above a price?,Commodities,one_off,quadratic
 KXWHENWTI,When will WTI hit price,Commodities,one_off,quadratic
+KXWHENWTIHIT,When will WTI oil hit a price?,Commodities,one_off,quadratic
 KXWTI,WTI oil on day,Commodities,daily,quadratic
 KXWTI15M,WTI 15-minute,Commodities,fifteen_min,quadratic
 KXWTIDIRY,WTIDIRY,Commodities,annual,quadratic
@@ -297,6 +299,7 @@ KXWTIMAXM,WTI oil monthly high,Commodities,one_off,quadratic
 KXWTIMIN,WTI oil low,Commodities,annual,quadratic
 KXWTIMINM,WTI oil monthly low,Commodities,one_off,quadratic
 KXWTIMONTHLY,WTI oil monthly,Commodities,monthly,quadratic
+KXWTITHRESHOLD,WTI daily thresholds,Commodities,daily,quadratic
 KXWTIVSBRENT,Will the WTI outperform Brent this year?,Financials,custom,quadratic
 KXWTIW,WTI oil weekly range,Commodities,weekly,quadratic
 KXWTIWHEN,WTI When,Commodities,one_off,quadratic
