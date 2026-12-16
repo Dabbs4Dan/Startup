@@ -1,8 +1,8 @@
 {
- "version": "m20261215-6088eee8",
- "built_utc": "2026-12-15 15:20",
- "sha256": "6088eee82d2c7ff4e175e599e6ec1260241e691cb453ec816434220e08dac9f5",
- "previous": "m20261214-9e988b52",
+ "version": "m20261216-1f87cbce",
+ "built_utc": "2026-12-16 13:42",
+ "sha256": "1f87cbce9d2aace17c0acf2be5619974e8d53ce1cbf84323fb8db37d0e227e21",
+ "previous": "m20261215-6088eee8",
  "master_rows": 12790,
  "ladder_rows": 146477,
  "events": 581,

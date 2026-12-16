@@ -1,6 +1,6 @@
 # Backtest master: coverage and vetting
 
-Built by `tools/backtest_master.py` on 2026-12-15 15:20 UTC. Rules: see the docstring of that file.
+Built by `tools/backtest_master.py` on 2026-12-16 13:42 UTC. Rules: see the docstring of that file.
 
 ## Market canvas (Kalshi ladders)
 
@@ -69,21 +69,21 @@ Settlement: every series settles on AAA's national average for ONE date (rule te
 |   2023 |                  359 |               359 |
 |   2024 |                  361 |               361 |
 |   2025 |                  311 |               327 |
-|   2026 |                  308 |               345 |
+|   2026 |                  309 |               345 |
 
-Source used per day: {"wayback_current": 1655, "kalshi_settlement": 425, "wayback_week_ago": 419, "wayback_yesterday": 215, "kalshi_weekly_settlement": 15, "kalshi_monthly_settlement": 2, "db:aaa_site": 1}
+Source used per day: {"wayback_current": 1655, "kalshi_settlement": 425, "wayback_week_ago": 419, "wayback_yesterday": 215, "kalshi_weekly_settlement": 15, "kalshi_monthly_settlement": 2, "db:aaa_site": 1, "live_recorder": 1}
 
 ## Inputs (engine canvas)
 
 | input                            | kind    |   rows | first      | last       |   usable_after_days |
 |:---------------------------------|:--------|-------:|:-----------|:-----------|--------------------:|
-| aaa_diesel                       | daily   |   1340 | 2022-11-28 | 2026-12-15 |                   0 |
+| aaa_diesel                       | daily   |   1341 | 2022-11-28 | 2026-12-16 |                   0 |
 | aaa_gas                          | daily   |   1392 | 2023-01-06 | 2026-12-15 |                   0 |
 | brent_spot                       | daily   |   9137 | 1987-05-20 | 2026-11-24 |                   1 |
-| fut_brent                        | daily   |   9358 | 1987-05-20 | 2026-12-11 |                   1 |
-| fut_ho                           | daily   |  11175 | 1980-01-02 | 2026-12-11 |                   1 |
+| fut_brent                        | daily   |   9359 | 1987-05-20 | 2026-12-14 |                   1 |
+| fut_ho                           | daily   |  11176 | 1980-01-02 | 2026-12-14 |                   1 |
 | fut_natgas                       | daily   |   6592 | 2000-08-30 | 2026-11-27 |                   1 |
-| fut_rbob                         | daily   |   6740 | 2000-11-01 | 2026-12-11 |                   1 |
+| fut_rbob                         | daily   |   6741 | 2000-11-01 | 2026-12-14 |                   1 |
 | fut_wti                          | daily   |   9931 | 1986-01-02 | 2026-11-27 |                   1 |
 | gasoline_spot_gulf               | daily   |   9247 | 1986-06-02 | 2026-11-24 |                   1 |
 | gasoline_spot_la_rbob            | daily   |   5655 | 2003-03-17 | 2026-11-24 |                   1 |
@@ -188,4 +188,4 @@ Source used per day: {"wayback_current": 1655, "kalshi_settlement": 425, "waybac
 - **diesel daily vs old panel (115 shared days):** settle values differ on 0 days; 10 AM crowd center: median gap 0.00c, 0 days over 0.5c
 - **gas daily vs old panel (187 shared days):** settle values differ on 0 days; 10 AM crowd center: median gap 0.00c, 0 days over 0.5c
 - **Kalshi settle value vs reconciled AAA:** 581 of 581 events have an AAA print for that date; 1 disagree by more than 0.05c
-- **AAA sources that disagree (>0.2c) on the same day:** 6 fuel-days out of 2732
+- **AAA sources that disagree (>0.2c) on the same day:** 6 fuel-days out of 2733
