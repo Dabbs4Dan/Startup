@@ -31,7 +31,7 @@
     },
     {
      "description": "Plus",
-     "price": 4.159
+     "price": 4.099
     },
     {
      "description": "DEF",
@@ -39,7 +39,7 @@
     },
     {
      "description": "Unleaded",
-     "price": 3.559,
+     "price": 3.499,
      "isE15": true
     }
    ],
