@@ -262,6 +262,7 @@ KXRUSDIESELGL,Will OFAC end its Russian diesel import license?,Politics,one_off,
 KXRUSDIESELIMPORT,Will Russian diesel be imported into the United States?,Politics,one_off,quadratic
 KXSAUDICRUDE,Saudi Arabia crude oil production,Economics,monthly,quadratic
 KXSECENERGY,Next Secretary of Energy,Politics,custom,quadratic
+KXSOSBALLQUAL,aaaa,Sports,one_off,quadratic
 KXSTOCKXLABUBUENERGY,Pop Mart Labubu The Monsters Big Into Energy Series Vinyl Plush Pendant Sealed Case (6 Blind Box),Entertainment,one_off,quadratic
 KXSUSPENDGASTAX,Will the federal gas tax be suspended?,Politics,one_off,quadratic
 KXTAKEOVERNEE,NextEra Energy acquisition,Financials,one_off,quadratic
@@ -274,6 +275,7 @@ KXTTFD,Dutch TTF gas daily,Commodities,daily,quadratic
 KXTTFMON,Dutch TTF gas monthly,Commodities,monthly,quadratic
 KXTTFW,Dutch TTF gas weekly,Commodities,weekly,quadratic
 KXTXOIL,Texas crude oil production,Economics,annual,quadratic
+KXUSCHINAOILDEAL,U.S.-China oil refining deal,Politics,custom,quadratic
 KXUSGASCPI,US gasoline CPI in [month],Economics,monthly,quadratic
 KXUSVENEZOIL,US Venezuelan oil field deal,Politics,one_off,quadratic
 KXVENEZCRUDE,Venezuela crude oil production in [month],Economics,monthly,quadratic
