@@ -19,7 +19,7 @@
    "fuelPrices": [
     {
      "description": "Super",
-     "price": 4.509
+     "price": 4.499
     },
     {
      "description": "Diesel #2",
@@ -31,7 +31,7 @@
     },
     {
      "description": "Plus",
-     "price": 4.099
+     "price": 4.089
     },
     {
      "description": "DEF",
@@ -58,7 +58,7 @@
    "fuelPrices": [
     {
      "description": "Super",
-     "price": 3.719
+     "price": 3.669
     },
     {
      "description": "Diesel #2",
@@ -70,7 +70,7 @@
     },
     {
      "description": "Plus",
-     "price": 3.259
+     "price": 3.209
     },
     {
      "description": "DEF",
@@ -78,7 +78,7 @@
     },
     {
      "description": "Unleaded",
-     "price": 2.729,
+     "price": 2.679,
      "isE15": true
     }
    ],
