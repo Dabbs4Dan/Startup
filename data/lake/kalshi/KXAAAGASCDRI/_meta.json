@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDRI",
- "pulled_utc": "2026-12-16 13:35",
+ "pulled_utc": "2026-12-17 11:58",
  "found": true,
  "title": "Rhode Island gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-17T00:00:00Z",
-  "market_settled_ts": "2026-10-17T00:00:00Z",
-  "orders_updated_ts": "2026-12-02T00:00:00Z",
-  "trades_created_ts": "2026-10-17T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-18T00:00:00Z",
+  "market_settled_ts": "2026-10-18T00:00:00Z",
+  "orders_updated_ts": "2026-12-03T00:00:00Z",
+  "trades_created_ts": "2026-10-18T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[155]"
+  "markets": "list[160]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 155,
+ "markets_live": 160,
  "markets_historical": 0,
- "markets_total": 155,
- "events": 31,
+ "markets_total": 160,
+ "events": 32,
  "first_close": "2026-11-15T08:22:56Z",
- "last_close": "2026-12-16T10:13:31Z",
- "candle_rows_added": 96,
+ "last_close": "2026-12-17T10:02:50Z",
+ "candle_rows_added": 88,
  "markets_no_candles": 0
 }
