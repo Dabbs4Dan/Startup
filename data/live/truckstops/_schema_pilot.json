@@ -1,5 +1,5 @@
 {
- "stores_in_table": 885,
+ "stores_in_table": 886,
  "store_keys": [
   "bioBlend",
   "city",
@@ -19,7 +19,7 @@
    "fuelPrices": [
     {
      "description": "Super",
-     "price": 4.499
+     "price": 4.459
     },
     {
      "description": "Diesel #2",
@@ -31,7 +31,7 @@
     },
     {
      "description": "Plus",
-     "price": 4.089
+     "price": 3.989
     },
     {
      "description": "DEF",
@@ -39,7 +39,7 @@
     },
     {
      "description": "Unleaded",
-     "price": 3.489,
+     "price": 3.469,
      "isE15": true
     }
    ],
