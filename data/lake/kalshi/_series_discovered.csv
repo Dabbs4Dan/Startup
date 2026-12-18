@@ -196,7 +196,7 @@ KXGASMAX,EIA Gas highest price yearly,Economics,annual,quadratic
 KXGASMIN,EIA Gas lowest price yearly,Economics,annual,quadratic
 KXGASOSD,Georgia Democratic secretary of state nominee,Elections,one_off,quadratic
 KXGASOSR,Georiga republican secretary of state nominee,Elections,one_off,quadratic
-KXGASTATEHOME,Georgia home values,Financials,monthly,quadratic
+KXGASTATEHOME,Georgia home values,Economics,monthly,quadratic
 KXGASTATELEG,Georgia State Legislature control,Elections,one_off,quadratic
 KXGASTAX,Gasoline tax holiday bill,Politics,annual,quadratic
 KXHDDLAS,Las Vegas heating degree days,Climate and Weather,custom,quadratic
@@ -214,7 +214,7 @@ KXLALIGASCORE,Correct Score,Sports,custom,quadratic
 KXLALIGASPREAD,La Liga Spread,Sports,custom,quadratic
 KXLAOILGASEMP,Louisiana oil and gas extraction employment,Economics,annual,quadratic
 KXLOWTLV,Las Vegas Daily Low Temperature,Climate and Weather,daily,quadratic
-KXLVHOME,Las Vegas home values,Financials,monthly,quadratic
+KXLVHOME,Las Vegas home values,Economics,monthly,quadratic
 KXMAGASTAX,Massachusetts gas tax suspension,Politics,custom,quadratic
 KXMARCELLUSGAS,Marcellus natural gas production,Economics,annual,quadratic
 KXMEGASPEEDCHARGE,Will the U.S. or Singapore criminally charge Megaspeed?,Politics,one_off,quadratic
