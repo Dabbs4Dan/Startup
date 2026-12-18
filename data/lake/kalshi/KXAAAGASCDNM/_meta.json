@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDNM",
- "pulled_utc": "2026-12-17 11:58",
+ "pulled_utc": "2026-12-18 10:20",
  "found": true,
  "title": "New Mexico gas price",
  "frequency": "daily",
@@ -26,6 +26,6 @@
  "events": 32,
  "first_close": "2026-11-15T08:22:53Z",
  "last_close": "2026-12-17T10:02:47Z",
- "candle_rows_added": 155,
+ "candle_rows_added": 0,
  "markets_no_candles": 0
 }
