@@ -1,6 +1,6 @@
 {
  "series": "KXAAAGASCDDE",
- "pulled_utc": "2026-12-17 11:57",
+ "pulled_utc": "2026-12-18 10:20",
  "found": true,
  "title": "Delaware gas price",
  "frequency": "daily",
@@ -14,18 +14,18 @@
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[160]"
+  "markets": "list[165]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 160,
+ "markets_live": 165,
  "markets_historical": 0,
- "markets_total": 160,
- "events": 32,
+ "markets_total": 165,
+ "events": 33,
  "first_close": "2026-11-14T08:27:33Z",
- "last_close": "2026-12-16T10:24:52Z",
- "candle_rows_added": 0,
+ "last_close": "2026-12-17T10:02:38Z",
+ "candle_rows_added": 81,
  "markets_no_candles": 0
 }
