@@ -147,6 +147,7 @@ KXAVGTKLAS,Average Weekly Temp in Las Vegas ,Climate and Weather,weekly,quadrati
 KXBARRELS,Oil barrels,Economics,custom,quadratic
 KXBARRLES,Oil barrels,Economics,custom,quadratic
 KXBE10QK,Bloom Energy 10-Q/10-K filing date,Companies,quarterly,quadratic
+KXBEEARN,Bloom Energy earnings release date,Companies,quarterly,quadratic
 KXBRENT15M,Brent 15-minute,Commodities,fifteen_min,quadratic
 KXBRENTD,Brent Oil Daily,Commodities,daily,quadratic
 KXBRENTHIGHM,Brent crude monthly high,Commodities,monthly,quadratic
@@ -271,6 +272,7 @@ KXTESLAGAS,Tesla gas car,Science and Technology,custom,quadratic
 KXTLN,Talen Energy KPI,Financials,one_off,quadratic
 KXTLNA,Talen Energy Annual KPI,Financials,one_off,quadratic
 KXTRUFGAS,Truflation US CPI Gasoline Price Index,Economics,monthly,quadratic
+KXTSLAENERGYREV,Tesla Energy generation and storage revenue,Companies,quarterly,quadratic
 KXTTFD,Dutch TTF gas daily,Commodities,daily,quadratic
 KXTTFMON,Dutch TTF gas monthly,Commodities,monthly,quadratic
 KXTTFW,Dutch TTF gas weekly,Commodities,weekly,quadratic
