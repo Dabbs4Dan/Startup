@@ -1,20 +1,20 @@
 {
  "series": "KXAAAGASWNJ",
- "pulled_utc": "2026-12-19 08:42",
+ "pulled_utc": "2026-12-20 07:06",
  "found": true,
  "title": "New Jersey gas price this week",
  "frequency": "weekly",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-21T00:00:00Z",
-  "market_settled_ts": "2026-10-21T00:00:00Z",
-  "orders_updated_ts": "2026-12-04T00:00:00Z",
-  "trades_created_ts": "2026-10-21T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-24T00:00:00Z",
+  "market_settled_ts": "2026-10-24T00:00:00Z",
+  "orders_updated_ts": "2026-12-05T00:00:00Z",
+  "trades_created_ts": "2026-10-24T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[207]"
+  "markets": "list[186]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 4.5000",
   "_tier": "historical"
  },
- "markets_live": 207,
+ "markets_live": 186,
  "markets_historical": 179,
  "markets_total": 344,
  "events": 16,
