@@ -1,7 +1,7 @@
 {
  "all_stores": 737,
  "grid_cells": 151,
- "stores_with_prices": 614,
+ "stores_with_prices": 623,
  "body_used": {
   "lat": 0,
   "lng": 0,
@@ -9,8 +9,7 @@
  },
  "errors_sample": [
   "HTTP Error 400: Bad Request",
-  "HTTP Error 400: Bad Request",
-  "HTTP Error 500: Internal Server Error"
+  "HTTP Error 400: Bad Request"
  ],
  "store_keys": [
   "address",
@@ -66,7 +65,7 @@
   {
    "productName": "AUTO DIESEL",
    "fuelType": "Auto Diesel",
-   "cashPrice": 4.799,
+   "cashPrice": 4.499,
    "displayName": "AUTO DIESEL",
    "displayOrder": "1",
    "group": 0,
@@ -75,7 +74,7 @@
   {
    "productName": "OXY UNL REG 10%",
    "fuelType": "Unleaded",
-   "cashPrice": 2.899,
+   "cashPrice": 2.799,
    "displayName": "UNLEADED",
    "displayOrder": "1",
    "group": 0,
