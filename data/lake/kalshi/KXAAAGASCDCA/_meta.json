@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDCA",
- "pulled_utc": "2026-12-20 07:06",
+ "pulled_utc": "2026-12-21 05:29",
  "found": true,
  "title": "California gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-24T00:00:00Z",
-  "market_settled_ts": "2026-10-24T00:00:00Z",
-  "orders_updated_ts": "2026-12-05T00:00:00Z",
-  "trades_created_ts": "2026-10-24T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-27T00:00:00Z",
+  "market_settled_ts": "2026-10-27T00:00:00Z",
+  "orders_updated_ts": "2026-12-06T00:00:00Z",
+  "trades_created_ts": "2026-10-27T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[190]"
+  "markets": "list[195]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 190,
+ "markets_live": 195,
  "markets_historical": 0,
- "markets_total": 190,
- "events": 38,
+ "markets_total": 195,
+ "events": 39,
  "first_close": "2026-11-11T08:19:59Z",
- "last_close": "2026-12-19T08:23:15Z",
- "candle_rows_added": 90,
+ "last_close": "2026-12-20T08:45:28Z",
+ "candle_rows_added": 91,
  "markets_no_candles": 0
 }
