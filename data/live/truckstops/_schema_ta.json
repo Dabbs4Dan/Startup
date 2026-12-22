@@ -1,7 +1,7 @@
 {
  "grid_points": 151,
  "sites": 121,
- "rows": 339,
+ "rows": 341,
  "sample": [
   [
    "ta",
@@ -54,8 +54,8 @@
    null,
    null,
    null,
-   "Unleaded",
-   2.959,
+   "DEF",
+   4.899,
    null
   ]
  ]
