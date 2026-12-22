@@ -1454,3 +1454,8 @@ ts_utc,ts_et,name,source,symbol,quote_time,open,high,low,last
 2026-12-22T04:52:03Z,2026-12-21 23:52,WTI,tradingview,NYMEX:CL1!,delayed_streaming_600,81.79,81.87,81.18,81.48
 2026-12-22T04:52:03Z,2026-12-21 23:52,RBOB,tradingview,NYMEX:RB1!,delayed_streaming_600,2.4829,2.4842,2.4657,2.473
 2026-12-22T04:52:03Z,2026-12-21 23:52,NATGAS,tradingview,NYMEX:NG1!,delayed_streaming_600,3.494,3.543,3.484,3.504
+2026-12-22T04:57:03Z,2026-12-21 23:57,HO,tradingview,NYMEX:HO1!,delayed_streaming_600,3.37,3.3778,3.3508,3.359
+2026-12-22T04:57:03Z,2026-12-21 23:57,BRENT,tradingview,ICEEUR:BRN1!,delayed_streaming_600,90.7,90.79,90.12,90.42
+2026-12-22T04:57:03Z,2026-12-21 23:57,WTI,tradingview,NYMEX:CL1!,delayed_streaming_600,81.79,81.87,81.18,81.44
+2026-12-22T04:57:03Z,2026-12-21 23:57,RBOB,tradingview,NYMEX:RB1!,delayed_streaming_600,2.4829,2.4842,2.4657,2.473
+2026-12-22T04:57:03Z,2026-12-21 23:57,NATGAS,tradingview,NYMEX:NG1!,delayed_streaming_600,3.494,3.543,3.484,3.501
