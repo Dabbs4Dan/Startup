@@ -1,20 +1,20 @@
 {
  "series": "KXDIESELW",
- "pulled_utc": "2026-12-21 05:28",
+ "pulled_utc": "2026-12-22 03:51",
  "found": true,
  "title": "diesel price week",
  "frequency": "weekly",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-27T00:00:00Z",
-  "market_settled_ts": "2026-10-27T00:00:00Z",
-  "orders_updated_ts": "2026-12-06T00:00:00Z",
-  "trades_created_ts": "2026-10-27T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-10-30T00:00:00Z",
+  "market_settled_ts": "2026-10-30T00:00:00Z",
+  "orders_updated_ts": "2026-12-07T00:00:00Z",
+  "trades_created_ts": "2026-10-30T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[219]"
+  "markets": "list[229]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -71,12 +71,12 @@
   "yes_sub_title": "Above $6.52",
   "_tier": "historical"
  },
- "markets_live": 219,
+ "markets_live": 229,
  "markets_historical": 332,
- "markets_total": 509,
- "events": 19,
+ "markets_total": 540,
+ "events": 20,
  "first_close": "2026-08-09T05:59:00Z",
- "last_close": "2026-12-14T04:59:00Z",
- "candle_rows_added": 0,
+ "last_close": "2026-12-21T04:59:00Z",
+ "candle_rows_added": 1985,
  "markets_no_candles": 0
 }
