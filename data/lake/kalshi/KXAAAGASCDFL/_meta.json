@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDFL",
- "pulled_utc": "2026-12-22 03:53",
+ "pulled_utc": "2026-12-23 02:17",
  "found": true,
  "title": "Florida gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-10-30T00:00:00Z",
-  "market_settled_ts": "2026-10-30T00:00:00Z",
-  "orders_updated_ts": "2026-12-07T00:00:00Z",
-  "trades_created_ts": "2026-10-30T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-11-02T00:00:00Z",
+  "market_settled_ts": "2026-11-02T00:00:00Z",
+  "orders_updated_ts": "2026-12-08T00:00:00Z",
+  "trades_created_ts": "2026-11-02T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[200]"
+  "markets": "list[205]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 200,
+ "markets_live": 205,
  "markets_historical": 0,
- "markets_total": 200,
- "events": 40,
+ "markets_total": 205,
+ "events": 41,
  "first_close": "2026-11-11T08:15:04Z",
- "last_close": "2026-12-21T09:13:18Z",
- "candle_rows_added": 100,
+ "last_close": "2026-12-22T08:43:25Z",
+ "candle_rows_added": 91,
  "markets_no_candles": 0
 }
