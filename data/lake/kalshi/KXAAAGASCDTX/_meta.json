@@ -1,31 +1,31 @@
 {
  "series": "KXAAAGASCDTX",
- "pulled_utc": "2026-12-24 00:41",
+ "pulled_utc": "2026-12-24 23:05",
  "found": true,
  "title": "Texas gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-11-05T00:00:00Z",
-  "market_settled_ts": "2026-11-05T00:00:00Z",
-  "orders_updated_ts": "2026-12-09T00:00:00Z",
-  "trades_created_ts": "2026-11-05T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-11-08T00:00:00Z",
+  "market_settled_ts": "2026-11-08T00:00:00Z",
+  "orders_updated_ts": "2026-12-10T00:00:00Z",
+  "trades_created_ts": "2026-11-08T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[190]"
+  "markets": "list[195]"
  },
  "first_page_historical": {
   "cursor": "",
   "markets": "list[0]"
  },
- "markets_live": 190,
+ "markets_live": 195,
  "markets_historical": 0,
- "markets_total": 190,
- "events": 38,
+ "markets_total": 195,
+ "events": 39,
  "first_close": "2026-11-15T08:22:57Z",
- "last_close": "2026-12-23T08:13:53Z",
- "candle_rows_added": 82,
+ "last_close": "2026-12-24T10:03:00Z",
+ "candle_rows_added": 90,
  "markets_no_candles": 0
 }
