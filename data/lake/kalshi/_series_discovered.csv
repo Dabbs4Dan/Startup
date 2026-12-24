@@ -229,6 +229,7 @@ KXNATGASLOWM,Natural gas monthly low,Commodities,monthly,quadratic
 KXNATGASLOWY,Natural gas annual low,Commodities,annual,quadratic
 KXNATGASMON,Natural Gas Monthly,Commodities,monthly,quadratic
 KXNATGASW,Natural Gas Weekly,Commodities,weekly,quadratic
+KXNBAAAAAAAA,NBA All-Star Contests,Sports,custom,quadratic
 KXNBALASVEGAS,Las Vegas NBA team,Sports,custom,quadratic
 KXNCAAATTEND,NCAA attend,Entertainment,custom,quadratic
 KXNDKOIL,North Dakota crude oil production,Economics,annual,quadratic
