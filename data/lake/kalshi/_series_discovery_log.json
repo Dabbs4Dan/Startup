@@ -1,12 +1,12 @@
 [
  {
   "query": "(all)",
-  "series_returned": 18308,
+  "series_returned": 18344,
   "http": null
  },
  {
   "query": "?category=Economics",
-  "series_returned": 1058,
+  "series_returned": 1061,
   "http": null
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "query": "?category=Financials",
-  "series_returned": 1981,
+  "series_returned": 1988,
   "http": null
  },
  {
@@ -26,7 +26,7 @@
  },
  {
   "query": "?category=Climate%20and%20Weather",
-  "series_returned": 699,
+  "series_returned": 704,
   "http": null
  }
 ]
