@@ -1,7 +1,7 @@
 [
  {
   "query": "(all)",
-  "series_returned": 18354,
+  "series_returned": 18356,
   "http": null
  },
  {
@@ -26,7 +26,7 @@
  },
  {
   "query": "?category=Climate%20and%20Weather",
-  "series_returned": 704,
+  "series_returned": 706,
   "http": null
  }
 ]
