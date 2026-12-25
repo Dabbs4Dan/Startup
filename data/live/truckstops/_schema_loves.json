@@ -74,7 +74,7 @@
   {
    "productName": "OXY UNL REG 10%",
    "fuelType": "Unleaded",
-   "cashPrice": 2.799,
+   "cashPrice": 2.649,
    "displayName": "UNLEADED",
    "displayOrder": "1",
    "group": 0,
@@ -83,7 +83,7 @@
   {
    "productName": "UNL-PLUS B 50/50",
    "fuelType": "Midgrade",
-   "cashPrice": 3.799,
+   "cashPrice": 3.649,
    "displayName": "MIDGRADE",
    "displayOrder": "2",
    "group": 0,
@@ -92,7 +92,7 @@
   {
    "productName": "UNL-SUPER",
    "fuelType": "Premium",
-   "cashPrice": 4.049,
+   "cashPrice": 3.899,
    "displayName": "PREMIUM",
    "displayOrder": "3",
    "group": 0,
