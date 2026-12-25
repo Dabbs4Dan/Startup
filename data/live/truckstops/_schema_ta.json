@@ -10,8 +10,19 @@
    null,
    null,
    null,
+   "DEF",
+   4.899,
+   null
+  ],
+  [
+   "ta",
+   "/location/ok/ta-express-tonkawa/",
+   "OK",
+   null,
+   null,
+   null,
    "Unleaded",
-   2.539,
+   2.599,
    null
   ],
   [
@@ -23,17 +34,6 @@
    null,
    "Auto Diesel",
    4.359,
-   null
-  ],
-  [
-   "ta",
-   "/location/ok/ta-express-tonkawa/",
-   "OK",
-   null,
-   null,
-   null,
-   "DEF",
-   4.899,
    null
   ],
   [
