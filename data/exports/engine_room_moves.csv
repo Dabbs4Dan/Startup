@@ -190,3 +190,6 @@ event,time_utc,hour_et,mu_from,mu_to,move_c,status
 2026-12-03,2026-12-03T04:00Z,23,5.5027,5.5606,5.79,UNEXPLAINED (no intraday inputs stored for this hour yet)
 2026-12-15,2026-12-14T15:00Z,10,5.2166,5.22,0.34,UNEXPLAINED (no intraday inputs stored for this hour yet)
 2026-12-25,2026-12-24T17:00Z,12,4.9697,4.9651,-0.46,UNEXPLAINED (no intraday inputs stored for this hour yet)
+2026-12-26,2026-12-25T15:00Z,10,4.9631,4.9551,-0.8,UNEXPLAINED (no intraday inputs stored for this hour yet)
+2026-12-26,2026-12-25T16:00Z,11,4.9551,4.948,-0.71,UNEXPLAINED (no intraday inputs stored for this hour yet)
+2026-12-26,2026-12-25T17:00Z,12,4.948,4.9517,0.37,UNEXPLAINED (no intraday inputs stored for this hour yet)
