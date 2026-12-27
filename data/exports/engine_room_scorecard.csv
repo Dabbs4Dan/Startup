@@ -1,9 +1,9 @@
 algo,layer,name,window,n,median_abs_miss_c,share_within_tol,verdict,pass_rule,note
-L0.1,L0,Ladder rebuild (normal curve),all hourly snapshots,1515,1.9296,0.514,❌ not yet,median line miss <= 2.0c over all snapshots,"median line miss per snapshot, cents"
-L0.2,L0,Ladder moves log,all hours,196,,0.0,🔎 info,info only: share of moves explained by inputs (target 80%+),196 moves >= 0.3c; 0 explained yet (needs intraday HO / rack / truckstop inputs)
-L2.0,L2,State plain average (baseline),all points,56,3.08,0.036,❌ not yet,baseline only,incl. week / month / year-ago columns (dates approximate)
-L2.0,L2,State plain average (baseline),"exact, 48-50 states",1,5.27,0.0,❌ not yet,baseline only,"a few states missing, weights re-scaled"
-L2.0,L2,State plain average (baseline),exact-date points,35,3.43,0.057,❌ not yet,baseline only,all 51 states known for that exact date
-L2.1,L2,"State blend, EIA volume-weighted",all points,56,0.57,0.125,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points",incl. week / month / year-ago columns (dates approximate)
-L2.1,L2,"State blend, EIA volume-weighted","exact, 48-50 states",1,1.46,0.0,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points","a few states missing, weights re-scaled"
-L2.1,L2,"State blend, EIA volume-weighted",exact-date points,35,0.71,0.171,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points",all 51 states known for that exact date
+L0.1,L0,Ladder rebuild (normal curve),all hourly snapshots,1521,1.927,0.514,❌ not yet,median line miss <= 2.0c over all snapshots,"median line miss per snapshot, cents"
+L0.2,L0,Ladder moves log,all hours,198,,0.0,🔎 info,info only: share of moves explained by inputs (target 80%+),198 moves >= 0.3c; 0 explained yet (needs intraday HO / rack / truckstop inputs)
+L2.0,L2,State plain average (baseline),all points,57,3.17,0.035,❌ not yet,baseline only,incl. week / month / year-ago columns (dates approximate)
+L2.0,L2,State plain average (baseline),"exact, 48-50 states",1,5.03,0.0,❌ not yet,baseline only,"a few states missing, weights re-scaled"
+L2.0,L2,State plain average (baseline),exact-date points,36,3.43,0.056,❌ not yet,baseline only,all 51 states known for that exact date
+L2.1,L2,"State blend, EIA volume-weighted",all points,57,0.58,0.123,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points",incl. week / month / year-ago columns (dates approximate)
+L2.1,L2,"State blend, EIA volume-weighted","exact, 48-50 states",1,1.29,0.0,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points","a few states missing, weights re-scaled"
+L2.1,L2,"State blend, EIA volume-weighted",exact-date points,36,0.74,0.167,❌ not yet,"|miss| <= 0.10c on exact-date points (current + yesterday), >= 90% of points",all 51 states known for that exact date
