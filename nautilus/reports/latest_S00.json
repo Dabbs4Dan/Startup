@@ -1,25 +1,19 @@
 {
-  "run_utc": "2026-12-27T18:13:14Z",
+  "run_utc": "2026-12-27T23:49:02Z",
   "engine_version": "2.0.0rc9",
   "pinned": "2.0.0rc9",
   "version_ok": true,
   "strategy": "S00",
-  "seconds": 1.2,
+  "seconds": 1.1,
   "loaded": {
     "events": 4,
     "instruments": 84,
-    "trades": 2406,
-    "candle_quotes": 2287,
-    "live_quotes": 16328,
+    "trades": 2306,
+    "candle_quotes": 2073,
+    "live_quotes": 14984,
     "fee_mode": "kalshi_quadratic"
   },
   "replayed": {
-    "KXDIESELD-26DEC24": {
-      "quotes": 4701,
-      "trades": 538,
-      "first": "2026-12-23T13:00Z",
-      "last": "2026-12-24T04:58Z"
-    },
     "KXDIESELD-26DEC25": {
       "quotes": 4695,
       "trades": 694,
@@ -37,13 +31,19 @@
       "trades": 501,
       "first": "2026-12-26T13:01Z",
       "last": "2026-12-27T04:55Z"
+    },
+    "KXDIESELD-26DEC28": {
+      "quotes": 3143,
+      "trades": 438,
+      "first": "2026-12-27T13:00Z",
+      "last": "2026-12-27T23:48Z"
     }
   },
   "check": {
-    "quotes_in": 18615,
-    "quotes_replayed": 18615,
-    "trades_in": 2406,
-    "trades_replayed": 2406,
+    "quotes_in": 17057,
+    "quotes_replayed": 17057,
+    "trades_in": 2306,
+    "trades_replayed": 2306,
     "pass": true
   },
   "orders": 0
