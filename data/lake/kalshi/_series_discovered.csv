@@ -288,6 +288,7 @@ KXWEEKHTLAS,Weekly high temperature Las Vegas,Climate and Weather,weekly,quadrat
 KXWHENPYTHWTI,When will WTI oil rise above a price?,Commodities,one_off,quadratic
 KXWHENWTI,When will WTI hit price,Commodities,one_off,quadratic
 KXWHENWTIHIT,When will WTI oil hit a price?,Commodities,one_off,quadratic
+KXWINDSPEEDLV,Windspeed in Las Vegas,Climate and Weather,weekly,quadratic
 KXWTI,WTI oil on day,Commodities,daily,quadratic
 KXWTI15M,WTI 15-minute,Commodities,fifteen_min,quadratic
 KXWTIDIRY,WTIDIRY,Commodities,annual,quadratic
