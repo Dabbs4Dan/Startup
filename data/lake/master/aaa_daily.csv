@@ -1351,6 +1351,7 @@ date,fuel,value,source
 2026-12-25,diesel,4.9726,kalshi_settlement
 2026-12-26,diesel,4.9497,kalshi_settlement
 2026-12-27,diesel,4.9121,kalshi_settlement
+2026-12-28,diesel,4.9074,kalshi_settlement
 2023-01-06,gas,3.29,wayback_week_ago
 2023-01-07,gas,3.285,wayback_week_ago
 2023-01-08,gas,3.281,wayback_week_ago
@@ -1534,7 +1535,7 @@ date,fuel,value,source
 2023-07-05,gas,3.522,wayback_week_ago
 2023-07-06,gas,3.529,wayback_week_ago
 2023-07-07,gas,3.537,wayback_current
-2023-07-08,gas,3.538,wayback_yesterday
+2023-07-08,gas,3.538,wayback_week_ago
 2023-07-09,gas,3.538,wayback_current
 2023-07-10,gas,3.543,wayback_week_ago
 2023-07-11,gas,3.541,wayback_current
@@ -2755,3 +2756,4 @@ date,fuel,value,source
 2026-12-25,gas,3.3492,kalshi_settlement
 2026-12-26,gas,3.3508,kalshi_settlement
 2026-12-27,gas,3.3413,kalshi_settlement
+2026-12-28,gas,3.3348,kalshi_settlement

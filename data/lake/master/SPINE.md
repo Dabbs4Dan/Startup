@@ -1,8 +1,8 @@
 # The spine: how every research table connects
 
-Built by `tools/spine.py` on 2026-12-27 18:24 UTC. Re-run after any table is rebuilt. Read this before adding a table.
+Built by `tools/spine.py` on 2026-12-28 16:47 UTC. Re-run after any table is rebuilt. Read this before adding a table.
 
-**Master version: `m20261227-239f4f35`** (built 2026-12-27 18:23 UTC; `data/lake/master/VERSION.json`). Every result names the version it read.
+**Master version: `m20261228-0369b711`** (built 2026-12-28 16:46 UTC; `data/lake/master/VERSION.json`). Every result names the version it read.
 
 **One set of keys:** market → event → time slot (`snapshot_et`) → line (`strike`). Days join to inputs by `asof_date`.
 
@@ -16,8 +16,8 @@ Built by `tools/spine.py` on 2026-12-27 18:24 UTC. Re-run after any table is reb
 
 | Table | Layer | Engine | One row is | Rows | Events | From | To | Duplicate keys | Built by | File |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **inputs_daily** | L0 inputs | both | date | 2919 |  | 2019-01-01 | 2026-12-28 | 0 | `tools/backtest_master.py` | `data/lake/master/inputs_daily.csv` |
-| **aaa_daily** | L0 inputs | both | date x fuel | 2756 |  | 2022-11-28 | 2026-12-27 | 0 | `tools/backtest_master.py` | `data/lake/master/aaa_daily.csv` |
+| **inputs_daily** | L0 inputs | both | date | 2920 |  | 2019-01-01 | 2026-12-29 | 0 | `tools/backtest_master.py` | `data/lake/master/inputs_daily.csv` |
+| **aaa_daily** | L0 inputs | both | date x fuel | 2758 |  | 2022-11-28 | 2026-12-28 | 0 | `tools/backtest_master.py` | `data/lake/master/aaa_daily.csv` |
 | **backtest_master** | L1 master | both | event x snapshot x snapshot_et | 12790 | 581 | 2023-09-18 | 2026-11-27 | 0 | `tools/backtest_master.py` | `data/lake/master/backtest_master.csv.gz` |
 | **ladder_snapshots** | L1 master | E2 (and shape layer) | event x snapshot x snapshot_et x floor_strike | 146477 | 581 |  |  | 0 | `tools/backtest_master.py` | `data/lake/master/ladder_snapshots.csv.gz` |
 | **slices** | L2 slices + L3 ratios | E1 | event x snapshot x snapshot_et x line_rank | 23631 | 542 | 2023-09-25 | 2026-11-27 | 0 | `tools/slice_scan.py` | `data/lake/master/slices.csv.gz` |
@@ -31,10 +31,10 @@ Built by `tools/spine.py` on 2026-12-27 18:24 UTC. Re-run after any table is reb
 | **combine_test** | L3 scan (history vs crowd) | E1 | fuel x date | 267 |  | 2026-04-15 | 2026-11-27 | 0 | `tools/combine_test.py` | `research/engine_room/combine_test.csv` |
 | **state_weekend_check** | side table (state gas ladders, not in the master) | E1 | state x date x slot | 5122 |  | 2026-08-25 | 2026-11-14 | 0 | `tools/state_check.py` | `research/engine_room/state_weekend_check.csv` |
 | **morning_check** | L2 path (crowd by hour, raw national files, vault cutoff in the tool) | E2 | fuel x date x slot | 5685 |  | 2023-09-19 | 2026-11-27 | 0 | `tools/morning_check.py` | `research/engine_room/morning_check.csv` |
-| **slice_scan** | L3 scan | E1 | market x fav_side x bet x slice | 1334 |  |  |  | 0 | `tools/slice_scan.py` | `research/engine_room/slice_scan.csv` |
+| **slice_scan** | L3 scan | E1 | market x fav_side x bet x slice | 1336 |  |  |  | 0 | `tools/slice_scan.py` | `research/engine_room/slice_scan.csv` |
 | **mm_model_scorecard** | L4 market-maker copy | both | fuel x slice | 6 |  |  |  | 0 | `tools/mm_model.py` | `research/engine_room/mm_model_scorecard.csv` |
 | **mm_anchor_scorecard** | L4 market-maker copy | both | fuel x slice | 6 |  |  |  | 0 | `tools/mm_anchor.py` | `research/engine_room/mm_anchor_scorecard.csv` |
-| **l3_truckstop_scorecard** | live test | E1 | see file | 33 |  |  |  |  | `tools/truckstop_test.py` | `research/engine_room/l3_truckstop_scorecard.csv` |
+| **l3_truckstop_scorecard** | live test | E1 | see file | 34 |  |  |  |  | `tools/truckstop_test.py` | `research/engine_room/l3_truckstop_scorecard.csv` |
 
 ## Planned (not built)
 
