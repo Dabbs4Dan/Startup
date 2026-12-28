@@ -1,20 +1,20 @@
 {
  "series": "KXAAAGASDMT",
- "pulled_utc": "2026-12-27 18:19",
+ "pulled_utc": "2026-12-28 16:42",
  "found": true,
  "title": "Montana gas price",
  "frequency": "daily",
  "fee_type": "quadratic",
  "fee_multiplier": 1,
  "cutoff": {
-  "market_positions_last_updated_ts": "2026-11-17T00:00:00Z",
-  "market_settled_ts": "2026-11-17T00:00:00Z",
-  "orders_updated_ts": "2026-12-13T00:00:00Z",
-  "trades_created_ts": "2026-11-17T00:00:00Z"
+  "market_positions_last_updated_ts": "2026-11-20T00:00:00Z",
+  "market_settled_ts": "2026-11-20T00:00:00Z",
+  "orders_updated_ts": "2026-12-14T00:00:00Z",
+  "trades_created_ts": "2026-11-20T00:00:00Z"
  },
  "first_page_live": {
   "cursor": "",
-  "markets": "list[119]"
+  "markets": "list[85]"
  },
  "first_page_historical": {
   "cursor": "",
@@ -70,7 +70,7 @@
   "yes_sub_title": "Above 3.8300",
   "_tier": "historical"
  },
- "markets_live": 119,
+ "markets_live": 85,
  "markets_historical": 656,
  "markets_total": 656,
  "events": 38,
