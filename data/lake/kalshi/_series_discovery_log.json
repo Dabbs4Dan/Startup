@@ -1,12 +1,12 @@
 [
  {
   "query": "(all)",
-  "series_returned": 18378,
+  "series_returned": 18394,
   "http": null
  },
  {
   "query": "?category=Economics",
-  "series_returned": 1077,
+  "series_returned": 1089,
   "http": null
  },
  {
@@ -16,7 +16,7 @@
  },
  {
   "query": "?category=Financials",
-  "series_returned": 1988,
+  "series_returned": 1990,
   "http": null
  },
  {
