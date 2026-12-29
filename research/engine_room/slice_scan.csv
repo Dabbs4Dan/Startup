@@ -204,10 +204,10 @@ ratio,diesel daily,yes,r_range_vs_jumpiness = high third (cuts 0.36 / 0.69),unde
 base,gas weekly,no,time_of_day = morning,underdog,1064,50,-0.5728,-3.96,7.379550183506112e-05,0.84,51,-0.4233,-2.33,-2.43,True,False,659
 ratio,gas weekly,no,r_spread = high third (cuts 0.04 / 0.06),underdog,448,45,-0.6118,-3.95,7.764167315027493e-05,0.867,44,-0.6746,-6.07,-3.86,True,False,659
 label,gas weekly,no,holiday_within_3d = 0,underdog,2375,47,-0.5921,-3.94,8.103119301994255e-05,0.851,47,-0.5571,-3.87,-3.17,True,False,659
-label,gas monthly,no,vol_regime = calm,underdog,1607,14,-0.5415,-3.92,8.860498596097166e-05,0.837,4,-0.4808,-0.93,-2.47,False,False,659
 label,diesel weekly,yes,weekday = Fri,favorite,107,9,0.0956,3.91,9.400141875359758e-05,1.0,6,0.1618,1.49,5.11,False,False,659
+label,gas monthly,no,vol_regime = calm,underdog,1617,14,-0.5391,-3.88,0.00010251907643121783,0.836,4,-0.4808,-0.93,-2.45,False,False,659
 base,diesel daily,yes,time_of_day = afternoon,underdog,262,57,-0.6176,-3.87,0.00010841337611822155,0.913,39,-0.2784,-0.64,-4.28,True,False,659
-label,gas weekly,no,vol_regime = calm,underdog,496,35,-0.62,-3.81,0.0001384532992814158,0.857,5,-1.0,,-3.13,True,False,659
+label,gas weekly,no,vol_regime = calm,underdog,501,35,-0.62,-3.81,0.0001384532992814158,0.857,5,-1.0,,-3.13,True,False,659
 ratio,diesel daily,yes,r_fut_shock = low third (cuts -0.83 / 0.95),underdog,297,20,-0.6045,-3.81,0.00013935847567703163,0.905,15,-0.9359,-14.61,-13.61,True,False,659
 base,diesel daily,yes,time_of_day = afternoon & price_band = 60-70,underdog,28,18,-0.7239,-3.8,0.00014387256236458867,0.889,8,-0.4144,-1.08,-6.41,False,False,659
 label,gas weekly,yes,vol_regime = normal,underdog,566,24,-0.6487,-3.78,0.00015478029092030887,0.859,20,-0.1265,-0.48,-1.51,True,False,659
@@ -317,13 +317,12 @@ base,gas monthly,yes,days_left = 2-3,underdog,205,12,-0.647,-2.72,0.006550727118
 ratio,diesel weekly,yes,r_spread = high third (cuts 0.02 / 0.05),underdog,176,9,-0.608,-2.71,0.006764653740112925,0.894,2,-0.3283,-15.57,-6.52,False,False,659
 ratio,gas monthly,yes,r_range_vs_jumpiness = high third (cuts 9.58 / 14.58),underdog,1705,12,-0.631,-2.71,0.0068282320247776696,0.883,13,-0.236,-0.77,-1.4,False,False,659
 base,gas monthly,no,time_of_day = night & price_band = 80-90,underdog,246,15,-0.6023,-2.68,0.007273235118827159,0.917,14,-0.3356,-1.38,-1.71,False,False,659
-label,gas weekly,no,vol_regime = normal,underdog,735,23,-0.5639,-2.68,0.007314337338407029,0.826,20,-0.036,-0.08,-0.74,True,False,659
 base,diesel daily,yes,price_band = 80-90,underdog,169,44,-0.559,-2.68,0.0073332559010632625,0.915,33,-0.3969,-1.45,-5.22,True,False,659
 ratio,gas monthly,no,r_fut_minus_pump = low third (cuts -2.21 / 3.37),favorite,1955,17,0.111,2.68,0.0073836926027111005,0.951,14,0.0344,0.43,1.06,False,False,659
-label,gas monthly,no,vol_regime = normal,underdog,1829,13,-0.5498,-2.67,0.0075028206156444455,0.841,11,-0.2342,-0.59,-1.15,False,False,659
 base,gas daily,no,time_of_day = morning & price_band = 80-90,favorite,138,59,0.0891,2.67,0.007506512482642558,0.949,51,-0.0049,-0.09,1.75,True,False,659
 label,diesel weekly,yes,weekday = Sun,favorite,48,9,0.0971,2.67,0.007581106713361541,1.0,2,0.0281,2.63,5.5,False,False,659
 ratio,gas weekly,no,r_trend_score = high third (cuts -2.07 / -0.93),underdog,1498,27,-0.5288,-2.66,0.007728465434855281,0.815,38,-0.5516,-3.78,-2.66,True,False,659
+label,gas monthly,no,vol_regime = normal,underdog,1819,13,-0.5483,-2.66,0.007858715866076116,0.841,11,-0.2342,-0.59,-1.15,False,False,659
 ratio,gas monthly,no,r_line_distance = high third (cuts 0.54 / 1.17),favorite,1811,15,0.0234,2.66,0.007927712500133577,0.988,14,0.007,0.22,0.64,False,False,659
 base,diesel weekly,yes,all,favorite,732,9,0.0891,2.65,0.008071609982827965,0.941,6,-0.2057,-3.49,-1.1,False,False,659
 base,gas monthly,yes,time_of_day = night,underdog,978,15,-0.5384,-2.64,0.008307426876998036,0.857,14,0.0914,0.39,-0.9,False,False,659
@@ -348,6 +347,7 @@ base,gas monthly,yes,time_of_day = night & price_band = 90+,underdog,339,15,-0.6
 ratio,gas weekly,no,r_fut_minus_pump = high third (cuts -3.18 / 2.98),underdog,1210,32,-0.4917,-2.5,0.012483590396368038,0.812,42,-0.3984,-1.83,-1.67,True,False,659
 base,gas monthly,no,line_rank = 2,underdog,1871,14,-0.4662,-2.49,0.01281055047000157,0.824,14,-0.3688,-1.44,-1.72,False,False,659
 base,gas daily,yes,time_of_day = afternoon & price_band = 50-60,favorite,50,27,-0.3938,-2.49,0.012844478083040123,0.352,19,0.0119,0.06,-2.19,True,False,659
+label,gas weekly,no,vol_regime = normal,underdog,730,22,-0.5441,-2.48,0.012995778970712468,0.818,20,-0.036,-0.08,-0.69,True,False,659
 ratio,gas daily,yes,r_line_distance = low third (cuts 0.56 / 1.13),favorite,549,121,-0.1398,-2.47,0.01352326263317516,0.612,74,-0.1876,-2.28,-4.12,True,False,659
 ratio,gas daily,yes,r_streak = high third (cuts -4.00 / 1.00),favorite,606,44,-0.1419,-2.46,0.013728225654726867,0.761,25,-0.1305,-1.84,-4.1,True,False,659
 ratio,gas daily,no,r_range_vs_jumpiness = middle third (cuts 0.33 / 0.51),underdog,664,100,-0.444,-2.46,0.013817306487694747,0.883,66,-0.6763,-6.3,-5.83,True,False,659
@@ -731,7 +731,7 @@ base,diesel daily,yes,time_of_day = afternoon & price_band = 90+,favorite,133,42
 base,gas weekly,yes,time_of_day = afternoon & price_band = 80-90,favorite,193,15,0.0801,1.03,0.30135871702632455,0.933,39,-0.0453,-0.8,-0.15,False,False,659
 base,gas monthly,no,days_left = 8+,favorite,4624,17,-0.1036,-1.03,0.30202928171793575,0.745,14,0.0131,0.14,-0.44,False,False,659
 ratio,gas daily,no,r_gap = middle third (cuts -6.62 / 13.37),underdog,945,48,-0.2738,-1.03,0.30240475112564047,0.869,56,-0.4313,-2.64,-1.35,False,False,659
-label,gas monthly,yes,vol_regime = normal,underdog,1528,12,-0.3774,-1.03,0.3036171952220337,0.873,11,0.1875,0.41,-0.23,False,False,659
+label,gas monthly,yes,vol_regime = normal,underdog,1523,12,-0.3774,-1.03,0.3036171952220337,0.873,11,0.1875,0.41,-0.23,False,False,659
 base,gas weekly,no,time_of_day = afternoon & price_band = 60-70,favorite,124,18,0.1542,1.03,0.3037713810734983,0.778,37,0.1278,1.36,0.98,False,False,659
 ratio,diesel daily,no,r_fut_minus_pump = high third (cuts -17.80 / 5.56),favorite,224,22,-0.1045,-1.02,0.30704462411160316,0.77,12,0.1557,4.49,-0.35,False,False,659
 ratio,diesel daily,no,r_trend_score = middle third (cuts -1.19 / 1.12),favorite,216,16,-0.1023,-1.02,0.30710448934198364,0.798,11,-0.1105,-0.77,-2.78,False,False,659
@@ -1054,6 +1054,7 @@ ratio,diesel daily,no,r_disagree = low third (cuts 0.08 / 0.48),underdog,234,34,
 base,diesel daily,yes,price_band = 50-60,favorite,40,16,-0.0948,-0.44,0.6565734710431674,0.531,13,0.2174,0.93,0.52,False,False,659
 ratio,diesel daily,yes,r_fut_minus_pump = high third (cuts -16.02 / 9.78),favorite,201,19,0.0176,0.44,0.656663405355582,0.915,8,0.0004,0.01,0.71,False,False,659
 ratio,gas weekly,no,r_fut_shock = low third (cuts -0.88 / 0.02),favorite,700,31,0.0289,0.44,0.657022545697437,0.903,26,0.04,0.71,0.44,False,False,659
+label,gas weekly,no,vol_regime = normal,favorite,730,22,-0.0448,-0.44,0.6615764285148544,0.818,20,-0.0244,-0.27,-0.29,False,False,659
 base,gas daily,yes,time_of_day = morning & price_band = 50-60,favorite,45,22,-0.0803,-0.44,0.6617193003118613,0.545,22,-0.286,-1.52,-1.79,False,False,659
 ratio,gas weekly,yes,r_fut_minus_pump = high third (cuts -2.49 / 2.98),favorite,1042,21,-0.0488,-0.44,0.6622661930699054,0.792,42,-0.1308,-2.06,-1.05,False,False,659
 base,gas monthly,no,price_band = 80-90,favorite,1139,17,0.0302,0.44,0.6635597023907627,0.898,14,-0.0262,-0.39,0.06,False,False,659
@@ -1083,8 +1084,8 @@ base,gas weekly,no,price_band = 50-60,favorite,199,13,-0.0948,-0.39,0.6952067501
 ratio,gas monthly,yes,r_range_vs_jumpiness = middle third (cuts 9.58 / 14.58),favorite,1300,14,-0.039,-0.39,0.6984389021015767,0.79,13,-0.2557,-1.76,-1.05,False,False,659
 base,diesel daily,yes,time_of_day = night & price_band = 60-70,underdog,24,19,-0.107,-0.39,0.6992412609544338,0.632,3,-0.1138,-0.13,-0.8,False,False,659
 base,gas weekly,yes,days_left = 4-7,underdog,1384,39,-0.0807,-0.39,0.7000102099481045,0.657,47,0.2826,1.32,0.44,False,False,659
-label,gas monthly,no,vol_regime = normal,favorite,1829,13,-0.0385,-0.39,0.7000572329868491,0.841,11,-0.0975,-0.66,-0.46,False,False,659
 base,diesel weekly,no,time_of_day = night,favorite,135,8,-0.029,-0.38,0.7014096592261687,0.828,6,0.1737,2.03,1.76,False,False,659
+label,gas monthly,no,vol_regime = normal,favorite,1819,13,-0.038,-0.38,0.7035253266636878,0.841,11,-0.0975,-0.66,-0.46,False,False,659
 ratio,diesel daily,no,r_streak = low third (cuts -5.00 / 1.00),underdog,371,16,0.26,0.38,0.7046053574159372,0.797,26,-0.9592,-35.51,-3.32,False,False,659
 label,diesel daily,no,weekday = Wed,favorite,124,14,0.0408,0.38,0.7064135114269128,0.855,8,0.198,6.51,2.49,False,False,659
 base,gas daily,yes,time_of_day = morning & price_band = 50-60,underdog,45,22,-0.0826,-0.38,0.7070346668912268,0.545,22,0.2474,1.09,0.66,False,False,659
@@ -1106,15 +1107,15 @@ ratio,gas monthly,no,r_range_vs_jumpiness = middle third (cuts 9.31 / 14.02),fav
 ratio,diesel daily,yes,r_fut_minus_pump = middle third (cuts -16.02 / 9.78),favorite,361,25,0.0149,0.35,0.7259585250144216,0.912,26,-0.0055,-0.1,0.23,False,False,659
 ratio,gas monthly,yes,r_conviction = low third (cuts 0.20 / 0.45),favorite,1106,14,0.0235,0.34,0.732065015851481,0.877,13,-0.009,-0.08,0.08,False,False,659
 base,diesel daily,no,line_rank = 3,underdog,211,43,-0.1349,-0.34,0.7325038764472691,0.837,35,-0.4953,-1.51,-2.03,False,False,659
+label,gas weekly,no,vol_regime = calm,favorite,501,35,-0.0238,-0.34,0.7337906672867778,0.857,5,0.1315,3.0,-0.05,False,False,659
+label,gas monthly,no,vol_regime = calm,favorite,1617,14,-0.0229,-0.34,0.7361856880735642,0.836,4,0.0506,0.22,-0.06,False,False,659
 ratio,diesel daily,yes,r_trend_score = high third (cuts -0.04 / 2.38),favorite,156,23,-0.0107,-0.34,0.7363468213574489,0.93,0,,,-1.06,False,False,659
-label,gas weekly,no,vol_regime = calm,favorite,496,35,-0.0235,-0.33,0.7378316892588919,0.857,5,0.1315,3.0,-0.04,False,False,659
 ratio,gas daily,yes,r_disagree = middle third (cuts -0.42 / 0.60),underdog,548,91,0.0634,0.33,0.7394266190105019,0.716,52,0.2264,0.65,0.87,False,False,659
 base,diesel daily,no,time_of_day = morning & price_band = 60-70,favorite,24,10,0.0775,0.33,0.7422674923051735,0.7,11,0.4876,25.59,5.2,False,False,659
 base,diesel daily,no,time_of_day = afternoon & price_band = 60-70,favorite,26,11,-0.0725,-0.33,0.7439740666516341,0.636,13,0.3869,3.32,2.83,False,False,659
 label,diesel daily,no,trend_10d = falling,favorite,366,14,-0.0283,-0.32,0.7458387169413687,0.86,28,0.157,6.37,4.94,False,False,659
 base,gas monthly,yes,time_of_day = afternoon,favorite,1964,16,0.0192,0.32,0.7458542921300029,0.882,14,-0.1494,-1.85,-0.73,False,False,659
 base,gas weekly,no,time_of_day = morning & price_band = 50-60,underdog,63,9,0.1142,0.32,0.7467986699330809,0.444,31,-0.3398,-2.0,-1.0,False,False,659
-label,gas monthly,no,vol_regime = calm,favorite,1607,14,-0.0218,-0.32,0.7471621631989254,0.837,4,0.0506,0.22,-0.06,False,False,659
 ratio,gas monthly,yes,r_range_engine_vs_crowd = low third (cuts 0.89 / 1.22),favorite,2242,15,-0.0189,-0.32,0.748125894286712,0.875,14,-0.0808,-0.87,-0.59,False,False,659
 ratio,gas weekly,no,r_gap = low third (cuts -1.67 / 6.72),favorite,1068,27,-0.0297,-0.31,0.7544289904009895,0.815,36,0.0098,0.16,-0.08,False,False,659
 base,gas weekly,yes,all,underdog,2235,42,0.093,0.31,0.7554740974583085,0.658,47,0.1033,0.63,0.34,False,False,659
@@ -1124,7 +1125,6 @@ base,gas monthly,no,time_of_day = afternoon & price_band = 80-90,favorite,452,16
 label,gas monthly,yes,holiday_within_3d = 0,underdog,4039,17,-0.1545,-0.3,0.7621409628117899,0.825,14,0.235,0.99,0.04,False,False,659
 base,gas monthly,no,time_of_day = night,favorite,1120,17,0.0172,0.3,0.7623735002133929,0.871,14,0.0278,0.38,0.29,False,False,659
 ratio,gas daily,yes,r_conviction = high third (cuts 1.02 / 2.38),underdog,694,70,0.0799,0.3,0.764386613549578,0.77,69,-0.1665,-0.72,-0.3,False,False,659
-label,gas weekly,no,vol_regime = normal,favorite,735,23,-0.0294,-0.3,0.7662929623680963,0.826,20,-0.0244,-0.27,-0.23,False,False,659
 ratio,gas daily,no,r_streak = low third (cuts -5.00 / -1.00),favorite,762,50,0.011,0.29,0.768249277677661,0.862,38,-0.0617,-0.94,-0.32,False,False,659
 ratio,gas weekly,yes,r_gap = low third (cuts -4.74 / 2.10),favorite,864,22,-0.0318,-0.29,0.7683106171177922,0.818,28,-0.1791,-2.18,-1.01,False,False,659
 label,diesel daily,no,holiday_within_3d = 0,favorite,608,47,-0.014,-0.29,0.7699787431976097,0.853,29,0.0534,0.85,0.56,False,False,659
@@ -1210,10 +1210,10 @@ base,gas monthly,yes,time_of_day = afternoon & price_band = 60-70,favorite,283,1
 ratio,gas weekly,no,r_trend_score = high third (cuts -2.07 / -0.93),favorite,1498,27,-0.0149,-0.16,0.8756458443812183,0.815,38,0.0343,0.69,0.16,False,False,659
 base,diesel weekly,no,line_rank = 2,underdog,202,9,0.0873,0.16,0.8767294857418786,0.663,6,-0.7332,-3.96,-1.27,False,False,659
 base,gas daily,no,time_of_day = open & price_band = 50-60,underdog,20,8,-0.0548,-0.15,0.8783433009743324,0.5,11,0.1101,0.34,0.23,False,False,659
+label,gas monthly,yes,vol_regime = normal,favorite,1523,12,-0.0121,-0.15,0.8790342588447835,0.873,11,-0.1579,-1.0,-0.59,False,False,659
 base,gas daily,no,time_of_day = afternoon & price_band = 50-60,favorite,62,34,0.0227,0.15,0.8792675331645545,0.588,22,-0.1344,-0.71,-0.43,False,False,659
-label,gas monthly,yes,vol_regime = normal,favorite,1528,12,-0.012,-0.15,0.8794642384458342,0.873,11,-0.1579,-1.0,-0.59,False,False,659
 ratio,diesel weekly,no,r_range_vs_jumpiness = high third (cuts 1.59 / 3.14),underdog,257,8,-0.0555,-0.15,0.8800081140731133,0.581,6,-0.7523,-4.57,-3.02,False,False,659
-label,gas monthly,yes,vol_regime = calm,underdog,1170,14,-0.0928,-0.15,0.8805919675467639,0.828,4,-0.6073,-3.91,-0.33,False,False,659
+label,gas monthly,yes,vol_regime = calm,underdog,1175,14,-0.0931,-0.15,0.8802663155806449,0.829,4,-0.6073,-3.91,-0.33,False,False,659
 base,diesel daily,no,time_of_day = open & price_band = 90+,underdog,38,8,0.1759,0.15,0.8810802081835187,0.875,21,-1.0,,-3.78,False,False,659
 ratio,gas monthly,yes,r_conviction = high third (cuts 0.20 / 0.45),favorite,2453,15,-0.0141,-0.15,0.8816186637056718,0.837,14,-0.2173,-3.16,-1.18,False,False,659
 ratio,diesel daily,yes,r_conviction = low third (cuts 0.73 / 2.18),favorite,198,28,0.007,0.15,0.8839716701482421,0.905,10,-0.1646,-1.23,-1.51,False,False,659
@@ -1256,7 +1256,7 @@ ratio,gas monthly,yes,r_spread = low third (cuts 0.02 / 0.06),favorite,2063,11,0
 base,gas daily,yes,time_of_day = night & price_band = 80-90,underdog,132,63,-0.0269,-0.1,0.9193095074793376,0.817,34,0.135,0.37,0.17,False,False,659
 ratio,gas monthly,no,r_disagree = middle third (cuts -0.08 / 0.31),favorite,1791,15,-0.008,-0.1,0.9197645831142203,0.824,14,-0.0227,-0.23,-0.16,False,False,659
 ratio,diesel daily,no,r_spread = low third (cuts 0.03 / 0.04),favorite,497,42,-0.0055,-0.1,0.9198315155610581,0.87,43,0.056,1.16,1.26,False,False,659
-label,gas monthly,yes,vol_regime = calm,favorite,1170,14,-0.0099,-0.1,0.9223143967556866,0.828,4,0.1453,0.71,0.21,False,False,659
+label,gas monthly,yes,vol_regime = calm,favorite,1175,14,-0.0099,-0.1,0.9224450792154102,0.829,4,0.1453,0.71,0.21,False,False,659
 base,diesel daily,yes,time_of_day = morning & price_band = 70-80,underdog,24,9,0.0511,0.1,0.9226714433600698,0.667,12,-0.4513,-1.18,-1.36,False,False,659
 label,diesel daily,yes,trend_10d = falling,favorite,295,13,0.0073,0.1,0.9233380568154188,0.863,28,0.087,2.52,3.37,False,False,659
 base,gas weekly,no,time_of_day = afternoon & price_band = 70-80,favorite,185,22,0.0115,0.1,0.9234164114985008,0.773,44,0.1764,3.53,1.49,False,False,659
