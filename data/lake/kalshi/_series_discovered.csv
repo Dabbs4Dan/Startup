@@ -253,6 +253,7 @@ KXOPECCUTS,Oil production cuts,Economics,custom,quadratic
 KXPAGAS,Pennsylvania natural gas production,Economics,annual,quadratic
 KXPGASOLHEIM,Solheim Cup,Sports,annual,quadratic_with_maker_fees
 KXPGASTROKEMARGIN,PGA Stroke Margin,Sports,custom,quadratic
+KXPGSUSM,Pegasus Airlines monthly load factor,Financials,monthly,quadratic
 KXPOILIEVREOUT,Pierre Poilievre out as Conservative Party leader?,Politics,one_off,quadratic
 KXPOILIEVRESEAT,Poilievre lose seat,Elections,custom,quadratic
 KXPRIMEENGCONSUMPTION,Prime energy source,Science and Technology,custom,quadratic
