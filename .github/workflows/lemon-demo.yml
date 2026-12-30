@@ -1,0 +1,37 @@
+name: Lemon demo read
+on:
+  push:
+    branches: [lemon-labz]
+    paths: ['.github/workflows/lemon-demo.yml']
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Signed demo GET only
+        env:
+          ID1: ${{ secrets.KALSHI_DEMO_API_KEY_ID }}
+          PEM1: ${{ secrets.KALSHI_DEMO_PRIVATE_KEY }}
+          ID2: ${{ secrets.KALSHI_KEY_ID }}
+          PEM2: ${{ secrets.KALSHI_PRIVATE_KEY }}
+        run: |
+          node <<'JS'
+          const c = require('node:crypto'), env = process.env;
+          (async()=>{
+            for(const i of [1,2]){
+              const id=env['ID'+i], pem=env['PEM'+i];
+              if(!id || !pem) continue;
+              const path='/trade-api/v2/portfolio/balance', ts=String(Date.now());
+              const sig=c.sign('sha256',Buffer.from(ts+'GET'+path),{
+                key:pem.replace(/\\n/g,'\n'), padding:c.constants.RSA_PKCS1_PSS_PADDING,saltLength:32
+              }).toString('base64');
+              const r=await fetch('https://external-api-read.demo.kalshi.co'+path,{
+                redirect:'error',headers:{'KALSHI-ACCESS-KEY':id,'KALSHI-ACCESS-TIMESTAMP':ts,'KALSHI-ACCESS-SIGNATURE':sig}
+              });
+              console.log('Demo HTTP',r.status);
+              if(r.ok && Object.hasOwn(await r.json(),'balance')) return;
+            }
+            console.log('No working demo pair');process.exitCode=1;
+          })().catch(()=>{console.log('Signing or transport failed');process.exitCode=1});
+          JS
