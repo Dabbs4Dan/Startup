@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import defaultdict
 from scan import get,census
 
-anchors='KXHIGHNY KXHIGHCHI KXBTC KXBTC15M KXETH15M KXNBAGAME KXNFLGAME KXCPI KXWTI'.split()
+anchors='KXAAAGASD KXAAAGASW KXAAAGASM KXDIESELD KXDIESELW KXDIESELMON KXYTVIEWSW KXYTVIEWSHIGH KXHIGHNY KXHIGHCHI KXBTC KXBTC15M KXETH15M KXNBAGAME KXNFLGAME KXCPI KXWTI'.split()
 
 def utc():
     return dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')
@@ -61,7 +61,7 @@ def run():
     with gzip.open(str(path)+'.tmp','wt') as out:
         for s in selected:
             try:
-                data=get('markets',series_ticker=s,status='open',limit=200)
+                data=get('markets',series_ticker=s,status='open',limit=1000 if s in anchors else 200)
                 points=[point(m) for m in data['markets']]
                 row=summary(s,meta.get(s,{}),points,data.get('cursor'))
             except (KeyError,ValueError,TypeError,RuntimeError,OSError) as exc:
