@@ -39,3 +39,7 @@ if __name__=='__main__':
         for kind in ['events','exclude','only']:grab(kind)
         main()
     combo()
+    bands=Path('bands.csv')
+    if not bands.exists() or bands.stat().st_mtime<report.stat().st_mtime:
+        from bands import run
+        run()
