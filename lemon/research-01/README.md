@@ -1,0 +1,15 @@
+# Research log 01 · December 30 UTC
+
+The fuel review uses the old research-only file at commit 9e8bc059a512c1b34a5aa988c5157c63381745d7. Save data/lake/master/slices.csv.gz from that version as research.gz in an empty folder. Run fuel_audit.py there. It checks the exact input and date boundary. No vault is required. The earlier and later halves are chronological and both are exploratory. Fee rounding plus one cent is a sensitivity assumption. Dollar returns cannot be inferred from average cents per event. The 6 p.m. example is a diagnostic of one fixed entry, not an independent test.
+
+For sports, run pilot.py in an empty directory with ../scan.py available on PYTHONPATH. It reads the public historical markets endpoint and uses cached responses for a restart. Use the two included compressed market lists for the exact archive vintage by decompressing them in the run directory before starting. The candle queries use the prior hourly interval ending at 06:00 America/New_York on the ticker date. A current API may change coverage. The exported CSV includes rejected games and all inputs needed to recompute included-game averages. Prices and outcomes in pilot.csv are in cents except win (0 or 1) and volume (contracts).
+
+The first-listed ticker alphabetically prevents choosing the winning side after the fact. The NO ask is 100 minus the YES bid in cents. A fixed two-cent cost is an assumption, not a historical fee reconstruction. A quoted price does not establish a fill. The date is taken from the event ticker, not a verified tip-off schedule. Check actual starts, settlement exceptions, quote age and executable depth before any prospective simulation. The protocol was set before calculating returns but after the archive schema and some sample outcomes were inspected. No parameter searches.
+
+Uncertainty is a descriptive band of two cluster-robust standard errors, clustering fuel by ISO week and sports by scheduled date. Each cluster contributes the sum of deviations from the full sample mean. Multiply the sum of their squares by G/(G−1), take the square root, then divide by the number of events. Few dates, team correlations, selection and regime changes limit interpretation. No band here confirms a trade.
+
+## Decision
+
+NBA recorded 149/205 wins, 69.60 cents average entry, +3.09 cents before fees and +1.09 cents after assumed costs, with ±5.17 cents of uncertainty. NFL had 43/57, 67.42 cents, +8.02 and +6.02 cents respectively, with ±9.08 cents of uncertainty. Every game in this window met the filters. Both ranges include zero. Run check.py here to verify exported arithmetic.
+
+Advance NBA for data coverage. Keep NFL as a comparison. The next hypothesis is that morning favorites are priced too low and quotes correct later. Freeze the same side and eligibility at 6 a.m. Measure the noon bid minus the morning ask and both fees on a disjoint sample, excluding games already started using independent start times. Record missing exits explicitly. This tests repricing before the game instead of taking final outcome risk. No order placement.

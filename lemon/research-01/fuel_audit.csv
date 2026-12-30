@@ -1,0 +1,37 @@
+market,test,period,n,start,end,avg_cents,weeks,week_2se
+diesel daily,legacy,all,110,2026-08-03,2026-11-27,2.86,17,3.15
+diesel daily,legacy,earlier half,55,2026-08-03,2026-09-30,0.75,9,3.76
+diesel daily,legacy,later half,55,2026-10-01,2026-11-27,4.96,9,4.77
+diesel daily,extra 1c,all,110,2026-08-03,2026-11-27,1.86,17,3.15
+diesel daily,extra 1c,earlier half,55,2026-08-03,2026-09-30,-0.25,9,3.76
+diesel daily,extra 1c,later half,55,2026-10-01,2026-11-27,3.96,9,4.77
+diesel daily,extra 2c,all,110,2026-08-03,2026-11-27,0.86,17,3.15
+diesel daily,extra 2c,earlier half,55,2026-08-03,2026-09-30,-1.25,9,3.76
+diesel daily,extra 2c,later half,55,2026-10-01,2026-11-27,2.96,9,4.77
+diesel daily,extra 3c,all,110,2026-08-03,2026-11-27,-0.14,17,3.15
+diesel daily,extra 3c,earlier half,55,2026-08-03,2026-09-30,-2.25,9,3.76
+diesel daily,extra 3c,later half,55,2026-10-01,2026-11-27,1.96,9,4.77
+diesel daily,one contract fee rounded + 1c,all,110,2026-08-03,2026-11-27,1.24,17,3.17
+diesel daily,one contract fee rounded + 1c,earlier half,55,2026-08-03,2026-09-30,-0.9,9,3.79
+diesel daily,one contract fee rounded + 1c,later half,55,2026-10-01,2026-11-27,3.39,9,4.79
+diesel daily,"one contract fee rounded + 1c, 6pm rank 1",all,92,2026-08-03,2026-11-27,3.46,17,7.0
+diesel daily,"one contract fee rounded + 1c, 6pm rank 1",earlier half,46,2026-08-03,2026-10-05,4.41,10,10.09
+diesel daily,"one contract fee rounded + 1c, 6pm rank 1",later half,46,2026-10-06,2026-11-27,2.5,8,10.52
+gas daily,legacy,all,253,2023-09-25,2026-11-27,-0.73,40,1.98
+gas daily,legacy,earlier half,126,2023-09-25,2026-07-23,-0.68,22,3.05
+gas daily,legacy,later half,127,2026-07-24,2026-11-27,-0.78,19,2.6
+gas daily,extra 1c,all,253,2023-09-25,2026-11-27,-1.73,40,1.98
+gas daily,extra 1c,earlier half,126,2023-09-25,2026-07-23,-1.68,22,3.05
+gas daily,extra 1c,later half,127,2026-07-24,2026-11-27,-1.78,19,2.6
+gas daily,extra 2c,all,253,2023-09-25,2026-11-27,-2.73,40,1.98
+gas daily,extra 2c,earlier half,126,2023-09-25,2026-07-23,-2.68,22,3.05
+gas daily,extra 2c,later half,127,2026-07-24,2026-11-27,-2.78,19,2.6
+gas daily,extra 3c,all,253,2023-09-25,2026-11-27,-3.73,40,1.98
+gas daily,extra 3c,earlier half,126,2023-09-25,2026-07-23,-3.68,22,3.05
+gas daily,extra 3c,later half,127,2026-07-24,2026-11-27,-3.78,19,2.6
+gas daily,one contract fee rounded + 1c,all,253,2023-09-25,2026-11-27,-2.28,40,1.98
+gas daily,one contract fee rounded + 1c,earlier half,126,2023-09-25,2026-07-23,-2.24,22,3.06
+gas daily,one contract fee rounded + 1c,later half,127,2026-07-24,2026-11-27,-2.32,19,2.6
+gas daily,"one contract fee rounded + 1c, 6pm rank 1",all,238,2023-09-25,2026-11-27,-0.73,39,3.82
+gas daily,"one contract fee rounded + 1c, 6pm rank 1",earlier half,119,2023-09-25,2026-07-30,-1.16,22,6.59
+gas daily,"one contract fee rounded + 1c, 6pm rank 1",later half,119,2026-07-31,2026-11-27,-0.29,18,4.09
