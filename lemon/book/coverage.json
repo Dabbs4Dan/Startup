@@ -1,0 +1,71 @@
+{
+  "feeds": {
+    "events": {
+      "start": "2026-12-30T02:03:08+00:00",
+      "end": "2026-12-30T02:05:02+00:00",
+      "pages": 90,
+      "records": 17941,
+      "more": false
+    },
+    "exclude": {
+      "start": "2026-12-30T02:02:03+00:00",
+      "end": "2026-12-30T02:06:07+00:00",
+      "pages": 155,
+      "records": 154401,
+      "more": false
+    },
+    "only": {
+      "start": "2026-12-30T02:05:02+00:00",
+      "end": "2026-12-30T02:05:32+00:00",
+      "pages": 10,
+      "records": 10000,
+      "more": true
+    }
+  },
+  "standard_contracts": 154401,
+  "duplicates": 0,
+  "events_listed": 17941,
+  "events_with_contracts": 17945,
+  "matched": 17934,
+  "series_listed": 5557,
+  "gaps": {
+    "no open contracts returned": 7,
+    "missing event metadata": 11
+  },
+  "status": {
+    "quoted_no_volume": 77236,
+    "no_usable_book": 50375,
+    "thin_active": 2831,
+    "wide_active": 8714,
+    "tight_active": 9793,
+    "active_one_sided_or_invalid": 5452
+  },
+  "totals": {
+    "events": 17952,
+    "covered": 17945,
+    "contracts": 154401,
+    "active_events": 6178,
+    "tight_events": 2804,
+    "wide_events": 3439,
+    "two_sided_events": 17169,
+    "multi_events": 16545,
+    "exclusive_multi": 10541,
+    "adjacent_comparisons": 31312,
+    "tight_active": 9793,
+    "thin_active": 2831,
+    "wide_active": 8714,
+    "quoted_no_volume": 77236,
+    "active_one_sided_or_invalid": 5452,
+    "no_usable_book": 50375
+  },
+  "flags": {
+    "exclusive basket review": 191,
+    "strike order review": 1234
+  },
+  "combos_sampled": 10000,
+  "combo_collections": 2,
+  "combo_status": {
+    "no_usable_book": 9999,
+    "quoted_no_volume": 1
+  }
+}

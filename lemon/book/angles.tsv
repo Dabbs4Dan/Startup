@@ -1,0 +1,31 @@
+family	screen	NBA question	Additional evidence required
+Calibration	active	Do morning favorites win more often than the ask plus costs implies?	Outcomes and dated game schedule
+Calibration	active	Are longshots overpriced after using the actual NO ask?	Executable NO quotes and outcomes
+Calibration	active	Does the home team attract a premium after controlling for ability?	Venue and independent team ratings
+Behavior	active	Do nationally televised teams trade at a premium?	Broadcast schedule and strength controls
+Behavior	active	Do recent blowout wins cause overreaction?	Prior scores and opponent adjustment
+Behavior	active	Does a team on a winning streak cost too much?	Prior games and opponent-adjusted expectations
+Repricing	tight	Does the morning favorite appreciate by noon after both fees?	Synchronized intraday quotes and game times
+Repricing	tight	Does early movement continue after a fixed observation window?	Time series and held-out dates
+Repricing	tight	Do abrupt jumps reverse absent public news?	Timestamped news and quotes
+Repricing	tight	Do overnight moves persist when volume returns?	Overnight and morning volume and quotes
+External	active	Does a no-vig sportsbook consensus beat Kalshi prices?	Contemporaneous licensed odds and vig removal
+External	active	Do sportsbook changes lead changes on Kalshi?	Clock-aligned executable prices
+External	active	Does dispersion among sportsbooks predict large Kalshi errors?	Independent feeds and settled games
+Model	active	Does a simple rolling team-strength forecast improve calibration?	Point-in-time ratings and test season
+Model	active	Does short rest add information after accounting for price?	Rest schedule and model residuals
+Model	active	Does travel across time zones have an unpriced effect?	Venues and travel schedule
+Model	active	Does altitude affect visiting teams beyond the market estimate?	Venue and team fixed effects
+News	active	Are injury announcements incorporated slowly?	First public timestamp and fast quotes
+News	active	Do unexpected starters change win probabilities more than prices?	Expected and confirmed lineups
+News	active	Does the first response to a late scratch overshoot?	News timing and subsequent quotes
+Structure	multi	Does one team’s YES cost less than the equivalent opponent NO?	Identical tie rules and simultaneous size
+Structure	multi	Can all exclusive outcomes be bought below payout after costs?	Exhaustive outcomes and synchronized basket
+Structure	active	Does the moneyline contradict a related point spread?	Game joins and verified payoff implications
+Structure	active	Do first-half and full-game prices imply implausible comeback rates?	Linked contracts and historical conditional model
+Structure	active	Do player props imply outcomes inconsistent with team totals?	Prop coverage and joint distributions
+Order flow	two	Does displayed size imbalance precede the next quote change?	Depth updates and trade direction
+Order flow	two	Does sustained aggressive buying move prices beyond normal drift?	Trade timestamps and quote sequence
+Order flow	two	Does disappearing depth predict an imminent spread jump?	Depth history and cancellation events
+Liquidity	wide	Does posting inside the spread pay after adverse selection?	Queue simulation and post-fill price paths
+Liquidity	wide	Do spreads normalize after a temporary liquidity withdrawal?	Quote history and executable exits
