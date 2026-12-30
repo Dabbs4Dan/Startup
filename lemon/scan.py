@@ -28,12 +28,15 @@ def census():
         if cursor in seen: raise ValueError('Repeated cursor')
         seen.add(cursor)
     print(len(series),len(events),page+1,'more pages',bool(cursor),flush=True)
+    if cursor or not events or not series: raise RuntimeError('Incomplete inventory')
     counts=Counter((e.get('category') or series.get(e.get('series_ticker'),{}).get('category') or 'Unknown',e.get('series_ticker','Unknown')) for e in events.values())
     rows=[]
     for (category,ticker),n in counts.most_common():
         s=series.get(ticker,{})
         rows.append(dict(category=category,series=ticker,events=n,title=s.get('title'),frequency=s.get('frequency'),fee=s.get('fee_type'),multiplier=s.get('fee_multiplier'),terms=s.get('contract_terms_url')))
-    save('landscape',rows)
+    save('landscape_next',rows)
+    import os
+    os.replace('landscape_next.csv','landscape.csv')
     return rows
 
 if __name__=='__main__':
