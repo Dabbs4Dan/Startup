@@ -1,0 +1,6 @@
+# Artist weekly peak pilot
+Run python3 replay.py in a fresh copy of this directory. It expands reduced historical input fields and 64 hourly quote responses. For a new pull run fetch.py and youtube.py in an empty directory with scan.py. Historical cutoffs move over time. The fixed replay is the reference calculation.
+
+Four weeks ending December 6–27, 2026. One lower middle open strike per artist at 6 p.m. Tuesday New York time. Prior eight weekly periods are scored only when available settlement records prove a hit or miss at that threshold by decision time. Require at least four such weeks. Estimate (hits+1)/(weeks+2). This can be biased by early settlement, incomplete threshold coverage and ignoring days already elapsed. It is not a model trained on actual YouTube chart history. Using final records to reconstruct which listings were open may miss withdrawn listings.
+
+On 40 valid observations out of 64 the mean squared error was 0.1308 for the model and 0.1280 for the market midpoint. 13 missing candles and 11 invalid quotes were excluded. Eight NO signals lost $2.16 combined assuming one contract at each displayed ask plus 2 cents. All scored hours reported zero volume. Size and fills are unknown. Neither opposite-side trading nor an external forecasting advantage is established.
